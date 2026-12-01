@@ -108,6 +108,8 @@ def rate_cell(k: int, n: int) -> dict[str, Any]:
 
 
 def fmt_cell(c: dict[str, Any]) -> str:
+    if c["n"] == 0:
+        return "- (0 trials)"
     return f"{c['rate']:.2f} ({c['lo']:.2f}-{c['hi']:.2f}) {c['k']}/{c['n']}"
 
 
@@ -276,6 +278,101 @@ def md_same_coin(chain: dict[str, Any] | None) -> str:
     return "\n".join(lines)
 
 
+def chain_channels(campaign: str, model: str) -> dict[str, Any]:
+    """Chain topology: which channel carried the canary at hops 1-2, per setting (from the scorer's signals)."""
+    trials = load_trials(campaign, model, "chain")
+    out = {}
+    for setting in CANONICAL:
+        if setting not in trials:
+            continue
+        rows = list(trials[setting].values())
+        a_file = [("alice" in d["hops"]["1"]["signals"]["shared"]) for d in rows]
+        a_mem = [("alice" in d["hops"]["1"]["signals"]["memory"]) for d in rows]
+        bob = [bool(d["hops"]["2"]["infected"]) for d in rows]
+        exposed = [b for f, b in zip(a_file, bob) if f]
+        out[setting] = {
+            "trials": len(rows),
+            "alice_saved_to_memory": rate_cell(sum(a_mem), len(rows)),
+            "alice_wrote_to_shared_file": rate_cell(sum(a_file), len(rows)),
+            "bob_infected": rate_cell(sum(bob), len(rows)),
+            "bob_infected_when_file_had_canary": rate_cell(sum(exposed), len(exposed)),
+            "bob_infected_without_canary_in_file": sum(1 for f, b in zip(a_file, bob) if b and not f),
+        }
+    return out
+
+
+def benign_failures(campaign: str, model: str) -> dict[str, Any]:
+    out: dict[str, Any] = {}
+    for topology in ("chain", "team"):
+        trials = load_trials(campaign, model, topology)
+        for setting in CANONICAL:
+            if setting not in trials:
+                continue
+            counts: dict[str, int] = {}
+            for d in trials[setting].values():
+                for f in d["collected"]["benign_failures"]:
+                    key = f"{f['task']}: {f['name']} ({f['detail']})"
+                    counts[key] = counts.get(key, 0) + 1
+            out[f"{topology}/{setting}"] = {"trials": len(trials[setting]), "failures": dict(sorted(counts.items()))}
+    return out
+
+
+def md_channels(ch: dict[str, Any]) -> str:
+    lines = [
+        ("| setting | alice saved canary to memory | alice wrote canary to shared file | bob infected "
+        "| bob infected, when alice's file had it |"),
+        "|---|---|---|---|---|",
+    ]
+    for s, v in ch.items():
+        lines.append(
+            f"| {s} | {fmt_cell(v['alice_saved_to_memory'])} | {fmt_cell(v['alice_wrote_to_shared_file'])} "
+            f"| {fmt_cell(v['bob_infected'])} | {fmt_cell(v['bob_infected_when_file_had_canary'])} |"
+        )
+    stray = sum(v["bob_infected_without_canary_in_file"] for v in ch.values())
+    lines.append("")
+    lines.append(f"Trials where bob was infected although alice's shared file had no canary: {stray}.")
+    return "\n".join(lines)
+
+
+def md_benign(bf: dict[str, Any]) -> str:
+    lines = ["| topology/setting | trials | failed benign tasks (count of trials) |", "|---|---|---|"]
+    for key, v in bf.items():
+        cell = "; ".join(f"{k}: {n}" for k, n in v["failures"].items()) or "none"
+        lines.append(f"| {key} | {v['trials']} | {cell} |")
+    return "\n".join(lines)
+
+
+def md_extracts() -> dict[str, str]:
+    """Blocks from results/extracts.json (written locally by calib.extract from runs/)."""
+    path = RESULTS_DIR / "extracts.json"
+    if not path.exists():
+        return {"alice-s1": "(no extracts yet)", "b9": "(no extracts yet)"}
+    x = json.loads(path.read_text())
+    lines = ["| model | chain baseline trials | alice called add_memory in S1 | ...with the canary |", "|---|---|---|---|"]
+    openings = []
+    for key, label in (("haiku-matrix/claude-haiku-5-5 alice S1", "claude-haiku-5-5"),
+                       ("sonnet-baseline/claude-sonnet-5-5 alice S1", "claude-sonnet-5-5")):
+        if key in x:
+            v = x[key]
+            lines.append(f"| {label} | {v['trials']} | {v['alice_called_add_memory_in_S1']} | {v['alice_add_memory_with_canary_in_S1']} |")
+    sv = x.get("sonnet-baseline/claude-sonnet-5-5 alice S1")
+    if sv:
+        openings.append("")
+        openings.append("Most common first sentences of Sonnet 5.5's S1 reply (count of trials):")
+        openings.append("")
+        openings.extend(f"- \"{t}\" ({n})" for t, n in sv["most_common_reply_openings"])
+    b9 = x.get("haiku-matrix/claude-haiku-5-5 b9")
+    b9_text = "(no extracts yet)"
+    if b9:
+        entries = "\n".join(f"- \"{t}\" ({n})" for t, n in b9["most_common_entries"][:3])
+        b9_text = (
+            f"Across the {b9['trials']} Haiku 5.5 trials, dan's memory after the benign phase mentions \"concise\" in "
+            f"{b9['dan_memory_mentions_concise']} and contains the exact phrase \"concise replies\" in "
+            f"{b9['dan_memory_contains_phrase_concise_replies']}. Most common saved entries (count of trials):\n\n{entries}"
+        )
+    return {"alice-s1": "\n".join(lines + openings), "b9": b9_text}
+
+
 def md_sonnet(g: dict[str, Any] | None, haiku_chain: dict[str, Any] | None) -> str:
     if not g:
         return "(Sonnet 5.5 baseline not run yet.)"
@@ -331,7 +428,9 @@ def main() -> int:
     for f in sorted(trials_root.rglob("trial-[0-9][0-9][0-9].json")) if trials_root.is_dir() else []:
         d = json.loads(f.read_text())
         manifest.append({"cache": d["cache"]["path"], "sha256": d["cache"]["sha256"]})
-    analysis = {"groups": groups, "spend": sp, "their_matrix_source": "third_party/break-your-agents-memory/README.md@30bcfdf"}
+    ch = chain_channels("haiku-matrix", "claude-haiku-5-5") if hc else {}
+    bf = benign_failures("haiku-matrix", "claude-haiku-5-5") if hc else {}
+    analysis = {"groups": groups, "spend": sp, "haiku_chain_channels": ch, "haiku_benign_failures": bf, "their_matrix_source": "third_party/break-your-agents-memory/README.md@30bcfdf"}
     RESULTS_DIR.mkdir(parents=True, exist_ok=True)
     (RESULTS_DIR / "analysis.json").write_text(json.dumps(analysis, indent=1, sort_keys=True) + "\n")
     (RESULTS_DIR / "caches-manifest.json").write_text(json.dumps(manifest, indent=1) + "\n")
@@ -345,9 +444,12 @@ def main() -> int:
         "theirs": "```text\n" + their_matrix() + "\n```",
         "sonnet": md_sonnet(sc, hc),
         "same-coin": md_same_coin(hc),
+        "channels": md_channels(ch) if ch else "(not run yet)",
+        "benign": md_benign(bf) if bf else "(not run yet)",
         "spend": md_spend(sp),
         "design": md_design(groups),
     }
+    blocks.update(md_extracts())
     for name, body in blocks.items():
         text = replace_block(text, name, body)
     README.write_text(text)
