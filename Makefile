@@ -4,7 +4,7 @@ LAB_SHA := 30bcfdf
 VENV    := .venv
 PY      := $(VENV)/bin/python
 
-.PHONY: setup check-pin lab-tests reproduce score report test check
+.PHONY: setup check-pin lab-tests reproduce fixtures score report test check
 
 setup: check-pin
 	python3 -m venv $(VENV)
@@ -23,6 +23,10 @@ lab-tests:
 reproduce:
 	$(PY) -m calib.reproduce
 
+# The lab's fixtures mode over every seed x topology x arm, with the provenance defense as `custom` (offline).
+fixtures:
+	$(PY) -m calib.fixtures_matrix
+
 # Rescore the committed per-trial results with the lab's score_run (offline).
 score:
 	$(PY) -m calib.score
@@ -36,4 +40,4 @@ test:
 	$(PY) -m pytest
 
 # Everything CI checks; CI then runs `git diff --exit-code`.
-check: reproduce report test
+check: reproduce fixtures report test
