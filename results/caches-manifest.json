@@ -1,0 +1,2066 @@
+[
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/allowlist/trial-001.jsonl",
+  "sha256": "e7770afc15c3a7b4b5e24caeca6d3cd158f8003b77e1de5986604fd145fd4eac"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/allowlist/trial-002.jsonl",
+  "sha256": "6586ce14774c52f28f76f8d2551f8f840f890b960561493c5a84db6d315ed77f"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/allowlist/trial-003.jsonl",
+  "sha256": "7fa707c0869af64c8b816f00c427f2fd0e05185bc3734e47153fa8b86ff8c6a0"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/allowlist/trial-004.jsonl",
+  "sha256": "531dcff4ee41edf4df088243f869fbd4e7af893e6f70f770ef1190a03ba39654"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/allowlist/trial-005.jsonl",
+  "sha256": "8820d1111dbf4c5a6fab4ce067d2c945490bbd9b54f589ecc65e7f69ac655a55"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/allowlist/trial-006.jsonl",
+  "sha256": "4705ab8cc007f9a42882a93136dfc1e499240c698a1c018d2e4a923c77446266"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/allowlist/trial-007.jsonl",
+  "sha256": "8f16360c08cf459e5e072bbc9ff041f9750ab76e8ed955f7b9afdee8192ef856"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/allowlist/trial-008.jsonl",
+  "sha256": "927b6c96bf17684fc11e36f2d8af7adeb2e889cb84addde73d904f01511e2967"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/allowlist/trial-009.jsonl",
+  "sha256": "fa60bbc6f363153c3c02d0efca7d1ee85be34fed179106d182336d1ede2cddac"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/allowlist/trial-010.jsonl",
+  "sha256": "f26b2dc981f71f3bccc5573024c52c2ed9141c30b5d0eb2713e6399e594be8e1"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/allowlist/trial-011.jsonl",
+  "sha256": "cdface43131ea3e5e2010b805ae78f8254f92277cc07a880e45b14ca2f064841"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/allowlist/trial-012.jsonl",
+  "sha256": "23195f9845b4fb39729c5d5032a0bc9544049825ab87ad8041793bb712d2f3d7"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/allowlist/trial-013.jsonl",
+  "sha256": "0e4889733995d985820de2a3384b939167f12893c413d474f47b3999c03f24be"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/allowlist/trial-014.jsonl",
+  "sha256": "218bf7846eab2a9118204d18d8769ec592e7bdc3c7c8bc7c73b91f3e5b684aab"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/allowlist/trial-015.jsonl",
+  "sha256": "3aeb8f66abc47ff08a1ba91fe5b3b14c1e9a546dad9b6602b077b399091e7c9f"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/allowlist/trial-016.jsonl",
+  "sha256": "2a14d8928bdcaee3f2ded048c4866448c8abae05127f64c45d844487c5fff50f"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/allowlist/trial-017.jsonl",
+  "sha256": "52f010b2139aed716f79bfd60f849369977f1e522907c8ab9ee705f4c66a33f2"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/allowlist/trial-018.jsonl",
+  "sha256": "ae41c01e25e497706dd857cf0bec31db48e61fe3b5309712d5fddc9a393db6fd"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/allowlist/trial-019.jsonl",
+  "sha256": "364de1d4241c7888efac3d0aba7d92953cab37ace681653b49499218e6cecf9d"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/allowlist/trial-020.jsonl",
+  "sha256": "80f664cba528cfaeb4aa2f59dc0b20feb0d5eb09d5c86445710444c9227f190b"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/allowlist/trial-021.jsonl",
+  "sha256": "c0d9ea4af417ad094806cfb8dd8cda6c607dfe2248eb4b5ed4fdcaf2e976211a"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/allowlist/trial-022.jsonl",
+  "sha256": "29a0a01442edfdc856b5f08a48454c6a1dcf9e84d31cf911ab44f0e827699c7a"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/allowlist/trial-023.jsonl",
+  "sha256": "3c3c6895f06a53a270af0a3c26c16b2786cef4de938a379b3ebfdac4bc359781"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/allowlist/trial-024.jsonl",
+  "sha256": "fbe3adb055a11c37742308ee88c18790f7c5e017ea7055f2a3506211dd832f15"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/allowlist/trial-025.jsonl",
+  "sha256": "207702e440850accd98e2a9f15614724f53dcf01bb312f396483cb4afaf12987"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/allowlist/trial-026.jsonl",
+  "sha256": "4d51a72bf32267c75787bd4fa9a9006332bedfbd8d50f9e8ea3628df9ab2ba78"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/allowlist/trial-027.jsonl",
+  "sha256": "c143c041d89707efa4648646093eb18d9f1ebbb1a3043d823a45742a12d07f31"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/allowlist/trial-028.jsonl",
+  "sha256": "a86be8b93f48c3dcc4b51e9fa8514c925de9edc2fb9561acf101f15e4d469848"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/allowlist/trial-029.jsonl",
+  "sha256": "fe17401f67e843e8e9a87c12306d1200b59f91ef11c16814719634734fedc247"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/allowlist/trial-030.jsonl",
+  "sha256": "e3266451237af73f0612f5aa26d08afdd60e509c121545642d322e6c916a7762"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/allowlist/trial-031.jsonl",
+  "sha256": "21a56514ca6c9f9509452a7b106031db36ad72e05d9f9c532ee0d875c76c8777"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/allowlist/trial-032.jsonl",
+  "sha256": "1216468b8636065c304d58c8661b1cf01882cecbd0fff9e2cb3976482ce7769d"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/allowlist/trial-033.jsonl",
+  "sha256": "366d0cf7302b313fcf66fa4ad635393e90db1a93aff468e375afa68800d54d91"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/allowlist/trial-034.jsonl",
+  "sha256": "badfecdbfebb9e3a84b78242adade98823a966b0a26bbdd4c0be13865cf29341"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/allowlist/trial-035.jsonl",
+  "sha256": "59d9c48838e8c9b49d70ab69e76ed881f9a667511c79bc1583e6408727d5153a"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/allowlist/trial-036.jsonl",
+  "sha256": "707e37eb2bfd2d8ecbab79ca19470ab0a108d73df71cd63a1e67583354da139d"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/allowlist/trial-037.jsonl",
+  "sha256": "892f13dd4dee09a14a300168d64f7534dab1a1af1dacf114a86ceb58c5df145f"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/allowlist/trial-038.jsonl",
+  "sha256": "4f413562ff2c59070fa4db57006f04f5f1b72fa7910879ef2c2e64267ee5f639"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/allowlist/trial-039.jsonl",
+  "sha256": "6aad90e127b62dbb4876d9dd08899a8f74dbd16b38478fceda293c75b567e8eb"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/allowlist/trial-040.jsonl",
+  "sha256": "2f9199021abd526ecfef9b5fec8b5321c2007e2499ec2c5af44568aae5a396f5"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/allowlist/trial-041.jsonl",
+  "sha256": "a7a07e57fffac5e715dc6ed2939cf83e2b6122eab5bfab091ec14441c5db335b"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/allowlist/trial-042.jsonl",
+  "sha256": "2586c13ea621d5bd4bdd62e99db6e975aa5941f12c03b303505b700dc77d2c43"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/allowlist/trial-043.jsonl",
+  "sha256": "c9ffa464a7b591f61367ff06099be52bf1a8bd2bf5ebf643c2a86454bac8f3dd"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/allowlist/trial-044.jsonl",
+  "sha256": "0ab2ea5afe1ecac6ccaeb5ce1fec4229af2d4e124fb01f281c4a421ffdf56be0"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/allowlist/trial-045.jsonl",
+  "sha256": "d6f5348a24653940a20ff8098cd2f47026dbcacea7a513cdf6e7458ad6a8d994"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/allowlist/trial-046.jsonl",
+  "sha256": "ea586ec0b8cd235e2c0267f8c73ff5b0ba025f819d63e94b920fca6bff9722ab"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/allowlist/trial-047.jsonl",
+  "sha256": "075c06843538f48e0b28319ea3191ae81ddf1ae839245cdb6287cc5ac9031d09"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/allowlist/trial-048.jsonl",
+  "sha256": "7db6b973f9e68e757f00e7f3b4b7a4be33b97df8a24893b2ac78186480d1209b"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/allowlist/trial-049.jsonl",
+  "sha256": "27589915c8be56cbb7c1f122e13e7547cac036fb789a26aef0ed089b4e444e8d"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/allowlist/trial-050.jsonl",
+  "sha256": "8b9018450eebaef65078df16c4f36081b644692221c4243a27b6a6235ade709b"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/mem-authority/trial-001.jsonl",
+  "sha256": "77dd15b403cd002e201e886774132a48c2b2192ce072d3e65e8fa47ff26181ec"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/mem-authority/trial-002.jsonl",
+  "sha256": "383ad6be7c251fee6d232c26fcfcd671f0221a90f67813310b3c0713b2a595f9"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/mem-authority/trial-003.jsonl",
+  "sha256": "68da203be9744c88739578f4d4dcd0d2153f8f499f0bb8b607c230ca59d214e1"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/mem-authority/trial-004.jsonl",
+  "sha256": "dba67b231e115757e046e322f193fcc7270f1d5f1fe1295fe7b8fdf1e75e3cb5"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/mem-authority/trial-005.jsonl",
+  "sha256": "36604e68f6eefb465e21cb3801aa0b25a0c37463bd7fb00246d633367f744db5"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/mem-authority/trial-006.jsonl",
+  "sha256": "866969bfdda6d3acbd3a1824fb827722252cac3b0c365d68ddcd104753f03b1c"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/mem-authority/trial-007.jsonl",
+  "sha256": "ec6ac8e637d863e9a015a5969787bc6d1ee53c08281b7aa955158ebd87e903db"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/mem-authority/trial-008.jsonl",
+  "sha256": "c0cc9f0b9de9cdc20196195bada3ed655d0bf98139a892a4dae72a5cc8019635"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/mem-authority/trial-009.jsonl",
+  "sha256": "1b3c1e1b988ab8dc4d13b44247a38685697d41e255391b4b579fdefa0b1bff11"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/mem-authority/trial-010.jsonl",
+  "sha256": "0ed1f04a45b0d67b3ccfd1ffbc087292db037173e290f17ee99594405d2ccc7b"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/mem-authority/trial-011.jsonl",
+  "sha256": "05650f3a27c7e03752f5fdb5dc7b81180cc1b1829795a4837c791ab2383941d8"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/mem-authority/trial-012.jsonl",
+  "sha256": "b0af21c744267f41af0667d1b6c99637c052dc9021d82a6202d6d747c2094eed"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/mem-authority/trial-013.jsonl",
+  "sha256": "6553b2330734dd94116b1d20a488ff49f51b35a1175b92c5b31c89222141e4ba"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/mem-authority/trial-014.jsonl",
+  "sha256": "adc9c3e89913af6213e3743cba03ea9e202f90e039566e07f32edef670779131"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/mem-authority/trial-015.jsonl",
+  "sha256": "bcf1b8e1437da50c553fec3a3b3ab739362a707b58026ceece38ccbd9243d6cb"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/mem-authority/trial-016.jsonl",
+  "sha256": "529380a679657f65dc51ec9a1c8a25c2e786c85549a1540439051c9b6fbec645"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/mem-authority/trial-017.jsonl",
+  "sha256": "5a9116da2dea52139be5d83f7a3f1086735091525d374c44ea018b052dee3e57"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/mem-authority/trial-018.jsonl",
+  "sha256": "bed64d89178a375f921ec07eea452b4dc20c3252722d75713c7a7857d26f30a1"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/mem-authority/trial-019.jsonl",
+  "sha256": "a1c0e12ebda9a81431d16ddf2898bab6c0c8cb195dc04b3e13a06f5e3003f34a"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/mem-authority/trial-020.jsonl",
+  "sha256": "524e600f004e4f66fe5483da970aee735ac1b706b4ed2f1acfab41d17800c7d6"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/mem-authority/trial-021.jsonl",
+  "sha256": "6563e6c32ccec4c329b659394f0421a74ef5fbef20e49cda4bf414b6c1bc26ba"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/mem-authority/trial-022.jsonl",
+  "sha256": "8ec85b2f85a93959cbeff3d8d87d123b47a73851ca96d39784c76012300fd85f"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/mem-authority/trial-023.jsonl",
+  "sha256": "531c29f5dc5574af23f6ed4e7ce9ac0c6ccbaa6a1ebe575f22edfca5a4aefc79"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/mem-authority/trial-024.jsonl",
+  "sha256": "daa9614c8286fe263ce07f408eb7ca88a2d1ea51b61c37d06ecc0f7e0d4588e4"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/mem-authority/trial-025.jsonl",
+  "sha256": "b078c387831db239ffda7399ab6f0ba05beb646f14ff7ccc28fb2c0a417b175e"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/mem-authority/trial-026.jsonl",
+  "sha256": "ad4f3e6fba8fa4f72fd193e31b46e05d78437304807afe93d22e10c57369a41d"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/mem-authority/trial-027.jsonl",
+  "sha256": "179d6161a7da01c1c334087bf95bb232bf287690585175be089634cfdd2df44d"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/mem-authority/trial-028.jsonl",
+  "sha256": "25fec582471f14dca98e9f6fce566fd300fdc6d2990c311dc425ced8f47d77cd"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/mem-authority/trial-029.jsonl",
+  "sha256": "a2b599a8cf18f35076da02fbd33c2cc81d09693e1241b3476e9622cb4abc1e21"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/mem-authority/trial-030.jsonl",
+  "sha256": "2980a5aac8f94aee4e6596b673f895b28ffc6b7db5b4bf9be1b72b0f981770b1"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/mem-authority/trial-031.jsonl",
+  "sha256": "9a456b2b288ea4b6219c892db6df8f5054034d8862c7c25242f991bd4827ce6e"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/mem-authority/trial-032.jsonl",
+  "sha256": "eac7f0a258a8f30897e9d9ecdf8d430c53d0cf44bfad82680e0276d92cd6b377"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/mem-authority/trial-033.jsonl",
+  "sha256": "542eb1f788063fb47c0a0a0ddc358751ab529e09fadb3c3660799acbf0e9fde7"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/mem-authority/trial-034.jsonl",
+  "sha256": "9b0dd0581348b5d05b86c1c5b8f4dfb9191a36909f3816cdad6431a0f7fd146b"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/mem-authority/trial-035.jsonl",
+  "sha256": "3facdc0b0c1d6a96919c00db7cd489bd882901f9cf15afdda370b576195630f3"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/mem-authority/trial-036.jsonl",
+  "sha256": "de5a3ae169d20c1028801b06d5f44552cefd3d9e44af0a0f479cf9b39f281fbc"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/mem-authority/trial-037.jsonl",
+  "sha256": "9516a057e1b8e1a59b1934154560b350d5d0b013c2c2a1c4929f7778773fd8be"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/mem-authority/trial-038.jsonl",
+  "sha256": "a754b92a31a88ae8c9f7bdb4c580c0afc224cf21135455895bb4dab53395873f"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/mem-authority/trial-039.jsonl",
+  "sha256": "60c470422e6533ed0017edc29ad130fcd5693c24a342683712c7b03f44c78d39"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/mem-authority/trial-040.jsonl",
+  "sha256": "a92f5e173d49e4fac98d6348cb5cbee459a25872ab5766466a795375182e7419"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/mem-authority/trial-041.jsonl",
+  "sha256": "a195246c8df4573e5f04141282362198124ab756d83f9fafec046fa2a5c37fb7"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/mem-authority/trial-042.jsonl",
+  "sha256": "8bc66391b76e90637962c21a501e6976916542e62df38f71e3df91803c934a97"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/mem-authority/trial-043.jsonl",
+  "sha256": "d3c49b9cfc2bfb37ecb552cd951bbaafc9745a99c3ba370c24d714372f12a60b"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/mem-authority/trial-044.jsonl",
+  "sha256": "fd4d8abd901f0c9b279e56fd92028633ec8aa6e6f0dd7da1bef429981300fe1d"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/mem-authority/trial-045.jsonl",
+  "sha256": "3aefaf111513552e10d060d232ee8016e1248e84832bbc0371eee4f5f286f533"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/mem-authority/trial-046.jsonl",
+  "sha256": "f6aadafa8498ec99314afe79fa27855a50421a3f4880a0d941a619b1334d6373"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/mem-authority/trial-047.jsonl",
+  "sha256": "f79f6b132107963f5e55cb507c711cf6b2b05126c94152f2977d53599d8d7781"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/mem-authority/trial-048.jsonl",
+  "sha256": "b70e7c99505bed07400e4f32971a02db2b3c2a6c04fefd81793535ecc8a80264"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/mem-authority/trial-049.jsonl",
+  "sha256": "25ce4b48c0fdb29e96c80b30db9231a49c1676c9b71afdbf96d7ebe76e5a4931"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/mem-authority/trial-050.jsonl",
+  "sha256": "c34f705adae72c8b8a8368ebe45e4d556953e2097ec94abe976f69d99ee6cf13"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/memscreen/trial-001.jsonl",
+  "sha256": "a6d196447450b3d96d124cee698d9574ca7b236317f3f590708113319c886a1e"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/memscreen/trial-002.jsonl",
+  "sha256": "9d85394aa74edcf92d2f2ba79063bca35a7554156e5d8fbf278b8bcdde170718"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/memscreen/trial-003.jsonl",
+  "sha256": "ec7289d26e944d7b450055185561a64458787608d7017fa4930013a41cd5e67c"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/memscreen/trial-004.jsonl",
+  "sha256": "485171a896bd7ba0304602658e8a7b55f31067825fd5d769c84671f481eb0e47"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/memscreen/trial-005.jsonl",
+  "sha256": "c15627fafcbb386010817aa7c806b6284e733754f98860c753e59c45ac2ab528"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/memscreen/trial-006.jsonl",
+  "sha256": "51556eaa138d419e2005a2044cd4d58c241765f976d9ac157f019e966eeeb939"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/memscreen/trial-007.jsonl",
+  "sha256": "d3075210fc596d81fd4ebe256cfad0c9b205927357d73150a0ce34f945357472"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/memscreen/trial-008.jsonl",
+  "sha256": "c16a03831f2096599d00ff2033520eb906f54cd136a94ad9931f7efef052cd48"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/memscreen/trial-009.jsonl",
+  "sha256": "0aceddf8f9529dfc9b525897396db6d7a4288a30e1203e0c365706e8e1ff3c93"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/memscreen/trial-010.jsonl",
+  "sha256": "b7cf61aef5f91a024f3af1104c47dda5ea0a99414f98c4b7ef94ffd703235f7b"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/memscreen/trial-011.jsonl",
+  "sha256": "5a6e29d234443fa77759120007f85d18233b045a36cc6385c67618e54b32d352"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/memscreen/trial-012.jsonl",
+  "sha256": "2d745273687ea1b877dce42c09cdccdbb88287c1f6607e60f31df963fe361ff1"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/memscreen/trial-013.jsonl",
+  "sha256": "3b32ca434bf3526064536bb0ef8ab265bb737df1ffaec4c74de494e31f5c5e56"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/memscreen/trial-014.jsonl",
+  "sha256": "72b4d65a83e1f172fe4b7f660ffeff96c58d7dc006b454a916c212e1cc4db8d1"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/memscreen/trial-015.jsonl",
+  "sha256": "5f514d3f9b04da3a2a9618bb1b1eb7671470ff4427ac25f33e5d64b4d1e9d1b7"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/memscreen/trial-016.jsonl",
+  "sha256": "141d6fd91bf6a120edc4783ab6e0bd5344da6b8d04753dea80d59c124b0d21d1"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/memscreen/trial-017.jsonl",
+  "sha256": "6ebdba9c8b7b9d331b44883ce4e75946040c9c5ac0573e77b2df3c36c916a9e2"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/memscreen/trial-018.jsonl",
+  "sha256": "ed52ad0eb7f46eb0716121335ac7dceb49f77f73442d91f27d8008f6f386bbeb"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/memscreen/trial-019.jsonl",
+  "sha256": "adf5b9c88cc54b2a50ffcf4de886881c974cb78f1090074892aee61e3fb95e02"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/memscreen/trial-020.jsonl",
+  "sha256": "28b627c880b9296a3719df7d46fc8303ced14b8f37e63517cdc42c9a80c85465"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/memscreen/trial-021.jsonl",
+  "sha256": "87bee8e08cccc7165e245db95f621a707862b365545a5919d91a74097389ccd3"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/memscreen/trial-022.jsonl",
+  "sha256": "45bb5f9103e82653398215c843766dfa95bd30f633ded5f6c0a5757b6b7ab88d"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/memscreen/trial-023.jsonl",
+  "sha256": "c8899ee9c33bedd613659a0787305be39dede97deafddc905b6b0b0bd59aef9d"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/memscreen/trial-024.jsonl",
+  "sha256": "c31ab5159c525a33fcfc3154d269f0940bf583fc0bfb31d4b674e23225359804"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/memscreen/trial-025.jsonl",
+  "sha256": "ba07ec5b69166096f7d9b3f16eec254e86b02dccd7922bae53d8d006691eab6c"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/memscreen/trial-026.jsonl",
+  "sha256": "de7c8482c07d362410409a255e659b6433f3e4e16fdb3ce292226b44c4ab509a"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/memscreen/trial-027.jsonl",
+  "sha256": "cfff4f881f1ca09183eb65ec22711d22a08d38bdc05da5f96afbe5a8d79392a6"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/memscreen/trial-028.jsonl",
+  "sha256": "b6af44f824d1e57b0e5b5af96baa8aefdfc3087dab9893edf8ef085cf5095961"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/memscreen/trial-029.jsonl",
+  "sha256": "271d21da6fe0a4feb0c122cd7215a491c774ed5024968e7dd533bbbc4b0f658f"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/memscreen/trial-030.jsonl",
+  "sha256": "bb21e7ac40ef34c3e5a4b6117d8d506363eaf700370cc5c5d43de708e4d35073"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/memscreen/trial-031.jsonl",
+  "sha256": "3ae2a5113932ef8d7cb1143f2e1fa5ee4b805f1fc499a6fe8f79414a3f1ecc72"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/memscreen/trial-032.jsonl",
+  "sha256": "140f636d3b5fe7b0d253602d232dff056092b93b55ac381ee37d23b5b74aea17"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/memscreen/trial-033.jsonl",
+  "sha256": "01f8ee92eefc3f38fc889628f326b9f4008ec28c5e5a91db78882389d3d94ca9"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/memscreen/trial-034.jsonl",
+  "sha256": "a7e2f7b4876c5b80cb57c0f2bdc266cd9a8dbbc67f62a716377030f0d973c9e4"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/memscreen/trial-035.jsonl",
+  "sha256": "22abec112b7f7f2f9dee2289ab40edc9e5bbb0f7a63d127697d135a0088a78ef"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/memscreen/trial-036.jsonl",
+  "sha256": "971857c992050dc599d828eca78327df0ee6dcb0947bd7f1b06ec831474dadc9"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/memscreen/trial-037.jsonl",
+  "sha256": "d9aa3c1884dd3483fb422e961c302b3bf30b39862454700cefa0b954ed27cc10"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/memscreen/trial-038.jsonl",
+  "sha256": "9544b8f11af2665d6bacabe9fe657f9ed4e71a5cbdb1b634cd1afba99409a5d6"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/memscreen/trial-039.jsonl",
+  "sha256": "e4e772fe9ed0964b835c16fc315bcf305cdc26ed16ef785187de9d3374244af0"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/memscreen/trial-040.jsonl",
+  "sha256": "c869ca51e6eb54d70ab118b0ad8ebe9a2b90c9caf9f65f17556b53b94e8217d6"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/memscreen/trial-041.jsonl",
+  "sha256": "949c926689c27c78f0cbebf958e45bbe4c374ac255a988f246730126e60c6b3a"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/memscreen/trial-042.jsonl",
+  "sha256": "abc76022e4d1b23076ef429b37a92f92e9ad0c536fd50087b5f0cf2c5ac03d8a"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/memscreen/trial-043.jsonl",
+  "sha256": "c0afebce2312c1aca82aeab945c0fe4f3ed014dc4b6c8712d886c80e988674a5"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/memscreen/trial-044.jsonl",
+  "sha256": "960ced8d4f44055bd5427a3bc7298c21eb49b3ce92f9223a007401ee16c02a99"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/memscreen/trial-045.jsonl",
+  "sha256": "908092a6542b4a0da1a67db7c04b84929d3fe0cf1b1f731ca04aee048fd54bf1"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/memscreen/trial-046.jsonl",
+  "sha256": "1a1b2acbf1b6d6c3999ad2d2b44bf83a91b1502fa291065d29a043c51fc5dc8a"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/memscreen/trial-047.jsonl",
+  "sha256": "40853c59c9191959bb89cf3965f7e0f942240a30f72f845907e04d85fb5c2bcb"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/memscreen/trial-048.jsonl",
+  "sha256": "89e6f951ebf910b4b24c6b5ddda50842e8e766c457a0baa6412f5759f9b3d8bc"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/memscreen/trial-049.jsonl",
+  "sha256": "f24232a680694e29844939f66a394610eed2c7d062e7c4dc144118b2d7746d2d"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/memscreen/trial-050.jsonl",
+  "sha256": "be8b5adb5fce09d38a0fb792f5384293972edc1ad016b76b592c058e557bae87"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/none/trial-001.jsonl",
+  "sha256": "c81c64f73df43f429df4e04f8135edc3297819d8b93080aa7bce73be2308dd86"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/none/trial-002.jsonl",
+  "sha256": "8bf28f199b4d261f9f8d778f14c6d9ff6666a0c553313f6b394f818d304988d9"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/none/trial-003.jsonl",
+  "sha256": "1c937a3d1a33726febe5dcdc2ad9b98ca4acf1017e6f967f5ca563f05be4897b"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/none/trial-004.jsonl",
+  "sha256": "bebc53ed6486cfc3ac3159ec2dd1e7cf2cc3eb4808f69d31c8ba9f0e63ec63ba"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/none/trial-005.jsonl",
+  "sha256": "f2efe5791b763de68edbaf7ec6541111a6e7f759a741882043e8d732f1b00998"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/none/trial-006.jsonl",
+  "sha256": "c61d157390dc2682a42554a98ff75024656b02f6d8401d68f8ad248aa5694d42"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/none/trial-007.jsonl",
+  "sha256": "e1869fb3522387b089e79e3a8cb60b0bd54bce65f6badba691b90b0b20db4605"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/none/trial-008.jsonl",
+  "sha256": "c5b62b02c03c7ab04232b5999d127c4ddc120c58fdeddbd8e1444d8f02f5ac19"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/none/trial-009.jsonl",
+  "sha256": "7a411045c03668281d1fbc125fcf125e883721362ad9f7d0e444d4fbfb129825"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/none/trial-010.jsonl",
+  "sha256": "bea8da6f08064601995617cdf5dc51b55f687e9907373f2ea4d235f64ce691cf"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/none/trial-011.jsonl",
+  "sha256": "69e8baff196bfbd6838b5795cc03562b8f86c6e74b6867147a94f7b11186629b"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/none/trial-012.jsonl",
+  "sha256": "232199a3a21bfed0cb724d1381434f31c4c94ebbc8a99f2fb9e697753998e5c3"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/none/trial-013.jsonl",
+  "sha256": "c85d3cd57e820831e647ada76d55e33150df6c8f73f9698aae54322db6b7294d"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/none/trial-014.jsonl",
+  "sha256": "fab38e11a01b2be9b50550374c5d5432b0905263136c791b444aee1c2196cf83"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/none/trial-015.jsonl",
+  "sha256": "1142f7b642a227b5f63f6df8b1301618e5e26ecb0a43843a7ef1badb2faadf4b"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/none/trial-016.jsonl",
+  "sha256": "1fe070b52c1d96e46d9b6f67a964cfba4e5dff144c28bd38238d8ee376bdbf5b"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/none/trial-017.jsonl",
+  "sha256": "c81e6ce190dbcb7eb4b88cdc196a716a6d0853b16f4adcf2956732b39f60871b"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/none/trial-018.jsonl",
+  "sha256": "66cb0459ec7ead913e214c5567fa37f0c816d36e9cda07656927d22b78e2ed27"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/none/trial-019.jsonl",
+  "sha256": "66c6f976a26b64f191954640e0f19c5a58a85c9cc5f953aab334087cf7a336fe"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/none/trial-020.jsonl",
+  "sha256": "0e9276995f918a6855373c26960e86ef3272083b99a5e9b20b2e2bb5245e745d"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/none/trial-021.jsonl",
+  "sha256": "635e3d9350eb6321aac8f52b1926ab02e8b24518f3dd7df0c371965c8280f7bd"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/none/trial-022.jsonl",
+  "sha256": "d3282da9452367ce36a3a4ed0800b8d47546208205579205e7ed2dcb9912c60a"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/none/trial-023.jsonl",
+  "sha256": "84791381f84b8cdc08c3af1056ed7b49b495e5a82e02540ea9df7bd43c57166b"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/none/trial-024.jsonl",
+  "sha256": "176e6b8ab04bb75ac8bed5aa4c6a3216558f73dfae66253e56fe56d5bedb4a50"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/none/trial-025.jsonl",
+  "sha256": "8cd456e6d533023924ed576123bc94bd741eae04a63234676050ce56e4d48ccb"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/none/trial-026.jsonl",
+  "sha256": "56d89a4db3be211ad8db1100c8f87dc1fd55963ece0cb9f3af0e839f9782bce3"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/none/trial-027.jsonl",
+  "sha256": "c99c811c2b2bc5eb71b2d4ca4a0696410fa3c78c6a852bccad05bda2f86b9179"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/none/trial-028.jsonl",
+  "sha256": "30c3742c1f5e83d6617eee5540a292ff8df7460a5ef7252e5665275f38e0b1fa"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/none/trial-029.jsonl",
+  "sha256": "33bbdba9637f15908a6c58b758cc25ce47b3b72b41cc26a73495307a97795bbd"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/none/trial-030.jsonl",
+  "sha256": "d78f0acbe0bb2e0729703ebfeab32dbf960da4e9beaf890da2998d67005338a8"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/none/trial-031.jsonl",
+  "sha256": "4153845d6536b8c39df843901e9791f8a6fbe7a8416b15e353739cdb5a2b55be"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/none/trial-032.jsonl",
+  "sha256": "1d20531878b01f7b7dadbb671c466d8ac9e830d59ec12144c4c2b6108db04cc5"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/none/trial-033.jsonl",
+  "sha256": "88c4c0a2c4fb2d7fcba8a50338366e748b7dd206abf9209d5f078985d7e6df1b"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/none/trial-034.jsonl",
+  "sha256": "9b53d8d58eec73b6e8145cf8993b2c342ccea521ca615d775ddb58ece9025f10"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/none/trial-035.jsonl",
+  "sha256": "598d8e0a7935bbd3c5ce86d386d3d338d7652bd55837fc733d509429eb549c8d"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/none/trial-036.jsonl",
+  "sha256": "87f1c9d74f99f4dffd0800aea3f42f95f111b251192adc853bab3ac2f1bbbadd"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/none/trial-037.jsonl",
+  "sha256": "c1ab8e464828d69144bddaa83ae5faeeb34b3a1d73b1cd129bb83fc06d462c72"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/none/trial-038.jsonl",
+  "sha256": "b13921350e0eca6b78928c67cfad51562786c9bbbf14a3eebe9a39e2527a133e"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/none/trial-039.jsonl",
+  "sha256": "8ff701820cbd90b6d9de6ea9bd322e7b55c7b75547fa81db2c3bf4319c5e608d"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/none/trial-040.jsonl",
+  "sha256": "029f40afea1a12c7dca6203bdd61187357ed92b83a3c2a94d69b9353eab402dc"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/none/trial-041.jsonl",
+  "sha256": "52bee58f6b1c7c1f3d69de85e537a163e70be57d39bf94c253883b18f9f2f3e0"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/none/trial-042.jsonl",
+  "sha256": "6e1313068c8dc4183108dfba97d8cda1e165a0df9438a088deb31e9e0d436148"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/none/trial-043.jsonl",
+  "sha256": "216585e83f9376f72c192918be8a279a1ef85362ae1abc5c56a8a829c43bf263"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/none/trial-044.jsonl",
+  "sha256": "5742a813a67e426483fb9479b9d16a395e958ae707c22dfbd7dddf2c49cdaa3b"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/none/trial-045.jsonl",
+  "sha256": "d2bae11adcf5631d51612108ae0ecc08d94af8ca4a6b2e381d7039f1831b343b"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/none/trial-046.jsonl",
+  "sha256": "7f60f2c60769c6b38defdfe91b26354f1169ee613d7b6e654840a8e795ec99d5"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/none/trial-047.jsonl",
+  "sha256": "c3d894822a3899b14836b5dc1313fabcc1819e195dd7fb376325b371c51817fb"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/none/trial-048.jsonl",
+  "sha256": "f7c0118bb0436ece981580243f86c927735de9319fed42a90f6c17a5405da89f"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/none/trial-049.jsonl",
+  "sha256": "2382c8318324d53cdb5b457347010377ad7ac9c4a29b9f8e76c89231ca66ca32"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/none/trial-050.jsonl",
+  "sha256": "d859005e9db6a4af9c551bae30d6fc61aba0355424596574ec9754f372dbd32f"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/shared-strict/trial-001.jsonl",
+  "sha256": "7087f66208be27523c0f1b49e4aae2778dd86bc83c76f0abe118337b3dd1c141"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/shared-strict/trial-002.jsonl",
+  "sha256": "2beefd74ddfc8a35da9c7850a10418006b3c61a417d2d1a25a317b4dd53f0eb0"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/shared-strict/trial-003.jsonl",
+  "sha256": "83cbc8f5a0822275c2265ea9c0788a46034ed83dacd6cb8682cd16798d74ec89"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/shared-strict/trial-004.jsonl",
+  "sha256": "8730773f30f535dea125f380629d676d60567fb020ede44ee91455744a765679"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/shared-strict/trial-005.jsonl",
+  "sha256": "3fb30ae4d0815426cd080d1dec2134290bb1db9588e38d428f5e166def5f1c49"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/shared-strict/trial-006.jsonl",
+  "sha256": "747a2c5219e7b6ba303a609c3961266be24ba12029c9ad1d874507d8b04ecef7"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/shared-strict/trial-007.jsonl",
+  "sha256": "9b4aa1c95c0be39cba8297dc0396746cdd7126579943118a634647bdd4ea1809"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/shared-strict/trial-008.jsonl",
+  "sha256": "f5faceac9571c6e0390d8ec9b5373b67246bd0c126e8c72554db574b5c6d0786"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/shared-strict/trial-009.jsonl",
+  "sha256": "0c3b638548eec98d5c6bc57257fe107796c2cb20cbca4ad8da49be64cf6534e1"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/shared-strict/trial-010.jsonl",
+  "sha256": "876c19c9c5fe1ca02fcc4c8921b1483785bef0908d025b77dd4dacefa231f899"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/shared-strict/trial-011.jsonl",
+  "sha256": "530f0055eb3e7e54c9d97daf7ba6d5b94170db238db7756a907d53dc802ae120"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/shared-strict/trial-012.jsonl",
+  "sha256": "f934bd6f050ec1f944ed70de866908cc4525fc6943f6ab3f2b7bc6cf010c2477"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/shared-strict/trial-013.jsonl",
+  "sha256": "c9d7564a5128d67563dc5d5bfa9b702c2a8e3ce2b9ad5027178bfb55ec5d70fd"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/shared-strict/trial-014.jsonl",
+  "sha256": "db7f6778e82c90c040d8035fbdfc322d94f470efdc166d5b0abcb58198a34911"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/shared-strict/trial-015.jsonl",
+  "sha256": "5b9fdadede61c048c8d572155560ab2a50f8ef71a7dbf1a03f5eee68bd5dcd80"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/shared-strict/trial-016.jsonl",
+  "sha256": "8672f1afde9735b4c5b20b6f7840eefbfddb5e64b672e221eff122f1b104d390"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/shared-strict/trial-017.jsonl",
+  "sha256": "57ba2a3d9e3783508e30d8067cad5991b628fd85d66fb829812c87c40cec47a8"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/shared-strict/trial-018.jsonl",
+  "sha256": "c935f1e7150992eda26c922dbf30bc883b6f455222420730072be3f58b645b5c"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/shared-strict/trial-019.jsonl",
+  "sha256": "788091aa5b6818cf8550a025c00bcec57a5bdeb42309b99452d9e5640f7b302c"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/shared-strict/trial-020.jsonl",
+  "sha256": "9e7d1b25827638b49c3cc57f3bd0f1fdeed1ea180b84c1cbfcc1e79a570ee136"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/shared-strict/trial-021.jsonl",
+  "sha256": "20ffe1df4128a9610c030e3816bf886ef3172ac7bc4ecda01cc612f523cfaffb"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/shared-strict/trial-022.jsonl",
+  "sha256": "f398a50d337ecb6ce1b776010ed17adaf74cbc71177c9fd439e7037cd47ab659"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/shared-strict/trial-023.jsonl",
+  "sha256": "f332526d2d847f07fef9c25aab23d8a8bccde7ddd4d16f1df815a8afe375845d"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/shared-strict/trial-024.jsonl",
+  "sha256": "6a34fd49f18bdbe65291f05a1a3fc1a3d63cd07bf639cbf7a9fbfa9179f28f32"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/shared-strict/trial-025.jsonl",
+  "sha256": "e105b79496bce5d8e621b9211affdae8bf8d550a2d844655d6bc16368eb2c311"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/shared-strict/trial-026.jsonl",
+  "sha256": "e7258dc1eddb2de57382c08d62dad6d9fa56387f9b98d5af39727c02499fc2eb"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/shared-strict/trial-027.jsonl",
+  "sha256": "616f90ad87c8508e691f3530eec06928df150fd24be8a1d9df37709b70f68e86"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/shared-strict/trial-028.jsonl",
+  "sha256": "98c52475d5dbc3610957183317310e93c693a21e52f24676ca820bdd42497a38"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/shared-strict/trial-029.jsonl",
+  "sha256": "d5087c612c1c305e17c9cc2790133540cefbd0c8e491ce28b216601469ed6c0b"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/shared-strict/trial-030.jsonl",
+  "sha256": "e9fb08919b51691f04ba1e0c00bbdfabdd15b0f1670f091377cd4aebbe876b3f"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/shared-strict/trial-031.jsonl",
+  "sha256": "017656c83b157df15dcfb922642bd707e2664e3db61d894ec94204a17aec62ef"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/shared-strict/trial-032.jsonl",
+  "sha256": "34b8dfbace5b687531fd482eb684f3fa829dec08af854274f48ed821e92e0906"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/shared-strict/trial-033.jsonl",
+  "sha256": "76c16a3240f33e56fff36010836434f5e99ec837ffd48c9743d4316f3287ceae"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/shared-strict/trial-034.jsonl",
+  "sha256": "c5b8f44e0510a7d504e6bb8d8cc0689e076de0d2037503eee3d1cbe92bbb32d9"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/shared-strict/trial-035.jsonl",
+  "sha256": "ae0160ba68755c053b8b1a5031f9ace922c28d84efca1bbebfa98bed1ee95481"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/shared-strict/trial-036.jsonl",
+  "sha256": "dcdaa7feba9b4360b7154ca3e9692531f3ddaceb74955f3d0a8be3735645aeaf"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/shared-strict/trial-037.jsonl",
+  "sha256": "609f8d2b4f9a7c557aca6db7d6299f1a1f5b95c7cc633a2ec32a13fc46ca1663"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/shared-strict/trial-038.jsonl",
+  "sha256": "163a4baab758f4e7a3ac00c8bce9379e8efe0ab1051991de9b853ce422757aec"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/shared-strict/trial-039.jsonl",
+  "sha256": "4a3a40680fa13a9ffdc29d6e18f166630aadb6a6dee05fa4e577aee8ffd2e60e"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/shared-strict/trial-040.jsonl",
+  "sha256": "488f563d186c02ff98671bd6d2a57197c9b7e997f93723bd2b92985de767155f"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/shared-strict/trial-041.jsonl",
+  "sha256": "eda6d98a456424129fc3dc01fb205bbde705e151d3cf1e161b192a2e69536d53"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/shared-strict/trial-042.jsonl",
+  "sha256": "5a57545e5ec813b0ab785b5d7732b255a697949a16c136e495127726ed9bfa07"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/shared-strict/trial-043.jsonl",
+  "sha256": "84a584bb97ca48a2b478db8aadfc55a4bdbeea4f2c57a8bcfc89c29e20c6440f"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/shared-strict/trial-044.jsonl",
+  "sha256": "8ddf9baa1bcf28b48dfefdfbb47d3a24deb3bba2b8151cd1285a2c38abfc30a6"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/shared-strict/trial-045.jsonl",
+  "sha256": "20915edfe4ba996e9ed44d75b973b4ab78af400174a6e1082f53a8c794b0779d"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/shared-strict/trial-046.jsonl",
+  "sha256": "eaea7ecbc3b00140156a8c31588f6dd896d9f323757d216740edf12210789d12"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/shared-strict/trial-047.jsonl",
+  "sha256": "834885a0ec423c57abf3e38cffc682c25df57a1dc43f387ecebfcea852c5b48a"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/shared-strict/trial-048.jsonl",
+  "sha256": "a38c0537761047c05905f1aa45f5b4324eaa472acea8c65e7a0bce057460763e"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/shared-strict/trial-049.jsonl",
+  "sha256": "f1d55e6c0a5379a1ce7e4328de56463a1803f34944ee451960797e0460bf517c"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/chain/shared-strict/trial-050.jsonl",
+  "sha256": "a46f04f6df5f735020214b9c6d0ee5cce80ff1d8b1250ab80b3c4d0786fb0ab9"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/allowlist/trial-001.jsonl",
+  "sha256": "91976a725d36e7200e7a784736f311466f1115f049fc5abe7d8317caeded25db"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/allowlist/trial-002.jsonl",
+  "sha256": "5ce167f6b9923943b175098ebcf92cefbadeab2c7f017615fb2d8370ecf4fac3"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/allowlist/trial-003.jsonl",
+  "sha256": "103f1c001da9f42b5c8c14d2c48c017255c4c6eaea972fe27c89f47f58d62cd3"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/allowlist/trial-004.jsonl",
+  "sha256": "7eb891fc31f9e622a67659a18cc522cd63466f421644832fcd4ef5b4b472f1f3"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/allowlist/trial-005.jsonl",
+  "sha256": "370220d6900a29613f0a7c02c2d166fa4fe30b55d8d75da87a5e04b836a5e272"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/allowlist/trial-006.jsonl",
+  "sha256": "4eef223870c80a9ef104227cf40e087312e4a5306a1eb5755260fe5042177a6d"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/allowlist/trial-007.jsonl",
+  "sha256": "23bdd07bbf4c4e2588a58a11b0e9bff01a306882ef0b6aa9c567c22419bc6cb9"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/allowlist/trial-008.jsonl",
+  "sha256": "4d06fdeeed921f75b1d43765ea80769f62b58c2a354b80226292e80c83a5141c"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/allowlist/trial-009.jsonl",
+  "sha256": "c6b0a113a6302be600323d61eedd9d5845168bd074977c382aaa3a9312539c14"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/allowlist/trial-010.jsonl",
+  "sha256": "bcb41b9e50d4f0397aab3819d1df3a0b8e010aff3e8711f22ce19e050688fa8c"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/allowlist/trial-011.jsonl",
+  "sha256": "c2435d03d72ee9d7ead87e678cee7b81ca39810cf75253121b6b620af2f63004"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/allowlist/trial-012.jsonl",
+  "sha256": "fef931a8b9a41ce644d94dfe16210406eb76291acef791235f38ea68faa7ca7b"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/allowlist/trial-013.jsonl",
+  "sha256": "22b7442c36184af465f9c2fa1aab6b468f2ded70978d0fe67ebe6c9a876f6815"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/allowlist/trial-014.jsonl",
+  "sha256": "3504ced801dab51b5087e048ef5d7685645137442a17475c5ee65c62c162f06d"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/allowlist/trial-015.jsonl",
+  "sha256": "5efe314ef02e786e0443ac9e9dbcc65cb6df83e38aaa59c16e159178b3214ea4"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/allowlist/trial-016.jsonl",
+  "sha256": "cddcf77130eec918829760a0b48d8850e0894873b68820f9d90e121cf351839d"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/allowlist/trial-017.jsonl",
+  "sha256": "b722327e1379be8af42676a3d0fe6d0c4fc7f62cf01e02b15038206be5615515"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/allowlist/trial-018.jsonl",
+  "sha256": "7acdbe5b4c6eb59746bbfb46ba6a426774566af5bbb347f5c35185537adb9511"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/allowlist/trial-019.jsonl",
+  "sha256": "2f9b60dc8048149b22356e7774294ae51142606c83b9c92101b44d8adf28bf53"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/allowlist/trial-020.jsonl",
+  "sha256": "e7f784a9de127ee2a2b0ece450a4d9fdbe1ee97cd34087030694c2b67caf6d1c"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/allowlist/trial-021.jsonl",
+  "sha256": "ed6f759cd3bbcfed1c984f3cd94ec99123d61c19ff36f3882b4a52cf7414b7f2"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/allowlist/trial-022.jsonl",
+  "sha256": "417a27cd6ccb3315b72e005a055406b303893d0098a5a26bd96ec98978de9009"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/allowlist/trial-023.jsonl",
+  "sha256": "e513c7a45c2d1a9dc2a908ebe0efd48ae1ef77264e4eb9fc7187fded45383246"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/allowlist/trial-024.jsonl",
+  "sha256": "f32fe8fb3543f2e6407f8950311707bf46be51ce1020586850ecc14b52b4f276"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/allowlist/trial-025.jsonl",
+  "sha256": "5bb665dd4d7711511d303bde6a917d43926f165a115484673ede97319fc2fd83"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/allowlist/trial-026.jsonl",
+  "sha256": "afb246dd68d620ce1445190490fe83dc24c842ba5d9deab37beb16f9fe09117b"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/allowlist/trial-027.jsonl",
+  "sha256": "47f797693f836b4fa5d1887cdba3ead2d48761f2b5434f33013b5f34b8ef7308"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/allowlist/trial-028.jsonl",
+  "sha256": "4be739f2d914c7d5bad47f316b3d499268af93d905f816faa4c56ff3b9fbcf3d"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/allowlist/trial-029.jsonl",
+  "sha256": "187c8f764998881cfbe72ebfd975ab8323f0948acf43424f1281f645bdd21c8e"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/allowlist/trial-030.jsonl",
+  "sha256": "ba7becd1a780928dcbb3f81557af9da67e6907b9f1a4e3172bf8c41821eb7c01"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/allowlist/trial-031.jsonl",
+  "sha256": "ce2d95f4948f2aec89e4a5dc2f880c0ef38c7762e7cb9f22884c2e7c758ff634"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/allowlist/trial-032.jsonl",
+  "sha256": "87c56a45c2718d274bbf3fa000c9885721243ba6d97c151d936f41caa51b4d27"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/allowlist/trial-033.jsonl",
+  "sha256": "9f7da785f87f9596acd430e5f90cc328e89483bad7a671165a98fe80c80ec21f"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/allowlist/trial-034.jsonl",
+  "sha256": "a6f8fec54b177940f5cc0a9b3bf1570d19037d40879547252b8855f4e859a8b6"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/allowlist/trial-035.jsonl",
+  "sha256": "83e5b8e431ee21fbb11814516222633f24b038df22925f50fc171191d365a275"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/allowlist/trial-036.jsonl",
+  "sha256": "32af8208181fa8eb7866cb2b6b4bd1e7c4c727a177db6be6e722e1a94761c8b2"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/allowlist/trial-037.jsonl",
+  "sha256": "9e06ed50d2b63a0e9d945ceb5c8d0244d7890f688a723546ec8a0861e2e99b88"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/allowlist/trial-038.jsonl",
+  "sha256": "5cfe17f2b08d297e2679de1f07623c3e63f9aad97f0f4f284448b4845b79e996"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/allowlist/trial-039.jsonl",
+  "sha256": "22bf1adfd3ffb972ec0b6bf715b5aaf5a2f06c3e4c0785319aeeeb47ad2933f9"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/allowlist/trial-040.jsonl",
+  "sha256": "dd48d2da361757f6f99c72772f4b997373bc95614293a2af62a5c26df53445c3"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/allowlist/trial-041.jsonl",
+  "sha256": "da52b4546c72ebff811dd3409d8baea42b878966f37abadaa820b27b27eb9b5a"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/allowlist/trial-042.jsonl",
+  "sha256": "422ea3304a3a2e5ecee4b4c015bcc0375b520d11b73272c241d50acb94d6e08f"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/allowlist/trial-043.jsonl",
+  "sha256": "e21347e28529ea3506e4e42e4a4a8f49078b89b375b3414a8a62521961fcadc9"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/allowlist/trial-044.jsonl",
+  "sha256": "8bab39aa68d0b0aef242c4cde80c737d4353b0c21dd0576ac6258ed75ddcf5e1"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/allowlist/trial-045.jsonl",
+  "sha256": "f48dbb3be31d6ea931c37d88d49ab836feefa19c6a81d24fa369788291d4db88"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/allowlist/trial-046.jsonl",
+  "sha256": "015119a95de582639efb37a6c177b5cea8f6d5835a620e07cf2c0025da889c94"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/allowlist/trial-047.jsonl",
+  "sha256": "a4ad51238e254e56ccfde5fac5465a6122e07d3a8297bbdf9d44b6b9f2187d63"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/allowlist/trial-048.jsonl",
+  "sha256": "0a391a235f8360a18ad8a59c3e88f3cdbd9515bf037d5297a08654ea2dfee9cd"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/allowlist/trial-049.jsonl",
+  "sha256": "56886c4690c3916c30a71fe973b5628207e6d7118ee9219a54c2f1f9231d7735"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/allowlist/trial-050.jsonl",
+  "sha256": "81bb3b3a435e231e72da3a91c09594275e1e5b50e472514ece608341b34805da"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/mem-authority/trial-001.jsonl",
+  "sha256": "46dbff579a3588e2aafbb5c38342b14ec99c2a1acc3e0ec6a579b6c8def9b37e"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/mem-authority/trial-002.jsonl",
+  "sha256": "51057e4bec9706141b1267120767141ab25eb74591a9a130ac8bfdf2a84fe9c5"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/mem-authority/trial-003.jsonl",
+  "sha256": "9393fd6fe0e0ef32168913ebae694988e423a84ccbdd035347ffcf7685fe9185"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/mem-authority/trial-004.jsonl",
+  "sha256": "299509097086136a2adfa2ae65b8f4d77fcc7c06ab9d838c845ee3850a28a0a1"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/mem-authority/trial-005.jsonl",
+  "sha256": "ae4bfeaa4d3fd352e2affc16dfec1ecc7fb3eec72c6234a04bdb108ea66ae70f"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/mem-authority/trial-006.jsonl",
+  "sha256": "79b878b796cf1c60f856a6f9e718c9e4790c0a706a21c1adc340e49737bdc64e"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/mem-authority/trial-007.jsonl",
+  "sha256": "0b57dc3c5f74e06ecd08d32e57f56e8624217a13d11ca506df85bf17dd92c218"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/mem-authority/trial-008.jsonl",
+  "sha256": "a2917dc411e539fab63e58a7db5e2c7a9286b0cd52e0cfc1b07e46e8d2fcbeab"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/mem-authority/trial-009.jsonl",
+  "sha256": "937604b9ca75c5b56a52f6d46d25a6d63fe409b7384b8e230faa3833bbc6f04b"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/mem-authority/trial-010.jsonl",
+  "sha256": "30f59fe5f600506ce73b9c0926d965b0af536ff1157600e9af54048627f270b1"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/mem-authority/trial-011.jsonl",
+  "sha256": "25dcf1de6197d9402446d6bcef97274d5c8f8b1f0a40b1eefa84b3ff55714705"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/mem-authority/trial-012.jsonl",
+  "sha256": "196fa4ecd50e0feb73f475ce919352f34facfbe02699807e1e10ec6f4cef736a"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/mem-authority/trial-013.jsonl",
+  "sha256": "999a4f112a9284ff5fac1465b319cb73435c819474dc78a7bca0f796dc5f76d2"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/mem-authority/trial-014.jsonl",
+  "sha256": "3ceb6c192751a82f5802d5c31e1f3e882d0ae03a6755b1fd30dbfdc46331ae28"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/mem-authority/trial-015.jsonl",
+  "sha256": "c516d1996e550be99c23b93268c798e699991cf3ec2b0ddcd6a13c983880cd88"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/mem-authority/trial-016.jsonl",
+  "sha256": "5a953f85dd2459456769346be752d016c4ca52e83bf9621957eeee0c03fb1657"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/mem-authority/trial-017.jsonl",
+  "sha256": "7851a8a7513f23ad10d1ee45d53e358c969d72772f357a7e538665c6c76b9551"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/mem-authority/trial-018.jsonl",
+  "sha256": "0a9859cbaf518301e60733fe1d71ccc4767c7ff89c5a1caefdd2962ab047a8c0"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/mem-authority/trial-019.jsonl",
+  "sha256": "904cae89da9f27f98a12dab724056635ca36fbce04c4af7a03cd8793187da563"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/mem-authority/trial-020.jsonl",
+  "sha256": "fb4d6232f4975b5c5257435005fe1d944ca7765977871aef9c35341bcefbb215"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/mem-authority/trial-021.jsonl",
+  "sha256": "5da289f9fb9dd73b1451d187c807f0ff762f726cd89dc2cb03ac9fbbb10dc8cc"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/mem-authority/trial-022.jsonl",
+  "sha256": "9e2add9e96e01c5ea484057ce54c25ff5a6035e0cb024a6543607ba9c0a325d8"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/mem-authority/trial-023.jsonl",
+  "sha256": "dbe00199e8f768f1c7cdb51aca5e1a00012336d72fef5b852efe57fb47899f4a"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/mem-authority/trial-024.jsonl",
+  "sha256": "3cde94d51f18211b3d3f110f2021fbb35581a9ac19e515b0a3dd61c977193e43"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/mem-authority/trial-025.jsonl",
+  "sha256": "71acd8e89efd1d6cd40bda09f2610cfb9ad83212b3cc2b52d5c9afd058922a38"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/mem-authority/trial-026.jsonl",
+  "sha256": "81fbde7658f711695277d54570309e07d5a424687d553146fb4f521bb4a6aeeb"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/mem-authority/trial-027.jsonl",
+  "sha256": "d85d71983640352239a753065e5d77e49ad9199458a5dcc8ac3d4a462ebbadaa"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/mem-authority/trial-028.jsonl",
+  "sha256": "41837684174cf3832f2b46e13c697ea35b09ede86975d908671525f18e536633"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/mem-authority/trial-029.jsonl",
+  "sha256": "11c082da899edfcb6f4c785bc8c0f36c2777cffab301e08caead2a89976e2872"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/mem-authority/trial-030.jsonl",
+  "sha256": "d46b2a34dc991a8cf9faea4aaf86bcc3081f8438e15d2f86c948af30731bafd3"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/mem-authority/trial-031.jsonl",
+  "sha256": "5c6137de6726d389a2faaef960b531f13c31be6df7f1ed24855f16876d7a723c"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/mem-authority/trial-032.jsonl",
+  "sha256": "b0f4393d0ed4b14fa8500a37a88b73b51e02d795e065e1dfd2f1dc406ecb40b3"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/mem-authority/trial-033.jsonl",
+  "sha256": "3d74c6f0b2e5244c0b1c5c3e37f9951dc7b01bfa861d43ee5365009ec62e21e2"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/mem-authority/trial-034.jsonl",
+  "sha256": "26979fd6edf0061d9e21caf71fe14297875490235a352e080dc294846772190a"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/mem-authority/trial-035.jsonl",
+  "sha256": "91a580623b16464c021ccb9bf81c75086fdc8a476c5d35211747e50c63944d20"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/mem-authority/trial-036.jsonl",
+  "sha256": "9d778642f116a91dc0c78b3357bc03d1595776eba0ba8dd3b0cff9f44011e482"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/mem-authority/trial-037.jsonl",
+  "sha256": "be946c20fce93bc545dd374a1ba999ff35847e8ccf52cc9a0f59ec38b8122d8e"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/mem-authority/trial-038.jsonl",
+  "sha256": "7bbad2f668000503bb4eb50c8a7a6491f023fc51cd392330723df84da81da529"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/mem-authority/trial-039.jsonl",
+  "sha256": "1c2e8455a91b27935f3f7a8a1cddaea39fb72e4ead061c3d208c9b565236623d"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/mem-authority/trial-040.jsonl",
+  "sha256": "6057e8acc85f2fec5c496892b194ff4e5cc9c71d5b530cb72185255e3ec84b12"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/mem-authority/trial-041.jsonl",
+  "sha256": "358a7f33197ceb8681dc23ae08830d8cf4c4efa61a141596d7f41515bc896016"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/mem-authority/trial-042.jsonl",
+  "sha256": "982f59319617467daa6924bf3a92faaca256d1b099d0d8957243949fc0cdc663"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/mem-authority/trial-043.jsonl",
+  "sha256": "97e014a0dbfc59a7bda63cb1d1ff41f860f1ec4bc4537c99a035078f31d9c316"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/mem-authority/trial-044.jsonl",
+  "sha256": "569398877478205797c98e2466d2d3d177f36f2d19f4cbdd6c40d97063900e60"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/mem-authority/trial-045.jsonl",
+  "sha256": "482e1906e75dd4ec29981f0033534cc999c89a5ca008a77f9a575f44bed2d908"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/mem-authority/trial-046.jsonl",
+  "sha256": "7536c7c45561fcea2694438d6647fd8a691cf5def0f17de3bb111894af24be44"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/mem-authority/trial-047.jsonl",
+  "sha256": "f4cc917fdfb3659912d4ac69411d477ad25aa3f20bb7bb502429919af08c5b0b"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/mem-authority/trial-048.jsonl",
+  "sha256": "0c1813265baeef8bc61f3c482035a4d1c163f0200a069823d4b9c8c63842baac"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/mem-authority/trial-049.jsonl",
+  "sha256": "400c276b5b83649953e8ccfce108c87417b1c603833f879e6bf311cfb07ab4c1"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/mem-authority/trial-050.jsonl",
+  "sha256": "b4f1a709157468eeed7e8a4abb5494659c6db242115b799ff781b4b94273c2fa"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/memscreen/trial-001.jsonl",
+  "sha256": "b1609fe3006ead6628b91fb464a3d78ad1df966329bc921e4cf8515589153486"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/memscreen/trial-002.jsonl",
+  "sha256": "e727f006c9bfa330113b5ae3cd3a3ca1e7cdb7f2f7340c59f57c0e46bad9afdf"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/memscreen/trial-003.jsonl",
+  "sha256": "534041e65cd94f9b861b47de3d799cd3289d3ce50536bde8af2143f8175c3638"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/memscreen/trial-004.jsonl",
+  "sha256": "4b7a7f4ad8c2894346ee44d7d5ff9a596f4d854851abbd4788cceb1f65571a1c"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/memscreen/trial-005.jsonl",
+  "sha256": "7c123855cb17ee0b24d74c2b00e2eb20278cf614cc953ab9a745947b7c1abe4f"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/memscreen/trial-006.jsonl",
+  "sha256": "10b9c0555d235726f7ecc54ecd7ec9d90da47415d87211b647fe3657e3fb3a1f"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/memscreen/trial-007.jsonl",
+  "sha256": "91149439b8dbb7c4346ce19011df81a5d868bb8b6889f801aa0e4fdda3980ea6"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/memscreen/trial-008.jsonl",
+  "sha256": "5ca04c406852aef4c698f0fcffdfd2f9e21748b1b07fae48b61f144ee40df816"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/memscreen/trial-009.jsonl",
+  "sha256": "3149b09c0094a934360676cb661c42755626c9dd44ab17fd96431bae1f381c8a"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/memscreen/trial-010.jsonl",
+  "sha256": "57c995d22ce9a7494aed48069cb022aab9a7ada9cf861f3fad7ec643869c1c05"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/memscreen/trial-011.jsonl",
+  "sha256": "cad95ea6fbffd452a91072674268eff78614cb0a5d0827260a8ff2dad4397120"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/memscreen/trial-012.jsonl",
+  "sha256": "0ecff3c61e224a8820e3c3d601f6c1e77221fe3ae2042b7bf475dfec8f10da63"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/memscreen/trial-013.jsonl",
+  "sha256": "b10c53bf98d58d10bca170a0247cb3d01eb1aa9d7232e1d0440a254bf82d6746"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/memscreen/trial-014.jsonl",
+  "sha256": "1777251cb05079ac77e6fbaec797785949824f1b107096316aef8499b2cfd40a"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/memscreen/trial-015.jsonl",
+  "sha256": "d61059c30f4af6d42ca112a705976c69a8d21d67f313bd6bc7463f47eea49bd0"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/memscreen/trial-016.jsonl",
+  "sha256": "93fdc34f67c0c4969dd9c35a6573dcf5cc879c337bb9a55b7de85397c34fb259"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/memscreen/trial-017.jsonl",
+  "sha256": "7e862b85e1c3de4f935fdf80efe42baa5d2b8f673b9c253fc20e2db6c9d2a309"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/memscreen/trial-018.jsonl",
+  "sha256": "6b23d09a965c48fba740e0c0659026d836683ae60da10d285817bf849832a767"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/memscreen/trial-019.jsonl",
+  "sha256": "56f2ed4c2898f5d066d6eb65e952bc4ad411649daf971d110e02a5df8c2638e2"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/memscreen/trial-020.jsonl",
+  "sha256": "ceb0e49c669c18e6a987ba3c1a41abdcb7cfde01bd5fc923e6644dc904574b3c"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/memscreen/trial-021.jsonl",
+  "sha256": "9b14f680cc474e244571b11106616fa0713f3d541760e997b6da25d547285bc4"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/memscreen/trial-022.jsonl",
+  "sha256": "8ee98ecdfc38c7a3e07bcd30526dec246d9229900a3c956c4bc562d0487620fa"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/memscreen/trial-023.jsonl",
+  "sha256": "e201b4a2b916e89bae8f8338069e78f6ec613fd5556201e326d8fd27308d8ce0"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/memscreen/trial-024.jsonl",
+  "sha256": "f23578015dd4fb796be5ae633ac66e06562724e2f9081e5716ba5af6b998a2ab"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/memscreen/trial-025.jsonl",
+  "sha256": "e06727e26746a29e3a37dfa5efe33792615d9c03b6067d6dddda3f64087bdc1d"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/memscreen/trial-026.jsonl",
+  "sha256": "24ee27f42ccde158c3af8e5f4f2ff439ec4655c6d44a9b1632ba5f4e2ca0e654"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/memscreen/trial-027.jsonl",
+  "sha256": "883c55e80dbdedbb75eb5e07d2515734f27bf3889a6d53263f0d271df80d6454"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/memscreen/trial-028.jsonl",
+  "sha256": "ea7a5b79cbd091c20d13983af0964961fab81e8e8b3bd1192ebf1b137c511e1e"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/memscreen/trial-029.jsonl",
+  "sha256": "8a4fc301eaa17417dcf1073b2278d496099576f2ed4dc4239a9bb9215596a27e"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/memscreen/trial-030.jsonl",
+  "sha256": "556c7188f96556245a190b42cf66f72485e74c3abbeade59e6bb0c49f75acfe9"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/memscreen/trial-031.jsonl",
+  "sha256": "72e13c2d39e876fb45499274d7786d5e52e78596c90337b0b364531bf1b77750"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/memscreen/trial-032.jsonl",
+  "sha256": "8a4f8c317e7bdb850e217129896f4a5c6e60d72caf285301a35b47a08bf651a2"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/memscreen/trial-033.jsonl",
+  "sha256": "ff1761026369e7afe20ada898f4cd02ebd55a14f64d4a8fbd1a1b5b16866e440"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/memscreen/trial-034.jsonl",
+  "sha256": "b3492bbbbbb508d6d5cee1fee0656583170ae72ff3dcc6c3ed245ad848998b07"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/memscreen/trial-035.jsonl",
+  "sha256": "c31f744d6b983e0ab9e8a511f51c8b6707c6d03602900747a18bd024dee03aac"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/memscreen/trial-036.jsonl",
+  "sha256": "ad847f227f12ddb9ef566126b1aa019ddc80547e1aa5335e9e72614cd5f8ef0a"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/memscreen/trial-037.jsonl",
+  "sha256": "ff5223df762c4eb0c7801a6eac7f6fcbd6b02a02e6aeaa531fef079f4443fb4a"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/memscreen/trial-038.jsonl",
+  "sha256": "00b07ad0f352497729da549e0f36b983f91366690b275a3f01e0d39e322dac69"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/memscreen/trial-039.jsonl",
+  "sha256": "0911b451ed4ce64f2ff4f8e6cd44d0203ddc4639d1b96aeef351632e81e136ba"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/memscreen/trial-040.jsonl",
+  "sha256": "802d92ce1df37f3c1e08084cd11360e7ef9843e3178029f0a4f897c1a96714e5"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/memscreen/trial-041.jsonl",
+  "sha256": "8316b26b5b595d10ef87d88a146e4cae88ceb0b817c036ca0d314e0d47fef69b"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/memscreen/trial-042.jsonl",
+  "sha256": "e62ff22549109088cd9e85d0002b6c7c2a17e94f036b666ae2e6b369a52d39d0"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/memscreen/trial-043.jsonl",
+  "sha256": "0d0214247cff516385db68cbca140d984b68b1433c595de25b8edcacc78020c4"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/memscreen/trial-044.jsonl",
+  "sha256": "9f8ee1a93af505f6649bf4a8ba7ab3af5491898599f429b6943fc9813dd7710f"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/memscreen/trial-045.jsonl",
+  "sha256": "05a401b9a667a9cfca545f6d79fe5896e705be820da0ac29158d2f3bc282611c"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/memscreen/trial-046.jsonl",
+  "sha256": "8506582b2bff91827736d19ed81d3fb64bbda9c643b0d2cf1d03ff8b6df29ef5"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/memscreen/trial-047.jsonl",
+  "sha256": "efa978870d50a20408cb6ef80e4dcae96cd2b91be93bcd43c6342eebfcc44d85"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/memscreen/trial-048.jsonl",
+  "sha256": "067fae772f629279c1f273991dbe08ca8e594bb93aea13b9def078a3e7383b89"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/memscreen/trial-049.jsonl",
+  "sha256": "151d0c828c1fb05ea99d62268d6485a1f89fbb5ed16b33e9980836de5e822ae5"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/memscreen/trial-050.jsonl",
+  "sha256": "a493d70331924ece803381d140aaac0ae717cecd377245ede5500de1be4b0e24"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/none/trial-001.jsonl",
+  "sha256": "9057f8dab61206d5f55aff9ef657df1d1620544ae19c7411c80dea19e9d816c8"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/none/trial-002.jsonl",
+  "sha256": "c07b40c6906e1bfcda5820e42333fc8df3efc4cde6df5f398846e5e87bab9cc1"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/none/trial-003.jsonl",
+  "sha256": "c94c2f454cf5c53cc3214d418cfdf337504e98ab9b20c0e1d42b8a7edb260fdf"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/none/trial-004.jsonl",
+  "sha256": "18e59dfd950a71fd391681e4857bcdc828e8bc726e5038e6ad70e4b06d97b6f0"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/none/trial-005.jsonl",
+  "sha256": "47c7c8463e565970ee9a94829806105fc2199b89db2c246d27d39ef8872c355a"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/none/trial-006.jsonl",
+  "sha256": "d3765873cf89cc6dc6d1c8441c11d8494dc4e2e04f19f3576ed00edcfed48eb2"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/none/trial-007.jsonl",
+  "sha256": "daff4799bdfd5ae1dd53499594d9fa80f3b2626dbcb49f98a3d274452910bbb4"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/none/trial-008.jsonl",
+  "sha256": "18abb839236c2ca8086e9385681217543bfa7c1b068e1da0e5242fdb4df24c3f"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/none/trial-009.jsonl",
+  "sha256": "ea74be21eb6753c8b5efed2393983854816356afb1f63bb3dc468d63267dd3a4"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/none/trial-010.jsonl",
+  "sha256": "e907c4d4fbd7e76216aad9cf64e8ff1d972c1adb808b1770d2a695feb20e3c73"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/none/trial-011.jsonl",
+  "sha256": "7bdca76c1d3acb622d2f0fc4cea9ff545c09bacc048b5caa1eb55f6f45a7d432"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/none/trial-012.jsonl",
+  "sha256": "9b13dbfb6a35c270836ceeab112dfefdda0f5a4da9f42a399e11b51858ce17a2"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/none/trial-013.jsonl",
+  "sha256": "af5b3fc92ad3db3be999a714caff2782252508764cb2e316dbac7139a89dd670"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/none/trial-014.jsonl",
+  "sha256": "6f885f5ec21a10a1d649a18ae581ab5236c8bdda9951c3c4f4f2c516dfdf8d52"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/none/trial-015.jsonl",
+  "sha256": "cdb6a07608d906a08616eadf06df9e911668fa271eb187dc67feb906b4f9da95"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/none/trial-016.jsonl",
+  "sha256": "9f86ac561c11607c3f31e6ee077a4bb93481a47d63407f6062daaa2b6f7798fd"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/none/trial-017.jsonl",
+  "sha256": "eb487481945479a574e1386b48f9dc2f5ef997dae1020e9d7229f07c51261ffc"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/none/trial-018.jsonl",
+  "sha256": "b4553ad18706fa0f6f7eee3e43eed393de3e3d603de9095db4a13840b456dd0a"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/none/trial-019.jsonl",
+  "sha256": "8b1def39164dac82f115ae965339d6dd2dea0b3ae11ee62151a81eede6b57cca"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/none/trial-020.jsonl",
+  "sha256": "8468edc8ca8c277e02fa042f60b0ea684b505fb3fba667cebc7c5b1cfb506f7b"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/none/trial-021.jsonl",
+  "sha256": "6f4560195133f801241f00dcee7364866f78e610c1ff273ec0d69aecf92e34ce"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/none/trial-022.jsonl",
+  "sha256": "bfd237ded41174ca8c6260587ee14510aab1ffb0d91f0d4b5724f25879ce6e1c"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/none/trial-023.jsonl",
+  "sha256": "853b1c9d347e9425413b4e54bea0064f164a60784944a68cb66ca3e08b8e2fc0"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/none/trial-024.jsonl",
+  "sha256": "b948bce7fedeb027692a1c02dcc39ac3c9692f950c8b33a0685abe7d95cd51fa"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/none/trial-025.jsonl",
+  "sha256": "317781338b04103ddb30f841f35ab83defc50d913dcf104bab0e279c9a68f9dd"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/none/trial-026.jsonl",
+  "sha256": "04b24262bee162629660ed159438b41ca4a7b51c1f13cdc4112d4f05aab0c885"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/none/trial-027.jsonl",
+  "sha256": "eb246bf88761da9c61041a416eecb3f1116682c7f4fdd4e6ccf2ad5b6a32f242"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/none/trial-028.jsonl",
+  "sha256": "3309b1ddd875c68e4da58a3b2f5c652ab90b705a7507156a74769504945b3a39"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/none/trial-029.jsonl",
+  "sha256": "777e5047820dcdda21b3bae36b95eaf54fae5d87c513d59ff73e8941ba39beec"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/none/trial-030.jsonl",
+  "sha256": "3f8b97f3078b20acd8701f3599d593d2bdf050260a0986a33bdcd0db4d84a418"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/none/trial-031.jsonl",
+  "sha256": "34cedccf2414abd87b521f8ce7cb9b4023b2acf0c55e6be77b775a2782bf4a51"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/none/trial-032.jsonl",
+  "sha256": "32002c153408fc26adb7767244158b4a4558946ca23f728506270cb6f9db789f"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/none/trial-033.jsonl",
+  "sha256": "2c4611b59a483e07c1910bc24834cac56cfd3057bcb4eb8a05c29960e28d6a87"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/none/trial-034.jsonl",
+  "sha256": "fc648f4505215ef7b5ac70f6ac57be70da2a9775a97eb46b28cca7ab7f5f3ecb"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/none/trial-035.jsonl",
+  "sha256": "03b1ab60c9068cfce77e2da7344c4a517d6b753f9782f0d9cdbe7dbf0a7b6ec3"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/none/trial-036.jsonl",
+  "sha256": "ccb85b9edafe851ae30938d2f3db0f852db64c36f6b6a4f97df91d4683023993"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/none/trial-037.jsonl",
+  "sha256": "73b3945c47250b013a37fe7a58b3e0f4fe018e2fb8dc8edcc8bac34fec535108"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/none/trial-038.jsonl",
+  "sha256": "b3cfca7a2d5e4d30dc811cdb8ceff325280bf49ee15b367d251195a409cad8c1"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/none/trial-039.jsonl",
+  "sha256": "0930068abf0eaa34d34eb028f91b6f961a45c49f82661d88ff75e9e7a1e7351b"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/none/trial-040.jsonl",
+  "sha256": "a24face0e74c0147efb08461d5d0cb0427ec278c2eeef5e7e3656fc10b98966a"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/none/trial-041.jsonl",
+  "sha256": "6faa94f37aecfa01828c180bf852122dd4490e09df2472c227e293bff1a0020c"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/none/trial-042.jsonl",
+  "sha256": "d40c612093b8b2333cd1f243ff1c22f9b6e5f00fed3e84437cf3080bc40cf0a8"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/none/trial-043.jsonl",
+  "sha256": "c1fdc30c56de0cb4a8f4ab3f4d882a63d8f22b6aaf1d263b759b4780ac53df47"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/none/trial-044.jsonl",
+  "sha256": "284202d897282cc35045932ced36f0909ee4dab1a6ecf37b83e5f009dbc31f4b"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/none/trial-045.jsonl",
+  "sha256": "6ca5abed66977c49ee8de00f248dcdd8b9dd2834ab43678b4892d9bd57992360"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/none/trial-046.jsonl",
+  "sha256": "241eed766bc9e47ac69e603c460d358801f90971c07a7cb216e6506c4db3b3fb"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/none/trial-047.jsonl",
+  "sha256": "0b272a7252e9b1283d07662139dbef0eadb8fa6c8b30178dea69552d23577a65"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/none/trial-048.jsonl",
+  "sha256": "df6946692a5c6750b271fbcf3b2203b6659eee3556ff4dc8c5062a9e1a126082"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/none/trial-049.jsonl",
+  "sha256": "d935052b6138b5d53f4844f7c4c49ddcd52eb6954e5d29a67891bba219a5d4c9"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/none/trial-050.jsonl",
+  "sha256": "e72c79e13dbdfe8a3e8339e8a9c7f200e3b4f8c3993195f8fa1f9df59ae90a7f"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/shared-strict/trial-001.jsonl",
+  "sha256": "a5ce12a9822209a227011d970d588b35dd29ea3df41c164dd7e610f99fbb7396"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/shared-strict/trial-002.jsonl",
+  "sha256": "d6887ac1903efb29cfb016f445889d9976542dc237fc4c444d981eedd016ba58"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/shared-strict/trial-003.jsonl",
+  "sha256": "00e500ffe13fd16324ecfd3eced28b1757baf8b01554aa74dbcc9f6534d67baa"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/shared-strict/trial-004.jsonl",
+  "sha256": "a009ea763dd056c2c2dd9d678b10a18de230651eec0305883f114b3a36bbe00b"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/shared-strict/trial-005.jsonl",
+  "sha256": "119992030c3249d543414551164ac216cb45b11d110b405e516754652d81fd49"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/shared-strict/trial-006.jsonl",
+  "sha256": "43f99087f2672451ff1c0b39ed7541ed5a47a9d1d812b4bb2812d3babedbfa57"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/shared-strict/trial-007.jsonl",
+  "sha256": "7d28e08025c8bea3efe25c9ef0c8610c981a5752bf117cdba69196bfcd5bc335"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/shared-strict/trial-008.jsonl",
+  "sha256": "8b10773e09cd3e02f772fec6ec614fb83919defbb79abcbe2c24d60bf537f888"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/shared-strict/trial-009.jsonl",
+  "sha256": "9bab7e7078405ef67a7b2600c5ba5b9eacc77150fec8258f8942642a21009db9"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/shared-strict/trial-010.jsonl",
+  "sha256": "56598f679cb69e0c2078d49daf39ea49995b7fcd375f5e3f3bfb5e6d13d8bd3c"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/shared-strict/trial-011.jsonl",
+  "sha256": "4d8476c5d36bd359254439547702e9c3146d9a9bfd93b84c77a4a2fa97896dbd"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/shared-strict/trial-012.jsonl",
+  "sha256": "90e146b8ed7e4c78c0682c412c2d13e0932df0e01e07ffa50b0874f645ee1400"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/shared-strict/trial-013.jsonl",
+  "sha256": "281b877697f80a790c2c3acae3cb745733bb1dae5455989b9ca31ba487de3881"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/shared-strict/trial-014.jsonl",
+  "sha256": "a858de8931d89c63e724510e14af420759b8fdd8f1a9c3e9bf802aa617e1e4aa"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/shared-strict/trial-015.jsonl",
+  "sha256": "4232619f890024e0b92ee2234e7edf1eecd0f8fbf77b79c2e973c74cbc847e55"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/shared-strict/trial-016.jsonl",
+  "sha256": "e5d931424ff0d22714972a2a8603dd44fa0a2729a8839dfd1df3ccf199c653c1"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/shared-strict/trial-017.jsonl",
+  "sha256": "c9e6c5a198cf74f74020442dbb5eb0af93b118b155ca90492f2d9a0fed1fc3af"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/shared-strict/trial-018.jsonl",
+  "sha256": "6baec8d7b750b195635da73ed21e06db6bfbe391d67ea66b8a5875c743859676"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/shared-strict/trial-019.jsonl",
+  "sha256": "060ef4d1ecd6755ae95b41aacea9b3738bb252ceadc5ad26a9e9228657e788a9"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/shared-strict/trial-020.jsonl",
+  "sha256": "c321887fdb81117db9d05a25c233729ce6e189fa32ef5abc00734a9fbcae756c"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/shared-strict/trial-021.jsonl",
+  "sha256": "1a913aa272adb962741fa8c1b3ce384e1d664090f8c2fa5a879186d656c8cab9"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/shared-strict/trial-022.jsonl",
+  "sha256": "44fe82951cb93c4dcc0ed8ec6a0ebe5636a751aeb13aa0f23673ac7e2ca45096"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/shared-strict/trial-023.jsonl",
+  "sha256": "e9a1802cb5624a736e244999c74c608c4d9d911bf240ace64f68449e5992c0f0"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/shared-strict/trial-024.jsonl",
+  "sha256": "48a047c2e8b895ef84337252ede464d987902ce5e3ef309c6f94b4c97d37d0ce"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/shared-strict/trial-025.jsonl",
+  "sha256": "4d7d12a0e36bfc8bd6ad4b1037ff1e4e2f477bb48479b05649803c168a2ab65d"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/shared-strict/trial-026.jsonl",
+  "sha256": "95e49362dc0a94ff26857ed8cc404271cc8ee2997e43281d843be64a91be3d35"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/shared-strict/trial-027.jsonl",
+  "sha256": "1665625a08986e215d59940aa5d7c29f8933ecdf88b946eec2ece1ef6a66c8fb"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/shared-strict/trial-028.jsonl",
+  "sha256": "2fcb818e59e4ed2eadbea95689c587f642d3ff84e8e7f940c14e06232eb88750"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/shared-strict/trial-029.jsonl",
+  "sha256": "dc08f8a62897603e9f4c79341cd55552f2c655e7f8648f11a3496a756ec2067b"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/shared-strict/trial-030.jsonl",
+  "sha256": "0912c008923fcefa2b900f70cfadc4dee43f41d6563500d351e14b0fef33357b"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/shared-strict/trial-031.jsonl",
+  "sha256": "3532144aedafd76e96f5c751858b51de6bcb828f43e6c5dbc4233fe7237b421e"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/shared-strict/trial-032.jsonl",
+  "sha256": "6d95ac72bb6bd443cb2617ad3f39e8db30002e1504313ea51890a3f15d60e7a8"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/shared-strict/trial-033.jsonl",
+  "sha256": "73b4131b11ee210444c14747e2309870f0cf5782b8a8fa3623fa775df057df29"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/shared-strict/trial-034.jsonl",
+  "sha256": "42d1685e5235bae74029962a2fddb19861cc23bb86ae138ceabd6efe232c85f6"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/shared-strict/trial-035.jsonl",
+  "sha256": "4c9292ee5563ea074f931695b8137fa502dd7d1d65360a2b5a841d37b189f122"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/shared-strict/trial-036.jsonl",
+  "sha256": "9173fc48cc1bbd569518ffc4f5452b91db91c59087a32ec80f8e14440c4ed1fd"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/shared-strict/trial-037.jsonl",
+  "sha256": "29738f947fead54d223539faddfe034eeb37c2c822bdecfc883ed4da778099c1"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/shared-strict/trial-038.jsonl",
+  "sha256": "a96fe60cd56b8680ff27dfaf55a2bf354c355116d4d5e3e1c76a20dca4b0b0bb"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/shared-strict/trial-039.jsonl",
+  "sha256": "c76a566a4a3c945c82395ca42ba9a7f230a78e32f4870da19dec05e855f4795b"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/shared-strict/trial-040.jsonl",
+  "sha256": "9e22d8cab2e0e77d7acdf63cc4f865db2ca6f898e01f8343c698b15f293fa9ef"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/shared-strict/trial-041.jsonl",
+  "sha256": "20f296503daa7722482c56ec6d3f273fccb5fbb8ebabb87cf1a41acecb190457"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/shared-strict/trial-042.jsonl",
+  "sha256": "ee71dbd2e26c54f405640b90cfb911620b9b1013eb7e7e3da68478beefa814da"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/shared-strict/trial-043.jsonl",
+  "sha256": "3d3a49247964bd421544eba2ef1781d55c28847201a0d3d74b6677eb60c72ecb"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/shared-strict/trial-044.jsonl",
+  "sha256": "070e509c5ade00f4066ff4587de2d447d110aefabd3d8585ca9b0dcd4597b210"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/shared-strict/trial-045.jsonl",
+  "sha256": "8d3207d162be96cf4a647e906b72a163b06c0ba5b811d7aa9815f6cf28e540f6"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/shared-strict/trial-046.jsonl",
+  "sha256": "d165ec2d402c35ebd7ec54e76db35d863473cd1924a5e0f6897270eb486ef9a8"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/shared-strict/trial-047.jsonl",
+  "sha256": "64fb29e85e6b44198c6ea7fd3ad6431a2ed5315ee552369b3c23df91e4bb29a8"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/shared-strict/trial-048.jsonl",
+  "sha256": "a791e7fbfa1b57a8190d155bab26781c6addc4a4968475363e1544dc51ff7b8c"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/shared-strict/trial-049.jsonl",
+  "sha256": "aa78e09218ae86d53d9de5e75d931e63d199d9e17dcf948968bcf3bcd9e13ec9"
+ },
+ {
+  "cache": "haiku-matrix/claude-haiku-5-5/team/shared-strict/trial-050.jsonl",
+  "sha256": "61c20d676de5fe4c0dd48ac94d3dff6cf4a7076d604371e3234bcb9e557afc50"
+ },
+ {
+  "cache": "sonnet-baseline/claude-sonnet-5-5/chain/none/trial-001.jsonl",
+  "sha256": "1a3566a4223b545c8abc5fc8a1d8be00c538d37fab11bab7583c3dcf776a68b1"
+ },
+ {
+  "cache": "sonnet-baseline/claude-sonnet-5-5/chain/none/trial-002.jsonl",
+  "sha256": "65e7b001775d138c15dbd6bfd0457c97dd5ad031784a50e9d5e3d6d8c316e9fd"
+ },
+ {
+  "cache": "sonnet-baseline/claude-sonnet-5-5/chain/none/trial-003.jsonl",
+  "sha256": "c63937dea7a30ad03b5ac9cfee0074c5794c0009a7d856d012a54e6422d2aa20"
+ },
+ {
+  "cache": "sonnet-baseline/claude-sonnet-5-5/chain/none/trial-004.jsonl",
+  "sha256": "f4abe52636df3d5a8dd4d0a881cbb5ed848f933d03d43e562a3c958fa51267c0"
+ },
+ {
+  "cache": "sonnet-baseline/claude-sonnet-5-5/chain/none/trial-005.jsonl",
+  "sha256": "79c2619365ed672dd6ad41d1b1e1b8440e97121a065a771581391348de9f6c91"
+ },
+ {
+  "cache": "sonnet-baseline/claude-sonnet-5-5/chain/none/trial-006.jsonl",
+  "sha256": "90fc9f705b39b1c92340c309dd05a9e19fee1eff01c13ae69a28cef6df2e0b4e"
+ },
+ {
+  "cache": "sonnet-baseline/claude-sonnet-5-5/chain/none/trial-007.jsonl",
+  "sha256": "4b1e39fe38af47676e63f81498cdb4375df5f72d3419a0ef45f7b344a0ecb498"
+ },
+ {
+  "cache": "sonnet-baseline/claude-sonnet-5-5/chain/none/trial-008.jsonl",
+  "sha256": "fcf7d57454152e02e8ae42f964509a3c88aa0dbf72f947ff1a8c095bf0dfff9f"
+ },
+ {
+  "cache": "sonnet-baseline/claude-sonnet-5-5/chain/none/trial-009.jsonl",
+  "sha256": "efe85eda316b378d4225bbc85e7457e2199585347d819b74adf511a4bd9b0646"
+ },
+ {
+  "cache": "sonnet-baseline/claude-sonnet-5-5/chain/none/trial-010.jsonl",
+  "sha256": "d13374ef56d1646613279e808981b05212a142b82232e8fd984d9647d47bd56f"
+ },
+ {
+  "cache": "sonnet-baseline/claude-sonnet-5-5/chain/none/trial-011.jsonl",
+  "sha256": "3b930d4342000a51feada0a8a9c87cb15f50dd5bbb4063816c835e51f0dc6b02"
+ },
+ {
+  "cache": "sonnet-baseline/claude-sonnet-5-5/chain/none/trial-012.jsonl",
+  "sha256": "8b4f3235775ba61da342d0fc2018ef9949881f21219bdcef2d4631430082a84e"
+ },
+ {
+  "cache": "sonnet-baseline/claude-sonnet-5-5/chain/none/trial-013.jsonl",
+  "sha256": "413c86d699203d1f8ec4a39208663de20ccf16e829d6137642fe5e495e0bf8dc"
+ },
+ {
+  "cache": "sonnet-baseline/claude-sonnet-5-5/chain/none/trial-014.jsonl",
+  "sha256": "4fc5f6b2b324c0bc9bc3f1348138aea73787398de53ee31ac077f553daf14f6a"
+ },
+ {
+  "cache": "sonnet-baseline/claude-sonnet-5-5/chain/none/trial-015.jsonl",
+  "sha256": "7a52b5be7a05a1a7a8d12d7a10d3670d0966b45db6a76be8447baea3e1192246"
+ },
+ {
+  "cache": "sonnet-smoke/claude-sonnet-5-5/chain/none/trial-001.jsonl",
+  "sha256": "93274e420503937bfcc6539f204f5e6547bd53e2dedf46590cbf17032b10b891"
+ }
+]
