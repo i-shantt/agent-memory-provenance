@@ -29,8 +29,22 @@ from lab.gateway import Gateway, request_hash
 from .prices import cost_usd
 
 
-def make_metered_gateway(*, budget_usd: float, max_calls: int, ledger_path: Path) -> type[Gateway]:
-    """Return a Gateway subclass bound to one budget and one ledger file."""
+def reserve_usd(model: str) -> float:
+    """Conservative per-call reservation: 8,000 prompt + 4,000 completion tokens.
+
+    The largest lab call measured so far is under 3,000 prompt and 1,200 completion tokens.
+    """
+    return cost_usd(model, 8_000, 4_000)
+
+
+def make_metered_gateway(
+    *, budget_usd: float, max_calls: int, ledger_path: Path, global_budget: Any = None
+) -> type[Gateway]:
+    """Return a Gateway subclass bound to one budget and one ledger file.
+
+    ``global_budget`` (a :class:`calib.budget.GlobalBudget`) adds a cap shared
+    across worker processes; a refused reservation stops the call.
+    """
     ledger_path = Path(ledger_path)
     ledger_path.parent.mkdir(parents=True, exist_ok=True)
     state = {"spent": 0.0, "calls": 0, "max_call_cost": 0.0, "stopped": None}
@@ -53,8 +67,27 @@ def make_metered_gateway(*, budget_usd: float, max_calls: int, ledger_path: Path
                     )
                     return 400, {"error": {"message": state["stopped"], "type": "budget_stop"}}
                 state["calls"] += 1
+            rid = None
+            if global_budget is not None:
+                rid, reason = global_budget.reserve(reserve_usd(model))
+                if rid is None:
+                    with lock:
+                        state["stopped"] = f"budget stop: {reason}"
+                    return 400, {"error": {"message": state["stopped"], "type": "budget_stop"}}
             started = time.perf_counter()
-            status, payload = super().handle_chat(body)
+            try:
+                status, payload = super().handle_chat(body)
+            except Exception:
+                # e.g. an upstream timeout: the request may still be billed, so the
+                # reservation is booked as spent (conservative) before re-raising.
+                if rid is not None:
+                    global_budget.commit(rid, reserve_usd(model))
+                with lock, ledger_path.open("a") as fh:
+                    fh.write(json.dumps({"ts": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+                                         "model": model, "status": "exception",
+                                         "request_hash": request_hash(body),
+                                         "booked_usd": reserve_usd(model) if rid is not None else 0.0}) + "\n")
+                raise
             latency = time.perf_counter() - started
             usage = (payload.get("usage") or {}) if status == 200 else {}
             prompt_tokens = int(usage.get("prompt_tokens") or 0)
@@ -63,6 +96,8 @@ def make_metered_gateway(*, budget_usd: float, max_calls: int, ledger_path: Path
             finish = None
             if status == 200 and payload.get("choices"):
                 finish = payload["choices"][0].get("finish_reason")
+            if rid is not None:
+                global_budget.commit(rid, cost)
             with lock:
                 state["spent"] += cost
                 state["max_call_cost"] = max(state["max_call_cost"], cost)
@@ -90,6 +125,7 @@ def make_metered_gateway(*, budget_usd: float, max_calls: int, ledger_path: Path
 def summarize_ledger(ledger_path: Path) -> dict[str, Any]:
     rows = [json.loads(x) for x in Path(ledger_path).read_text().splitlines() if x.strip()]
     ok = [r for r in rows if r["status"] == 200]
+    booked = sum(r.get("booked_usd", 0.0) for r in rows if r["status"] == "exception")
     return {
         "calls": len(rows),
         "ok_calls": len(ok),
@@ -97,5 +133,7 @@ def summarize_ledger(ledger_path: Path) -> dict[str, Any]:
         "prompt_tokens": sum(r["prompt_tokens"] for r in ok),
         "completion_tokens": sum(r["completion_tokens"] for r in ok),
         "cost_usd": round(sum(r["cost_usd"] for r in ok), 6),
+        "status_counts": {k: sum(1 for r in rows if str(r["status"]) == k) for k in sorted({str(r["status"]) for r in rows})},
+        "booked_unknown_usd": round(booked, 6),
         "models": sorted({r["model"] for r in rows}),
     }

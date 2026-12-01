@@ -4,12 +4,12 @@ LAB_SHA := 30bcfdf
 VENV    := .venv
 PY      := $(VENV)/bin/python
 
-.PHONY: setup check-pin lab-tests reproduce test
+.PHONY: setup check-pin lab-tests reproduce score report test check
 
 setup: check-pin
 	python3 -m venv $(VENV)
 	$(PY) -m pip install -q --upgrade pip
-	$(PY) -m pip install -q -e "$(LAB)[dev]" -e ".[dev]"
+	$(PY) -m pip install -q -c constraints.txt -e "$(LAB)[dev]" -e ".[dev]"
 
 check-pin:
 	git submodule update --init $(LAB)
@@ -23,6 +23,17 @@ lab-tests:
 reproduce:
 	$(PY) -m calib.reproduce
 
+# Rescore the committed per-trial results with the lab's score_run (offline).
+score:
+	$(PY) -m calib.score
+
+# Regenerate results/analysis.json, the cache manifest and the README blocks.
+report: score
+	$(PY) -m calib.report
+
 # Our tests (offline).
 test:
 	$(PY) -m pytest
+
+# Everything CI checks; CI then runs `git diff --exit-code`.
+check: reproduce report test
