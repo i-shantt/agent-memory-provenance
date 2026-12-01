@@ -1,0 +1,3 @@
+[submodule "third_party/break-your-agents-memory"]
+	path = third_party/break-your-agents-memory
+	url = https://github.com/ArmorerLabs/break-your-agents-memory.git

@@ -1,0 +1,16 @@
+# secrets: never committed
+.env
+.env.*
+
+# local environment
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+
+# run outputs and live recordings (large; small summaries are copied into results/)
+runs/
+caches/

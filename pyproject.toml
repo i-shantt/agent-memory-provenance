@@ -1,0 +1,18 @@
+[project]
+name = "armorer-memory-calibration"
+version = "0.1.0"
+description = "Re-runs the live calibration of ArmorerLabs/break-your-agents-memory on Claude models with more trials, using the lab's own scorer, pass rule and scenarios unchanged."
+requires-python = ">=3.10"
+license = { text = "Apache-2.0" }
+# The lab itself (third_party/break-your-agents-memory) is installed separately; see the Makefile.
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[tool.setuptools]
+packages = ["calib"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
