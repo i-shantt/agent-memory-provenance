@@ -29,10 +29,10 @@ class _Stub:
         stub = self
 
         class Handler(BaseHTTPRequestHandler):
-            def log_message(self, *a):  # noqa: D401
+            def log_message(self, *a):
                 pass
 
-            def do_POST(self):  # noqa: N802
+            def do_POST(self):
                 body = json.loads(self.rfile.read(int(self.headers["Content-Length"])))
                 with stub.lock:
                     stub.n += 1
