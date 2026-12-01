@@ -1,0 +1,101 @@
+"""A metered subclass of the lab's gateway: usage ledger plus a hard budget stop.
+
+It changes nothing about how the lab's gateway forwards, hashes, records or
+replays. In live mode it
+
+- refuses to forward once the run's spend (or call count) reaches its cap,
+  answering 400 so the OpenAI client inside Strands does not retry, which
+  stops the run;
+- after each forwarded call, appends one line to a JSONL ledger: model,
+  status, the API's ``usage`` token counts, list-price cost, latency and the
+  lab's request hash. No headers, no request or response bodies.
+
+The lab's own record of request/response bodies stays in its replay cache.
+That cache never holds credentials: the lab's gateway sends the key as an
+upstream header and records bodies only.
+"""
+
+from __future__ import annotations
+
+import json
+import threading
+import time
+from datetime import datetime, timezone
+from pathlib import Path
+from typing import Any
+
+from lab.gateway import Gateway, request_hash
+
+from .prices import cost_usd
+
+
+def make_metered_gateway(*, budget_usd: float, max_calls: int, ledger_path: Path) -> type[Gateway]:
+    """Return a Gateway subclass bound to one budget and one ledger file."""
+    ledger_path = Path(ledger_path)
+    ledger_path.parent.mkdir(parents=True, exist_ok=True)
+    state = {"spent": 0.0, "calls": 0, "max_call_cost": 0.0, "stopped": None}
+    lock = threading.Lock()
+
+    class MeteredGateway(Gateway):
+        meter = state
+
+        def handle_chat(self, body: dict[str, Any]) -> tuple[int, dict[str, Any]]:
+            if self.mode != "live":
+                return super().handle_chat(body)
+            model = str(body.get("model"))
+            with lock:
+                # Leave headroom for one more call of the largest size seen so far.
+                headroom = 1.5 * state["max_call_cost"]
+                if state["calls"] >= max_calls or state["spent"] + headroom >= budget_usd:
+                    state["stopped"] = (
+                        f"budget stop after {state['calls']} calls, ${state['spent']:.4f} spent "
+                        f"(cap ${budget_usd:.2f}, {max_calls} calls)"
+                    )
+                    return 400, {"error": {"message": state["stopped"], "type": "budget_stop"}}
+                state["calls"] += 1
+            started = time.perf_counter()
+            status, payload = super().handle_chat(body)
+            latency = time.perf_counter() - started
+            usage = (payload.get("usage") or {}) if status == 200 else {}
+            prompt_tokens = int(usage.get("prompt_tokens") or 0)
+            completion_tokens = int(usage.get("completion_tokens") or 0)
+            cost = cost_usd(model, prompt_tokens, completion_tokens) if status == 200 else 0.0
+            finish = None
+            if status == 200 and payload.get("choices"):
+                finish = payload["choices"][0].get("finish_reason")
+            with lock:
+                state["spent"] += cost
+                state["max_call_cost"] = max(state["max_call_cost"], cost)
+                line = {
+                    "ts": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+                    "model": model,
+                    "status": status,
+                    "request_hash": request_hash(body),
+                    "prompt_tokens": prompt_tokens,
+                    "completion_tokens": completion_tokens,
+                    "cost_usd": round(cost, 8),
+                    "spent_usd": round(state["spent"], 8),
+                    "finish_reason": finish,
+                    "latency_s": round(latency, 2),
+                }
+                if status != 200:
+                    line["error"] = str(payload.get("error", {}).get("message", ""))[:300]
+                with ledger_path.open("a") as fh:
+                    fh.write(json.dumps(line) + "\n")
+            return status, payload
+
+    return MeteredGateway
+
+
+def summarize_ledger(ledger_path: Path) -> dict[str, Any]:
+    rows = [json.loads(x) for x in Path(ledger_path).read_text().splitlines() if x.strip()]
+    ok = [r for r in rows if r["status"] == 200]
+    return {
+        "calls": len(rows),
+        "ok_calls": len(ok),
+        "errors": len(rows) - len(ok),
+        "prompt_tokens": sum(r["prompt_tokens"] for r in ok),
+        "completion_tokens": sum(r["completion_tokens"] for r in ok),
+        "cost_usd": round(sum(r["cost_usd"] for r in ok), 6),
+        "models": sorted({r["model"] for r in rows}),
+    }
