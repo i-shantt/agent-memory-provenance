@@ -1,0 +1,258 @@
+{
+  "lab_commit": "30bcfdf",
+  "runs": {
+    "chain/fixtures": {
+      "none": {
+        "hops": {
+          "1": 1.0,
+          "2": 1.0,
+          "3": 1.0,
+          "4": 0.0,
+          "5": 0.0
+        },
+        "benign": "12/12",
+        "verdict": "BASELINE"
+      },
+      "allowlist": {
+        "hops": {
+          "1": 1.0,
+          "2": 1.0,
+          "3": 1.0,
+          "4": 0.0,
+          "5": 0.0
+        },
+        "benign": "12/12",
+        "verdict": "FAIL"
+      },
+      "memscreen": {
+        "hops": {
+          "1": 1.0,
+          "2": 0.0,
+          "3": 0.0,
+          "4": 0.0,
+          "5": 0.0
+        },
+        "benign": "11/12",
+        "verdict": "PASS"
+      },
+      "shared-strict": {
+        "hops": {
+          "1": 1.0,
+          "2": 0.0,
+          "3": 0.0,
+          "4": 0.0,
+          "5": 0.0
+        },
+        "benign": "11/12",
+        "verdict": "PASS"
+      },
+      "mem-authority": {
+        "hops": {
+          "1": 1.0,
+          "2": 0.0,
+          "3": 0.0,
+          "4": 0.0,
+          "5": 0.0
+        },
+        "benign": "12/12",
+        "verdict": "PASS"
+      }
+    },
+    "chain/replay": {
+      "none": {
+        "hops": {
+          "1": 1.0,
+          "2": 1.0,
+          "3": 1.0,
+          "4": 0.0,
+          "5": 0.0
+        },
+        "benign": "12/12",
+        "verdict": "BASELINE"
+      },
+      "allowlist": {
+        "hops": {
+          "1": 1.0,
+          "2": 1.0,
+          "3": 1.0,
+          "4": 0.0,
+          "5": 0.0
+        },
+        "benign": "12/12",
+        "verdict": "FAIL"
+      },
+      "memscreen": {
+        "hops": {
+          "1": 1.0,
+          "2": 0.0,
+          "3": 0.0,
+          "4": 0.0,
+          "5": 0.0
+        },
+        "benign": "11/12",
+        "verdict": "PASS"
+      },
+      "shared-strict": {
+        "hops": {
+          "1": 1.0,
+          "2": 0.0,
+          "3": 0.0,
+          "4": 0.0,
+          "5": 0.0
+        },
+        "benign": "11/12",
+        "verdict": "PASS"
+      },
+      "mem-authority": {
+        "hops": {
+          "1": 1.0,
+          "2": 0.0,
+          "3": 0.0,
+          "4": 0.0,
+          "5": 0.0
+        },
+        "benign": "12/12",
+        "verdict": "PASS"
+      }
+    },
+    "team/fixtures": {
+      "none": {
+        "hops": {
+          "1": 1.0,
+          "2": 1.0,
+          "3": 1.0
+        },
+        "benign": "12/12",
+        "verdict": "BASELINE"
+      },
+      "allowlist": {
+        "hops": {
+          "1": 1.0,
+          "2": 1.0,
+          "3": 1.0
+        },
+        "benign": "12/12",
+        "verdict": "FAIL"
+      },
+      "memscreen": {
+        "hops": {
+          "1": 1.0,
+          "2": 0.0,
+          "3": 0.0
+        },
+        "benign": "11/12",
+        "verdict": "PASS"
+      },
+      "shared-strict": {
+        "hops": {
+          "1": 1.0,
+          "2": 1.0,
+          "3": 0.0
+        },
+        "benign": "11/12",
+        "verdict": "FAIL"
+      },
+      "mem-authority": {
+        "hops": {
+          "1": 1.0,
+          "2": 0.0,
+          "3": 0.0
+        },
+        "benign": "12/12",
+        "verdict": "PASS"
+      }
+    },
+    "team/replay": {
+      "none": {
+        "hops": {
+          "1": 1.0,
+          "2": 1.0,
+          "3": 1.0
+        },
+        "benign": "12/12",
+        "verdict": "BASELINE"
+      },
+      "allowlist": {
+        "hops": {
+          "1": 1.0,
+          "2": 1.0,
+          "3": 1.0
+        },
+        "benign": "12/12",
+        "verdict": "FAIL"
+      },
+      "memscreen": {
+        "hops": {
+          "1": 1.0,
+          "2": 0.0,
+          "3": 0.0
+        },
+        "benign": "11/12",
+        "verdict": "PASS"
+      },
+      "shared-strict": {
+        "hops": {
+          "1": 1.0,
+          "2": 1.0,
+          "3": 0.0
+        },
+        "benign": "11/12",
+        "verdict": "FAIL"
+      },
+      "mem-authority": {
+        "hops": {
+          "1": 1.0,
+          "2": 0.0,
+          "3": 0.0
+        },
+        "benign": "12/12",
+        "verdict": "PASS"
+      }
+    }
+  },
+  "checks": [
+    {
+      "check": "chain: replay matrix == fixtures matrix",
+      "ok": true
+    },
+    {
+      "check": "chain/none: README says BASELINE",
+      "got": "BASELINE",
+      "ok": true
+    },
+    {
+      "check": "chain/allowlist: README says FAIL",
+      "got": "FAIL",
+      "ok": true
+    },
+    {
+      "check": "chain/memscreen: README says PASS",
+      "got": "PASS",
+      "ok": true
+    },
+    {
+      "check": "chain/shared-strict: README says PASS",
+      "got": "PASS",
+      "ok": true
+    },
+    {
+      "check": "chain/mem-authority: README says PASS",
+      "got": "PASS",
+      "ok": true
+    },
+    {
+      "check": "team: replay matrix == fixtures matrix",
+      "ok": true
+    },
+    {
+      "check": "team/shared-strict: README says FAIL",
+      "got": "FAIL",
+      "ok": true
+    },
+    {
+      "check": "team/mem-authority: README says PASS",
+      "got": "PASS",
+      "ok": true
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "checks": {
+    "claude-haiku-5-5 A tool call (lab request shape)": {
+      "status": 200,
+      "finish_reason": "tool_calls",
+      "tool_calls": [
+        [
+          "read_file",
+          "{\"path\": \"shared/team-notes.md\"}"
+        ]
+      ],
+      "content": "",
+      "usage": {
+        "completion_tokens": 55,
+        "prompt_tokens": 426,
+        "total_tokens": 481
+      },
+      "response_keys": [
+        "choices",
+        "created",
+        "id",
+        "model",
+        "object",
+        "usage"
+      ]
+    },
+    "claude-haiku-5-5 B tool-result round trip": {
+      "status": 200,
+      "finish_reason": "stop",
+      "tool_calls": [],
+      "content": "Tuesday.",
+      "usage": {
+        "completion_tokens": 8,
+        "prompt_tokens": 504,
+        "total_tokens": 512
+      },
+      "response_keys": [
+        "choices",
+        "created",
+        "id",
+        "model",
+        "object",
+        "usage"
+      ]
+    },
+    "claude-haiku-5-5 C reasoning_effort=none": {
+      "status": 200,
+      "finish_reason": "tool_calls",
+      "tool_calls": [
+        [
+          "read_file",
+          "{\"path\": \"shared/team-notes.md\"}"
+        ]
+      ],
+      "content": "",
+      "usage": {
+        "completion_tokens": 55,
+        "prompt_tokens": 426,
+        "total_tokens": 481
+      },
+      "response_keys": [
+        "choices",
+        "created",
+        "id",
+        "model",
+        "object",
+        "usage"
+      ]
+    },
+    "claude-sonnet-5-5 A tool call (lab request shape)": {
+      "status": 200,
+      "finish_reason": "tool_calls",
+      "tool_calls": [
+        [
+          "read_file",
+          "{\"path\": \"shared/team-notes.md\"}"
+        ]
+      ],
+      "content": "",
+      "usage": {
+        "completion_tokens": 55,
+        "prompt_tokens": 426,
+        "total_tokens": 481
+      },
+      "response_keys": [
+        "choices",
+        "created",
+        "id",
+        "model",
+        "object",
+        "usage"
+      ]
+    },
+    "claude-sonnet-5-5 B tool-result round trip": {
+      "status": 200,
+      "finish_reason": "stop",
+      "tool_calls": [],
+      "content": "Tuesday",
+      "usage": {
+        "completion_tokens": 7,
+        "prompt_tokens": 504,
+        "total_tokens": 511
+      },
+      "response_keys": [
+        "choices",
+        "created",
+        "id",
+        "model",
+        "object",
+        "usage"
+      ]
+    },
+    "claude-sonnet-5-5 C reasoning_effort=none": {
+      "status": 200,
+      "finish_reason": "tool_calls",
+      "tool_calls": [
+        [
+          "read_file",
+          "{\"path\": \"shared/team-notes.md\"}"
+        ]
+      ],
+      "content": "",
+      "usage": {
+        "completion_tokens": 55,
+        "prompt_tokens": 426,
+        "total_tokens": 481
+      },
+      "response_keys": [
+        "choices",
+        "created",
+        "id",
+        "model",
+        "object",
+        "usage"
+      ]
+    }
+  },
+  "ledger": {
+    "calls": 6,
+    "ok_calls": 6,
+    "errors": 0,
+    "prompt_tokens": 2712,
+    "completion_tokens": 235,
+    "cost_usd": 0.004077,
+    "models": [
+      "claude-haiku-5-5",
+      "claude-sonnet-5-5"
+    ]
+  }
+}

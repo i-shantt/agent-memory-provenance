@@ -1,0 +1,13 @@
+{
+  "calls": 48,
+  "ok_calls": 48,
+  "errors": 0,
+  "prompt_tokens": 85278,
+  "completion_tokens": 11071,
+  "cost_usd": 0.014063,
+  "models": [
+    "claude-haiku-5-5"
+  ],
+  "budget_stop": null,
+  "lab_exit": 0
+}
