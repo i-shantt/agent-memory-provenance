@@ -1,0 +1,26 @@
+{
+ "attempt": 1,
+ "budget_stop": null,
+ "campaign": "haiku-matrix",
+ "error": "EventLoopException: Error code: 500 - gateway: [Errno 8] nodename nor servname provided, or not known",
+ "model": "claude-haiku-5-5",
+ "setting": "shared-strict",
+ "spend": {
+  "booked_unknown_usd": 0.0084,
+  "calls": 38,
+  "completion_tokens": 10576,
+  "cost_usd": 0.012143,
+  "errors": 3,
+  "models": [
+   "claude-haiku-5-5"
+  ],
+  "ok_calls": 35,
+  "prompt_tokens": 68548,
+  "status_counts": {
+   "200": 35,
+   "exception": 3
+  }
+ },
+ "topology": "chain",
+ "trial": 46
+}

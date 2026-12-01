@@ -1,0 +1,28 @@
+{
+  "haiku-matrix-claude-haiku-5-5-chain": {
+    "settings_identical": true,
+    "trials": {
+      "allowlist": 50,
+      "mem-authority": 50,
+      "memscreen": 50,
+      "none": 50,
+      "shared-strict": 50
+    }
+  },
+  "haiku-matrix-claude-haiku-5-5-team": {
+    "settings_identical": true,
+    "trials": {
+      "allowlist": 50,
+      "mem-authority": 50,
+      "memscreen": 50,
+      "none": 50,
+      "shared-strict": 50
+    }
+  },
+  "sonnet-baseline-claude-sonnet-5-5-chain": {
+    "settings_identical": true,
+    "trials": {
+      "none": 15
+    }
+  }
+}
