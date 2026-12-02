@@ -131,7 +131,7 @@ def main(argv: list[str] | None = None) -> int:
             if code == 3:
                 stop.set()
                 return "budget stop"
-            time.sleep(5 * attempt)  # back off before a retry
+            time.sleep(30 * attempt)  # back off before a retry (long enough to ride out a short network outage)
         return "failed"
 
     started = time.time()

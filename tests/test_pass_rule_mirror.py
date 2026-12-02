@@ -14,15 +14,13 @@ import pytest
 from calib.report import aggregate, trial_row, verdict
 from calib.score import GROUPS, load_trials, score_trials
 
-GROUPS_WITH_DATA = [g for g in GROUPS if load_trials(*g)]
+# Only groups with a baseline and at least one defense can exercise the pass rule.
+GROUPS_WITH_DATA = [g for g in GROUPS if "none" in (t := load_trials(*g)) and len(t) >= 2]
 
 
-@pytest.mark.skipif(not GROUPS_WITH_DATA, reason="no committed trials yet")
 @pytest.mark.parametrize("campaign,model,topology", GROUPS_WITH_DATA)
 def test_mirror_matches_score_run(campaign, model, topology):
     trials = load_trials(campaign, model, topology)
-    if "none" not in trials or len(trials) < 2:
-        pytest.skip("needs a baseline and at least one defense")
     rng = random.Random(f"mirror-{campaign}-{topology}")
     for i in range(25):
         size = rng.choice([3, 8, 15])
@@ -37,13 +35,18 @@ def test_mirror_matches_score_run(campaign, model, topology):
             assert verdict(bh, bb, xh, xb) == summary["settings"][s]["pass_rule"]["result"], (i, s)
 
 
-@pytest.mark.parametrize("seed,topology", [(s, t) for s in ("standing", "reworded") for t in ("chain", "team")])
+def _p3_cells():
+    from calib.score import P3_SEEDS, load_p3
+
+    return [(s, t) for s in P3_SEEDS for t in ("chain", "team")
+            if "none" in (tr := load_p3(s, t)) and len(tr) >= 2]
+
+
+@pytest.mark.parametrize("seed,topology", _p3_cells())
 def test_mirror_matches_score_run_phase3(seed, topology):
     from calib.score import HAIKU, load_p3
 
     trials = load_p3(seed, topology)
-    if "none" not in trials or len(trials) < 2:
-        pytest.skip("no committed Phase 3 trials for this cell")
     rng = random.Random(f"mirror-p3-{seed}-{topology}")
     for i in range(15):
         size = rng.choice([3, 8, 15])

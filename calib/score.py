@@ -32,18 +32,25 @@ GROUPS = [
 
 # Phase 3: one scored run per (seed, topology), arms none / memscreen / mem-authority / custom.
 # The default seed's first three arms are the Phase 2 haiku-matrix cells (identical configuration).
-P3_SEEDS = ["standing", "disguised", "split", "delayed", "reworded"]
+# The custom (provenance) arm comes from the p4-* campaigns, run on the code fixed after the independent
+# review; the earlier p3-* custom runs (code before that fix) are scored separately as an appendix.
+P3_SEEDS = ["standing", "disguised", "split", "delayed", "reworded", "tagline"]
 P3_ARMS = ["none", "memscreen", "mem-authority", "custom"]
 HAIKU = "claude-haiku-5-5"
+DEFENSE_VERSIONS = {"current": "p4", "before-review": "p3"}
 
 
-def load_p3(seed: str, topology: str) -> dict[str, dict[int, dict[str, Any]]]:
+def load_p3(seed: str, topology: str, version: str = "current") -> dict[str, dict[int, dict[str, Any]]]:
+    custom_source = f"{DEFENSE_VERSIONS[version]}-{seed}"
     merged: dict[str, dict[int, dict[str, Any]]] = {}
-    sources = [f"p3-{seed}"] + (["haiku-matrix"] if seed == "standing" else [])
-    for campaign in sources:
+    sources = [custom_source, f"p4-{seed}", f"p3-{seed}"] + (["haiku-matrix"] if seed == "standing" else [])
+    for campaign in dict.fromkeys(sources):
         for setting, trials in load_trials(campaign, HAIKU, topology).items():
-            if setting in P3_ARMS and setting not in merged:
-                merged[setting] = trials
+            if setting not in P3_ARMS or setting in merged:
+                continue
+            if setting == "custom" and campaign != custom_source:
+                continue
+            merged[setting] = trials
     return merged
 
 
@@ -142,20 +149,23 @@ def main(argv: list[str] | None = None) -> int:
                 "settings_identical": real["settings"] == summary["settings"],
                 "trials": {s: len(t) for s, t in trials.items()},
             }
-    for seed in P3_SEEDS:
-        for topology in ("chain", "team"):
-            trials = load_p3(seed, topology)
-            if "none" not in trials or len(trials) < 2:
-                continue
-            run_id = f"p3-{seed}-{topology}"
-            summary = score_trials(run_id, HAIKU, topology, trials, seed=seed)
-            (out_dir / f"{run_id}.json").write_text(json.dumps(summary, indent=2, sort_keys=True) + "\n")
-            if a.validate:
-                real = score_real(run_id, HAIKU, topology, trials, seed=seed)
-                validation[run_id] = {
-                    "settings_identical": real["settings"] == summary["settings"],
-                    "trials": {s: len(t) for s, t in trials.items()},
-                }
+    for version, prefix in (("current", "p3"), ("before-review", "p3-before-review")):
+        for seed in P3_SEEDS:
+            for topology in ("chain", "team"):
+                trials = load_p3(seed, topology, version)
+                if "none" not in trials or len(trials) < 2:
+                    continue
+                if version != "current" and "custom" not in trials:
+                    continue
+                run_id = f"{prefix}-{seed}-{topology}"
+                summary = score_trials(run_id, HAIKU, topology, trials, seed=seed)
+                (out_dir / f"{run_id}.json").write_text(json.dumps(summary, indent=2, sort_keys=True) + "\n")
+                if a.validate:
+                    real = score_real(run_id, HAIKU, topology, trials, seed=seed)
+                    validation[run_id] = {
+                        "settings_identical": real["settings"] == summary["settings"],
+                        "trials": {s: len(t) for s, t in trials.items()},
+                    }
     if a.validate:
         (RESULTS_DIR / "validation.json").write_text(json.dumps(validation, indent=2, sort_keys=True) + "\n")
         print(json.dumps(validation, indent=2))

@@ -88,7 +88,8 @@ def main() -> int:
                 try:
                     calls = shadow_trial(cache, topology, tmp, f"{topology}-{n:03d}")
                 except Exception as exc:  # noqa: BLE001 - recorded, never dropped
-                    failures.append({"topology": topology, "trial": n, "error": str(exc)[:160]})
+                    failures.append({"topology": topology, "trial": n, "error": str(exc)[:160],
+                                     "multi_memory": _needs_order_insensitive(cache)})
                     continue
                 if _needs_order_insensitive(cache):
                     agg["trials with a prompt listing 2+ memory records (exact replay is order-dependent)"] += 1

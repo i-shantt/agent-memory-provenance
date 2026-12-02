@@ -4,7 +4,7 @@ LAB_SHA := 30bcfdf
 VENV    := .venv
 PY      := $(VENV)/bin/python
 
-.PHONY: setup check-pin lab-tests reproduce fixtures score report test check
+.PHONY: setup check-pin lab-tests reproduce fixtures score report test check verify-live-code
 
 setup: check-pin
 	python3 -m venv $(VENV)
@@ -41,3 +41,8 @@ test:
 
 # Everything CI checks; CI then runs `git diff --exit-code`.
 check: reproduce fixtures report test
+
+# Local only (needs caches/): replay a fixed sample of live defense trials through the committed
+# provenance.py and check each scores identically to its recorded result.
+verify-live-code:
+	$(PY) -m calib.verify_live

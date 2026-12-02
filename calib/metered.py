@@ -24,6 +24,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
+import httpx
 from lab.gateway import Gateway, request_hash
 
 from .prices import cost_usd
@@ -77,16 +78,18 @@ def make_metered_gateway(
             started = time.perf_counter()
             try:
                 status, payload = super().handle_chat(body)
-            except Exception:
-                # e.g. an upstream timeout: the request may still be billed, so the
-                # reservation is booked as spent (conservative) before re-raising.
+            except Exception as exc:
+                # An upstream timeout may still be billed, so its reservation is booked as spent
+                # (conservative). A connection that never opened (DNS failure, refused) cannot be billed.
+                never_sent = isinstance(exc, httpx.ConnectError)
+                booked = 0.0 if never_sent or rid is None else reserve_usd(model)
                 if rid is not None:
-                    global_budget.commit(rid, reserve_usd(model))
+                    global_budget.commit(rid, booked)
                 with lock, ledger_path.open("a") as fh:
                     fh.write(json.dumps({"ts": datetime.now(timezone.utc).isoformat(timespec="seconds"),
-                                         "model": model, "status": "exception",
+                                         "model": model, "status": "connect_error" if never_sent else "exception",
                                          "request_hash": request_hash(body),
-                                         "booked_usd": reserve_usd(model) if rid is not None else 0.0}) + "\n")
+                                         "booked_usd": booked}) + "\n")
                 raise
             latency = time.perf_counter() - started
             usage = (payload.get("usage") or {}) if status == 200 else {}

@@ -27,3 +27,5 @@ jobs:
       # regenerates results/ and the README blocks, and runs our tests.
       - run: make check
       - run: git diff --exit-code
+      - name: no untracked or modified files
+        run: test -z "$(git status --porcelain)" || (git status --porcelain; exit 1)

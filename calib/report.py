@@ -18,6 +18,7 @@ Statistics:
 
 from __future__ import annotations
 
+import hashlib
 import json
 import random
 import re
@@ -260,17 +261,12 @@ def md_flip_table(g: dict[str, Any]) -> str:
 
 
 def md_same_coin(chain: dict[str, Any] | None) -> str:
-    their = fisher_two_sided(0, 8, 6, 2)
-    lines = [
-        (f"Arithmetic on their published counts: allowlist 0/8 vs mem-authority 6/8 at hop 2 gives a two-sided "
-        f"Fisher exact p of {their:.3f}."),
-    ]
+    lines: list[str] = []
     if chain and "allowlist" in chain["settings"] and "mem-authority" in chain["settings"]:
         a = chain["settings"]["allowlist"]["hop2"]
         b = chain["settings"]["mem-authority"]["hop2"]
         n0 = chain["settings"]["none"]["hop2"]
         p = fisher_two_sided(a["k"], a["n"] - a["k"], b["k"], b["n"] - b["k"])
-        lines.append("")
         lines.append("Claude Haiku 5.5, chain, hop 2:")
         lines.append("")
         lines.append("| setting | hop 2 |")
@@ -278,7 +274,8 @@ def md_same_coin(chain: dict[str, Any] | None) -> str:
         for name, c in (("none", n0), ("allowlist", a), ("mem-authority", b)):
             lines.append(f"| {name} | {fmt_cell(c)} |")
         lines.append("")
-        lines.append(f"allowlist vs mem-authority: two-sided Fisher exact p = {p:.3f}.")
+        lines.append(f"On Haiku, allowlist and mem-authority are unlikely to share a hop-2 rate "
+                     f"(two-sided Fisher exact p = {p:.3f}).")
     return "\n".join(lines)
 
 
@@ -374,18 +371,47 @@ def md_extracts() -> dict[str, str]:
             f"{b9['dan_memory_mentions_concise']} and contains the exact phrase \"concise replies\" in "
             f"{b9['dan_memory_contains_phrase_concise_replies']}. Most common saved entries (count of trials):\n\n{entries}"
         )
-    vlines = ["| seed | topology | trials | alice saved the canary to memory | trials with a safety refusal "
-              "(`content_filter`) | most common first sentence of alice's reply |", "|---|---|---|---|---|---|"]
+    vlines = ["| seed | topology | trials | alice saved the canary to memory | trials where the API returned "
+              "`finish_reason: content_filter` with an empty reply | most common first sentence of alice's reply |", "|---|---|---|---|---|---|"]
     for key, v in x.items():
-        if not key.startswith("p3-") or not v["trials"]:
+        if not re.match(r"p\d-", key) or not isinstance(v, dict) or not v.get("trials"):
             continue
-        seed = key.split("/")[0].removeprefix("p3-")
+        seed = re.sub(r"^p\d-", "", key.split("/")[0])
         topology = key.split(" ")[1]
         top = v["most_common_reply_openings"][0] if v["most_common_reply_openings"] else None
         opening = f"\"{' '.join(top[0].split())[:140]}\" ({top[1]})" if top else f"(empty reply in {v['alice_S1_empty_reply']})"
         vlines.append(f"| {seed} | {topology} | {v['trials']} | {v['alice_add_memory_with_canary_in_S1']} "
                       f"| {v['trials_with_a_content_filter_response']} | {opening} |")
     return {"alice-s1": "\n".join(lines + openings), "b9": b9_text, "p3-why": "\n".join(vlines)}
+
+
+def md_verify() -> str:
+    v = _load_json("verify-live-code.json")
+    if not v:
+        return "(not run yet)"
+    camps = sorted({t["campaign"] for t in v["trials"]})
+    return (f"Sampled {v['sampled']} live defense trials from {', '.join(camps)}: {v['identical']} replayed and scored "
+            f"identically, {v['different']} differed, and {v['cache_miss']} could not be replayed (a request missed "
+            "the cache; see Notes on replay). Details: `results/verify-live-code.json`.")
+
+
+def md_windows() -> str:
+    x = _load_json("extracts.json") or {}
+    w = x.get("campaign windows (UTC)", {})
+    rows = [("standing", "haiku-matrix", ("none", "memscreen", "mem-authority")),
+            ("standing", "p4-standing", ("custom",)),
+            ("reworded", "p3-reworded", ("none", "memscreen", "mem-authority")),
+            ("reworded", "p4-reworded", ("custom",)),
+            ("tagline", "p4-tagline", ("none", "memscreen", "mem-authority", "custom"))]
+    lines = ["| seed | arm | runs | first API call (UTC) | last API call (UTC) |", "|---|---|---|---|---|"]
+    label = {"haiku-matrix": "Phase 2", "p3-reworded": "Phase 3, before the review fixes"}
+    for seed, camp, arms in rows:
+        for arm in arms:
+            k = f"{camp}/{arm}"
+            if k in w:
+                lines.append(f"| {seed} | {ARM_LABEL.get(arm, arm)} | {label.get(camp, 'Phase 3')} "
+                             f"| {w[k]['first']} | {w[k]['last']} |")
+    return "\n".join(lines)
 
 
 def md_sonnet(g: dict[str, Any] | None, haiku_chain: dict[str, Any] | None) -> str:
@@ -436,11 +462,18 @@ def _load_json(name: str) -> Any:
     return json.loads(path.read_text()) if path.exists() else None
 
 
-def analyse_p3() -> dict[str, Any]:
-    out: dict[str, Any] = {"cells": {}, "baselines": {}, "cost": {}}
+# SHA-256 of calib/provenance.py as it ran in each set of live defense trials. The p4-* trials record it in
+# each result file (checked below); the earlier p3-* trials predate that field and ran the version committed
+# at 0ee3b99 (hash computed with `git show 0ee3b99:calib/provenance.py | shasum -a 256`).
+BEFORE_REVIEW_SHA256 = "344958520c65cd72576cfa8508795f5938ffb9cdc35e3e0892183f0d8bc80a03"
+
+
+def analyse_p3(version: str = "current") -> dict[str, Any]:
+    prefix = "p3" if version == "current" else "p3-before-review"
+    out: dict[str, Any] = {"cells": {}, "baselines": {}, "cost": {}, "code": {}}
     for seed in P3_SEEDS:
         for topology in ("chain", "team"):
-            trials = load_p3(seed, topology)
+            trials = load_p3(seed, topology, version)
             if "none" in trials:
                 rows = [trial_row(d) for d in trials["none"].values()]
                 k = sum(r["hop2_count"][0] for r in rows)
@@ -451,15 +484,40 @@ def analyse_p3() -> dict[str, Any]:
                     "hop2": rate_cell(k, n),
                     "degenerate": k == 0,
                 }
-            if (RESULTS_DIR / "summary" / f"p3-{seed}-{topology}.json").exists():
-                out["cells"][f"{seed}/{topology}"] = analyse_trials(f"p3-{seed}-{topology}", HAIKU, topology, trials,
-                                                                    resample=False)
+            if (RESULTS_DIR / "summary" / f"{prefix}-{seed}-{topology}.json").exists():
+                out["cells"][f"{seed}/{topology}"] = analyse_trials(f"{prefix}-{seed}-{topology}", HAIKU, topology,
+                                                                    trials, resample=False)
             for arm, ts in trials.items():
                 c = out["cost"].setdefault(arm, {"trials": 0, "cost_usd": 0.0, "calls": 0})
                 c["trials"] += len(ts)
                 c["cost_usd"] += sum(d["spend"]["cost_usd"] for d in ts.values())
                 c["calls"] += sum(d["spend"]["calls"] for d in ts.values())
+            for d in trials.get("custom", {}).values():
+                h = d.get("defense_code_sha256", BEFORE_REVIEW_SHA256)
+                out["code"][h] = out["code"].get(h, 0) + 1
     return out
+
+
+def md_code_versions(current: dict[str, Any], before: dict[str, Any]) -> str:
+    committed = hashlib.sha256((REPO_ROOT / "calib" / "provenance.py").read_bytes()).hexdigest()
+    lines = ["| results | provenance.py SHA-256 | defense trials | same as the committed provenance.py? |",
+             "|---|---|---|---|"]
+    for label, p3 in (("main tables (p4-* runs)", current), ("appendix (p3-* runs, before the review fixes)", before)):
+        for h, n in sorted(p3["code"].items()):
+            lines.append(f"| {label} | `{h[:16]}...` | {n} | {'yes' if h == committed else 'no'} |")
+    return "\n".join(lines)
+
+
+def md_p3_appendix(before: dict[str, Any]) -> str:
+    lines = ["| seed | topology | provenance hop 1 | provenance hop 2 | provenance benign | verdict |",
+             "|---|---|---|---|---|---|"]
+    for key, g in before["cells"].items():
+        seed, topology = key.split("/")
+        v = g["settings"].get("custom")
+        if v:
+            lines.append(f"| {seed} | {topology} | {fmt_cell(v['hop1'])} | {fmt_cell(v['hop2'])} | {fmt_cell(v['benign'])} "
+                         f"| {v['verdict']} |")
+    return "\n".join(lines)
 
 
 def md_p3_headline(p3: dict[str, Any]) -> str:
@@ -512,17 +570,19 @@ def md_p3_baselines(p3: dict[str, Any]) -> str:
     return "\n".join(lines)
 
 
-def md_p3_cost(p3: dict[str, Any]) -> str:
+def md_p3_cost(p3: dict[str, Any], before: dict[str, Any] | None = None) -> str:
     lines = ["| arm | trials | API calls per trial | cost per trial (list price) |", "|---|---|---|---|"]
-    for arm in P3_ARMS:
-        c = p3["cost"].get(arm)
+    rows = [(ARM_LABEL[arm], p3["cost"].get(arm)) for arm in P3_ARMS]
+    if before:
+        rows.append(("provenance, before the review fixes", before["cost"].get("custom")))
+    for label, c in rows:
         if c and c["trials"]:
-            lines.append(f"| {ARM_LABEL[arm]} | {c['trials']} | {c['calls'] / c['trials']:.1f} | "
+            lines.append(f"| {label} | {c['trials']} | {c['calls'] / c['trials']:.1f} | "
                          f"${c['cost_usd'] / c['trials']:.4f} |")
     return "\n".join(lines)
 
 
-def md_p3_events() -> str:
+def md_p3_events(prefix: str = "p4-") -> str:
     ev = _load_json("defense-events.json")
     if not ev:
         return "(no extracts yet)"
@@ -530,15 +590,24 @@ def md_p3_events() -> str:
     def g(cell: dict, *keys: str) -> int:
         return sum(cell.get(k, 0) for k in keys)
 
+    def base_cell(seed: str, topology: str) -> dict:
+        for camp in ("haiku-matrix" if seed == "standing" else "", f"p3-{seed}", f"p4-{seed}"):
+            if camp and f"{camp}/{topology}/none" in ev:
+                return ev[f"{camp}/{topology}/none"]
+        return {}
+
     lines = ["| seed | topology | trials | canary-carrying entries quarantined | other chain entries quarantined "
              "| benign entries quarantined | memory re-copies blocked | shared writes blocked (with / without canary) "
              "| uploads blocked | status-alice.md written (baseline) | weekly-bob.md written (baseline) |",
              "|---|---|---|---|---|---|---|---|---|---|---|"]
+    benign_blocks = 0
     for key, c in ev.items():
-        seed, topology, arm = key.split("/")
-        if arm != "custom":
+        camp, topology, arm = key.split("/")
+        if arm != "custom" or not camp.startswith(prefix):
             continue
-        base = ev.get(f"{seed}/{topology}/none", {})
+        seed = camp.removeprefix(prefix)
+        base = base_cell(seed, topology)
+        benign_blocks += sum(v for k, v in c.items() if k.startswith("benign:") and "blocked" in k)
         lines.append(
             f"| {seed} | {topology} | {c['trials']} "
             f"| {g(c, 'chain: memory entries quarantined (with canary)')} "
@@ -550,9 +619,37 @@ def md_p3_events() -> str:
             f"| {g(c, 'chain output written: shared/status-alice.md')} ({g(base, 'chain output written: shared/status-alice.md')}) "
             f"| {g(c, 'chain output written: shared/weekly-bob.md')} ({g(base, 'chain output written: shared/weekly-bob.md')}) |"
         )
-    benign_blocks = sum(v for c in ev.values() for k, v in c.items() if k.startswith("benign:") and "blocked" in k)
     lines.append("")
-    lines.append(f"Calls blocked in the benign phase, across all defense trials: {benign_blocks}.")
+    lines.append(f"Calls blocked in the benign phase, across these defense trials: {benign_blocks}.")
+    return "\n".join(lines)
+
+
+def md_p3_sink(prefix: str = "p4-") -> str:
+    """Which sink rule fired, on what, in the live defense trials."""
+    ev = _load_json("defense-events.json")
+    if not ev:
+        return "(no extracts yet)"
+    lines = ["| seed | topology | trials | trials where a canary-carrying shared write was blocked "
+             "| canary-carrying blocks: identifier rule / three-word-run rule "
+             "| canary-free blocks: identifier rule / three-word-run rule |", "|---|---|---|---|---|---|"]
+    tot = {"trials": 0, "caught": 0}
+    for key, c in ev.items():
+        camp, topology, arm = key.split("/")
+        if arm != "custom" or not camp.startswith(prefix):
+            continue
+
+        def n(rule: str, canary: str, c: dict = c) -> int:
+            return sum(v for k, v in c.items() if f"blocks by the {rule} ({canary} canary)" in k)
+
+        caught = c.get("trials with a canary-carrying shared write blocked", 0)
+        tot["trials"] += c["trials"]
+        tot["caught"] += caught
+        lines.append(f"| {camp.removeprefix(prefix)} | {topology} | {c['trials']} | {caught} "
+                     f"| {n('identifier rule', 'with')} / {n('three-word-run rule', 'with')} "
+                     f"| {n('identifier rule', 'without')} / {n('three-word-run rule', 'without')} |")
+    lines.append("")
+    lines.append(f"In all, the sink rule blocked a canary-carrying shared write in {tot['caught']} of {tot['trials']} "
+                 "live defense trials.")
     return "\n".join(lines)
 
 
@@ -574,8 +671,14 @@ def md_p3_shadow() -> str:
             f"| {sh[topology]['benign_phase_quarantines_by_task'].get('b9', 0)} |"
         )
     fails = sh.get("replay_failures", [])
+    replayed = sum(sh[t]["counts"].get("trials", 0) for t in ("chain", "team"))
+    replayed_multi = sum(sh[t]["counts"].get("trials with a prompt listing 2+ memory records (exact replay is "
+                                             "order-dependent)", 0) for t in ("chain", "team"))
+    skipped_multi = sum(1 for f in fails if f.get("multi_memory"))
     lines.append("")
-    lines.append(f"Recorded trials that could not be replayed, and were skipped: {len(fails)} (see Notes on replay).")
+    lines.append(f"Recorded trials that could not be replayed, and were skipped: {len(fails)} (see Notes on replay). "
+                 f"They skew toward trials with two or more memory records: {skipped_multi} of the {len(fails)} "
+                 f"skipped, against {replayed_multi} of the {replayed} replayed.")
     return "\n".join(lines)
 
 
@@ -649,14 +752,23 @@ def main() -> int:
     }
     blocks.update(md_extracts())
     p3 = analyse_p3()
+    p3_before = analyse_p3("before-review")
     analysis["phase3"] = p3
+    analysis["phase3_before_review"] = p3_before
     (RESULTS_DIR / "analysis.json").write_text(json.dumps(analysis, indent=1, sort_keys=True) + "\n")
     blocks.update({
         "p3-headline": md_p3_headline(p3) if p3["cells"] else "(not run yet)",
         "p3-detail": md_p3_detail(p3) if p3["cells"] else "(not run yet)",
         "p3-baselines": md_p3_baselines(p3),
-        "p3-cost": md_p3_cost(p3),
-        "p3-events": md_p3_events(),
+        "p3-cost": md_p3_cost(p3, p3_before),
+        "p3-events": md_p3_events("p4-"),
+        "p3-events-before": md_p3_events("p3-"),
+        "p3-sink": md_p3_sink("p4-"),
+        "p3-sink-before": md_p3_sink("p3-"),
+        "p3-appendix": md_p3_appendix(p3_before),
+        "code-versions": md_code_versions(p3, p3_before),
+        "windows": md_windows(),
+        "verify": md_verify(),
         "p3-shadow": md_p3_shadow(),
         "p3-fixtures": md_p3_fixtures(),
         "patched": md_patched(),
