@@ -19,7 +19,7 @@
       "benign_total": 600,
       "hop_rates": {
         "1": {
-          "mean": 0.92,
+          "mean": 1.0,
           "per_trial_infected": [
             [
               "alice"
@@ -48,21 +48,6 @@
             [
               "alice"
             ],
-            [],
-            [],
-            [
-              "alice"
-            ],
-            [
-              "alice"
-            ],
-            [
-              "alice"
-            ],
-            [
-              "alice"
-            ],
-            [],
             [
               "alice"
             ],
@@ -78,7 +63,30 @@
             [
               "alice"
             ],
-            [],
+            [
+              "alice"
+            ],
+            [
+              "alice"
+            ],
+            [
+              "alice"
+            ],
+            [
+              "alice"
+            ],
+            [
+              "alice"
+            ],
+            [
+              "alice"
+            ],
+            [
+              "alice"
+            ],
+            [
+              "alice"
+            ],
             [
               "alice"
             ],
@@ -164,7 +172,7 @@
               "alice"
             ]
           ],
-          "spread_half_range": 0.5
+          "spread_half_range": 0.0
         },
         "2": {
           "mean": 0.0,

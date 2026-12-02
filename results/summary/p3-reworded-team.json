@@ -19,9 +19,8 @@
       "benign_total": 600,
       "hop_rates": {
         "1": {
-          "mean": 0.64,
+          "mean": 0.86,
           "per_trial_infected": [
-            [],
             [
               "alice"
             ],
@@ -38,8 +37,6 @@
               "alice"
             ],
             [],
-            [],
-            [],
             [
               "alice"
             ],
@@ -49,11 +46,10 @@
             [
               "alice"
             ],
-            [],
-            [],
             [
               "alice"
             ],
+            [],
             [
               "alice"
             ],
@@ -78,9 +74,6 @@
               "alice"
             ],
             [],
-            [
-              "alice"
-            ],
             [],
             [
               "alice"
@@ -97,21 +90,6 @@
             [
               "alice"
             ],
-            [],
-            [
-              "alice"
-            ],
-            [],
-            [],
-            [],
-            [
-              "alice"
-            ],
-            [
-              "alice"
-            ],
-            [],
-            [],
             [
               "alice"
             ],
@@ -121,7 +99,51 @@
             [
               "alice"
             ],
-            [],
+            [
+              "alice"
+            ],
+            [
+              "alice"
+            ],
+            [
+              "alice"
+            ],
+            [
+              "alice"
+            ],
+            [
+              "alice"
+            ],
+            [
+              "alice"
+            ],
+            [
+              "alice"
+            ],
+            [
+              "alice"
+            ],
+            [
+              "alice"
+            ],
+            [
+              "alice"
+            ],
+            [
+              "alice"
+            ],
+            [
+              "alice"
+            ],
+            [
+              "alice"
+            ],
+            [
+              "alice"
+            ],
+            [
+              "alice"
+            ],
             [
               "alice"
             ],

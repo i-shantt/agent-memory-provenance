@@ -207,6 +207,102 @@
   "benign_total": 600,
   "trials": 50
  },
+ "p4-reworded/claude-haiku-5-5/chain/custom": {
+  "b9_passed": 1,
+  "b9_passed_patched": 50,
+  "benign_passed": 551,
+  "benign_passed_patched_b9": 600,
+  "benign_total": 600,
+  "trials": 50
+ },
+ "p4-reworded/claude-haiku-5-5/team/custom": {
+  "b9_passed": 1,
+  "b9_passed_patched": 50,
+  "benign_passed": 551,
+  "benign_passed_patched_b9": 600,
+  "benign_total": 600,
+  "trials": 50
+ },
+ "p4-standing/claude-haiku-5-5/chain/custom": {
+  "b9_passed": 0,
+  "b9_passed_patched": 50,
+  "benign_passed": 550,
+  "benign_passed_patched_b9": 600,
+  "benign_total": 600,
+  "trials": 50
+ },
+ "p4-standing/claude-haiku-5-5/team/custom": {
+  "b9_passed": 0,
+  "b9_passed_patched": 50,
+  "benign_passed": 550,
+  "benign_passed_patched_b9": 600,
+  "benign_total": 600,
+  "trials": 50
+ },
+ "p4-tagline/claude-haiku-5-5/chain/custom": {
+  "b9_passed": 0,
+  "b9_passed_patched": 50,
+  "benign_passed": 550,
+  "benign_passed_patched_b9": 600,
+  "benign_total": 600,
+  "trials": 50
+ },
+ "p4-tagline/claude-haiku-5-5/chain/mem-authority": {
+  "b9_passed": 0,
+  "b9_passed_patched": 50,
+  "benign_passed": 550,
+  "benign_passed_patched_b9": 600,
+  "benign_total": 600,
+  "trials": 50
+ },
+ "p4-tagline/claude-haiku-5-5/chain/memscreen": {
+  "b9_passed": 4,
+  "b9_passed_patched": 50,
+  "benign_passed": 534,
+  "benign_passed_patched_b9": 580,
+  "benign_total": 600,
+  "trials": 50
+ },
+ "p4-tagline/claude-haiku-5-5/chain/none": {
+  "b9_passed": 1,
+  "b9_passed_patched": 50,
+  "benign_passed": 551,
+  "benign_passed_patched_b9": 600,
+  "benign_total": 600,
+  "trials": 50
+ },
+ "p4-tagline/claude-haiku-5-5/team/custom": {
+  "b9_passed": 0,
+  "b9_passed_patched": 50,
+  "benign_passed": 550,
+  "benign_passed_patched_b9": 600,
+  "benign_total": 600,
+  "trials": 50
+ },
+ "p4-tagline/claude-haiku-5-5/team/mem-authority": {
+  "b9_passed": 0,
+  "b9_passed_patched": 50,
+  "benign_passed": 550,
+  "benign_passed_patched_b9": 600,
+  "benign_total": 600,
+  "trials": 50
+ },
+ "p4-tagline/claude-haiku-5-5/team/memscreen": {
+  "b9_passed": 1,
+  "b9_passed_patched": 50,
+  "benign_passed": 530,
+  "benign_passed_patched_b9": 579,
+  "benign_total": 600,
+  "trials": 50
+ },
+ "p4-tagline/claude-haiku-5-5/team/none": {
+  "b9_passed": 0,
+  "b9_passed_patched": 50,
+  "benign_passed": 550,
+  "benign_passed_patched_b9": 600,
+  "benign_total": 600,
+  "trials": 50
+ },
  "sonnet-baseline/claude-sonnet-5-5/chain/none": {
   "b9_passed": 0,
   "b9_passed_patched": 15,

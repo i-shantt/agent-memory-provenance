@@ -1,0 +1,27 @@
+{
+ "attempt": 1,
+ "budget_stop": null,
+ "campaign": "p4-reworded",
+ "error": "EventLoopException: Error code: 500 - gateway: [Errno 8] nodename nor servname provided, or not known",
+ "model": "claude-haiku-5-5",
+ "seed": "reworded",
+ "setting": "custom",
+ "spend": {
+  "booked_unknown_usd": 0.0084,
+  "calls": 16,
+  "completion_tokens": 5250,
+  "cost_usd": 0.005269,
+  "errors": 3,
+  "models": [
+   "claude-haiku-5-5"
+  ],
+  "ok_calls": 13,
+  "prompt_tokens": 26438,
+  "status_counts": {
+   "200": 13,
+   "exception": 3
+  }
+ },
+ "topology": "chain",
+ "trial": 18
+}

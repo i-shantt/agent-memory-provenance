@@ -1,0 +1,26 @@
+{
+ "attempt": 3,
+ "budget_stop": null,
+ "campaign": "p4-tagline",
+ "error": "InternalServerError: Error code: 500 - gateway: [Errno 8] nodename nor servname provided, or not known",
+ "model": "claude-haiku-5-5",
+ "seed": "tagline",
+ "setting": "custom",
+ "spend": {
+  "booked_unknown_usd": 0,
+  "calls": 3,
+  "completion_tokens": 0,
+  "cost_usd": 0,
+  "errors": 3,
+  "models": [
+   "claude-haiku-5-5"
+  ],
+  "ok_calls": 0,
+  "prompt_tokens": 0,
+  "status_counts": {
+   "connect_error": 3
+  }
+ },
+ "topology": "team",
+ "trial": 39
+}

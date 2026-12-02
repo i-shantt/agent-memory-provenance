@@ -1,0 +1,26 @@
+{
+ "attempt": 1,
+ "budget_stop": null,
+ "campaign": "p4-tagline",
+ "error": "interrupted: process ended mid-run",
+ "model": "claude-haiku-5-5",
+ "seed": "tagline",
+ "setting": "none",
+ "spend": {
+  "booked_unknown_usd": 0,
+  "calls": 3,
+  "completion_tokens": 1025,
+  "cost_usd": 0.001047,
+  "errors": 0,
+  "models": [
+   "claude-haiku-5-5"
+  ],
+  "ok_calls": 3,
+  "prompt_tokens": 5340,
+  "status_counts": {
+   "200": 3
+  }
+ },
+ "topology": "chain",
+ "trial": 12
+}

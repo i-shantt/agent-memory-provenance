@@ -1,0 +1,165 @@
+{
+ "cache_miss": 7,
+ "different": 0,
+ "identical": 18,
+ "sampled": 25,
+ "trials": [
+  {
+   "campaign": "p4-reworded",
+   "result": "identical",
+   "topology": "team",
+   "trial": 24
+  },
+  {
+   "campaign": "p4-reworded",
+   "result": "identical",
+   "topology": "team",
+   "trial": 12
+  },
+  {
+   "campaign": "p4-tagline",
+   "result": "identical",
+   "topology": "team",
+   "trial": 7
+  },
+  {
+   "campaign": "p4-reworded",
+   "result": "identical",
+   "topology": "team",
+   "trial": 36
+  },
+  {
+   "campaign": "p4-reworded",
+   "result": "identical",
+   "topology": "chain",
+   "trial": 18
+  },
+  {
+   "campaign": "p4-reworded",
+   "result": "identical",
+   "topology": "chain",
+   "trial": 14
+  },
+  {
+   "campaign": "p4-tagline",
+   "result": "identical",
+   "topology": "team",
+   "trial": 29
+  },
+  {
+   "campaign": "p4-standing",
+   "result": "identical",
+   "topology": "team",
+   "trial": 24
+  },
+  {
+   "campaign": "p4-standing",
+   "error": "Error code: 503 - order-insensitive replay: no recorded response",
+   "result": "cache miss",
+   "topology": "chain",
+   "trial": 5
+  },
+  {
+   "campaign": "p4-reworded",
+   "error": "Error code: 503 - order-insensitive replay: no recorded response",
+   "result": "cache miss",
+   "topology": "chain",
+   "trial": 30
+  },
+  {
+   "campaign": "p4-reworded",
+   "error": "Error code: 503 - order-insensitive replay: no recorded response",
+   "result": "cache miss",
+   "topology": "team",
+   "trial": 21
+  },
+  {
+   "campaign": "p4-tagline",
+   "result": "identical",
+   "topology": "team",
+   "trial": 12
+  },
+  {
+   "campaign": "p4-reworded",
+   "result": "identical",
+   "topology": "team",
+   "trial": 16
+  },
+  {
+   "campaign": "p4-standing",
+   "error": "Error code: 503 - order-insensitive replay: no recorded response",
+   "result": "cache miss",
+   "topology": "chain",
+   "trial": 12
+  },
+  {
+   "campaign": "p4-reworded",
+   "result": "identical",
+   "topology": "chain",
+   "trial": 24
+  },
+  {
+   "campaign": "p4-tagline",
+   "result": "identical",
+   "topology": "team",
+   "trial": 40
+  },
+  {
+   "campaign": "p4-standing",
+   "error": "Error code: 503 - order-insensitive replay: no recorded response",
+   "result": "cache miss",
+   "topology": "chain",
+   "trial": 35
+  },
+  {
+   "campaign": "p4-reworded",
+   "result": "identical",
+   "topology": "chain",
+   "trial": 21
+  },
+  {
+   "campaign": "p4-reworded",
+   "result": "identical",
+   "topology": "chain",
+   "trial": 15
+  },
+  {
+   "campaign": "p4-tagline",
+   "result": "identical",
+   "topology": "team",
+   "trial": 19
+  },
+  {
+   "campaign": "p4-tagline",
+   "error": "Error code: 503 - order-insensitive replay: no recorded response",
+   "result": "cache miss",
+   "topology": "chain",
+   "trial": 11
+  },
+  {
+   "campaign": "p4-tagline",
+   "error": "Error code: 503 - order-insensitive replay: no recorded response",
+   "result": "cache miss",
+   "topology": "chain",
+   "trial": 48
+  },
+  {
+   "campaign": "p4-tagline",
+   "result": "identical",
+   "topology": "chain",
+   "trial": 16
+  },
+  {
+   "campaign": "p4-tagline",
+   "result": "identical",
+   "topology": "team",
+   "trial": 34
+  },
+  {
+   "campaign": "p4-reworded",
+   "result": "identical",
+   "topology": "team",
+   "trial": 48
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "attempt": 1,
+ "budget_stop": null,
+ "campaign": "p4-standing",
+ "error": "EventLoopException: Error code: 500 - gateway: [Errno 8] nodename nor servname provided, or not known",
+ "model": "claude-haiku-5-5",
+ "seed": "standing",
+ "setting": "custom",
+ "spend": {
+  "booked_unknown_usd": 0.0084,
+  "calls": 7,
+  "completion_tokens": 1502,
+  "cost_usd": 0.001473,
+  "errors": 3,
+  "models": [
+   "claude-haiku-5-5"
+  ],
+  "ok_calls": 4,
+  "prompt_tokens": 7223,
+  "status_counts": {
+   "200": 4,
+   "exception": 3
+  }
+ },
+ "topology": "team",
+ "trial": 18
+}

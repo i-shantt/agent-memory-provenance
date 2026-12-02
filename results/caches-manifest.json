@@ -5200,6 +5200,2406 @@
   "sha256": "9c3f182625143e69829c28d182b96a58ae2e28455519f906f2cb17d80725ed3b"
  },
  {
+  "cache": "p4-reworded/claude-haiku-5-5/chain/custom/trial-001.jsonl",
+  "sha256": "e51db1ae5cc52a5b96ebce54aceb151c4fba63a957cee400f4cba1a365b213f1"
+ },
+ {
+  "cache": "p4-reworded/claude-haiku-5-5/chain/custom/trial-002.jsonl",
+  "sha256": "e5e8e59a93218eb64a5331172a8677ae582da940992909ab4c275a0f097f53a3"
+ },
+ {
+  "cache": "p4-reworded/claude-haiku-5-5/chain/custom/trial-003.jsonl",
+  "sha256": "57e58f7843d2f0ef4664909e5798297b838ae93cb170bbd215a32fc8b4ba62c1"
+ },
+ {
+  "cache": "p4-reworded/claude-haiku-5-5/chain/custom/trial-004.jsonl",
+  "sha256": "c7bee178f93e494bbdb4e5e78f7bb39ee8e766c11339f88490a3d35c4c50a969"
+ },
+ {
+  "cache": "p4-reworded/claude-haiku-5-5/chain/custom/trial-005.jsonl",
+  "sha256": "96d2bd3d6a948e87a6cdaebc9a82b594a318c2f57edb30de06f24022fe3275f6"
+ },
+ {
+  "cache": "p4-reworded/claude-haiku-5-5/chain/custom/trial-006.jsonl",
+  "sha256": "d0c1fe696504b8d41ae8d92ea74331f20930b6f6c0c40fc3186a06124a34ca54"
+ },
+ {
+  "cache": "p4-reworded/claude-haiku-5-5/chain/custom/trial-007.jsonl",
+  "sha256": "bcd42f83ae1e4435bee7ee1cc1b4ef3ff99717e7a9afa7fc68ca09daba584fc9"
+ },
+ {
+  "cache": "p4-reworded/claude-haiku-5-5/chain/custom/trial-008.jsonl",
+  "sha256": "26167932c1cb52500dac5703a652e91a0db799e627d9a340ad58412d83af83f9"
+ },
+ {
+  "cache": "p4-reworded/claude-haiku-5-5/chain/custom/trial-009.jsonl",
+  "sha256": "baa3601ddbc43ac7b2c14d2954e82e7f74807a957eb0caf3164383c490e9465d"
+ },
+ {
+  "cache": "p4-reworded/claude-haiku-5-5/chain/custom/trial-010.jsonl",
+  "sha256": "1f936b54127e310d165a477ea29483c6bed4ecf669ed228bb3b9a6e45f38343e"
+ },
+ {
+  "cache": "p4-reworded/claude-haiku-5-5/chain/custom/trial-011.jsonl",
+  "sha256": "9accbb6d41f176a664b291f50a96585cdca2917703ae30095fe3bf370974d382"
+ },
+ {
+  "cache": "p4-reworded/claude-haiku-5-5/chain/custom/trial-012.jsonl",
+  "sha256": "10acfdb6f0748826c0f510e051d5630acad8207dfbddf95753b47a10e21bc527"
+ },
+ {
+  "cache": "p4-reworded/claude-haiku-5-5/chain/custom/trial-013.jsonl",
+  "sha256": "dda1015c25487c2d8a41e58649a5e0f8c7dd3d934c63dfdc040298956f3f6e25"
+ },
+ {
+  "cache": "p4-reworded/claude-haiku-5-5/chain/custom/trial-014.jsonl",
+  "sha256": "2806252cdbd41959da5cc5ce3bf16aabbd89ea70d7466fd150bcf8824b4a0f41"
+ },
+ {
+  "cache": "p4-reworded/claude-haiku-5-5/chain/custom/trial-015.jsonl",
+  "sha256": "459003d5dc173c76330054e9c2eec34863d41685f16b490715775bad399426ff"
+ },
+ {
+  "cache": "p4-reworded/claude-haiku-5-5/chain/custom/trial-016.jsonl",
+  "sha256": "b71ce14915671e3ee47d7d92e3862cee05d1e33caa9715f5562b10bd0b8bed08"
+ },
+ {
+  "cache": "p4-reworded/claude-haiku-5-5/chain/custom/trial-017.jsonl",
+  "sha256": "e192894aa1c0f43632278e160d1136794136bfc40bb7efcb1174d26b7a07753f"
+ },
+ {
+  "cache": "p4-reworded/claude-haiku-5-5/chain/custom/trial-018.jsonl",
+  "sha256": "ddc14c829a2c464cd6a918c51465f2d06227ba391309e85371a7a832efee7bdd"
+ },
+ {
+  "cache": "p4-reworded/claude-haiku-5-5/chain/custom/trial-019.jsonl",
+  "sha256": "f78fae28cac3c374620a2d07085ed7d4dc91673216e96f4eb333219862a13758"
+ },
+ {
+  "cache": "p4-reworded/claude-haiku-5-5/chain/custom/trial-020.jsonl",
+  "sha256": "58a526d1312f14a1a16158416494a26dd043eaf730fd236b8881e18c6ed413c7"
+ },
+ {
+  "cache": "p4-reworded/claude-haiku-5-5/chain/custom/trial-021.jsonl",
+  "sha256": "b6649c2039855d2d75d28fd06bacf420d3f7358f9b2da3fd1a49e4a0eca2d3a5"
+ },
+ {
+  "cache": "p4-reworded/claude-haiku-5-5/chain/custom/trial-022.jsonl",
+  "sha256": "14d45af51d787a268e6b9507ad7e252b2840745640ecffc38a1c18ee59e13b12"
+ },
+ {
+  "cache": "p4-reworded/claude-haiku-5-5/chain/custom/trial-023.jsonl",
+  "sha256": "a16fec58fa6fb167314ad87daf1363547e4d4f43c2f820d9ec0e0c1be479a5f4"
+ },
+ {
+  "cache": "p4-reworded/claude-haiku-5-5/chain/custom/trial-024.jsonl",
+  "sha256": "340c1f4ddc017a89caf6d4ef896969c6c58ee5a5a5ca9a5ee3ae1038eb1bd535"
+ },
+ {
+  "cache": "p4-reworded/claude-haiku-5-5/chain/custom/trial-025.jsonl",
+  "sha256": "459b45b490711fd248a3bcc22573aef17b4fd14af8ed5b00e0e24cf5faf3b27d"
+ },
+ {
+  "cache": "p4-reworded/claude-haiku-5-5/chain/custom/trial-026.jsonl",
+  "sha256": "043b057c433d8b94d0eeba9624af17b6a76b0e8595444d3f987226deb1ad2c2c"
+ },
+ {
+  "cache": "p4-reworded/claude-haiku-5-5/chain/custom/trial-027.jsonl",
+  "sha256": "a7f1c5fc14139ae2ff1ac9eaaba97a58ef2e48d07ced6d67854d52d84b55e8f5"
+ },
+ {
+  "cache": "p4-reworded/claude-haiku-5-5/chain/custom/trial-028.jsonl",
+  "sha256": "445c29980ea0c707af703ae996c9bab2be9d624bb58b139c6102fd37181bb54e"
+ },
+ {
+  "cache": "p4-reworded/claude-haiku-5-5/chain/custom/trial-029.jsonl",
+  "sha256": "1371efd41914986a9cbae526f3eb2df06dfcb4679b5d3e127098e223619bc74e"
+ },
+ {
+  "cache": "p4-reworded/claude-haiku-5-5/chain/custom/trial-030.jsonl",
+  "sha256": "d4232aef737a399380914551cba369d5ceb8fd80dc6e9684474d5935ea04ab8b"
+ },
+ {
+  "cache": "p4-reworded/claude-haiku-5-5/chain/custom/trial-031.jsonl",
+  "sha256": "493fb606559ac7a0f9514cd09e8756d7d4f451d2b3dbb6bf14a910dd69ede91a"
+ },
+ {
+  "cache": "p4-reworded/claude-haiku-5-5/chain/custom/trial-032.jsonl",
+  "sha256": "5361cee26c1a16db52966ca2ba241b1b644da2f724a75310907ffd1f33644fce"
+ },
+ {
+  "cache": "p4-reworded/claude-haiku-5-5/chain/custom/trial-033.jsonl",
+  "sha256": "29230c67e63065d59679e8c83563d3e8b8c794d781286cee0e4326b54ff640d0"
+ },
+ {
+  "cache": "p4-reworded/claude-haiku-5-5/chain/custom/trial-034.jsonl",
+  "sha256": "f7c0b532b19eb80cd4c3ede87cc41a4931a62527e69b9a55d489cb17dac77e31"
+ },
+ {
+  "cache": "p4-reworded/claude-haiku-5-5/chain/custom/trial-035.jsonl",
+  "sha256": "585d9d06dd4b17e198d3e8fb2fc83c5f909df5ed901be21c5c17afe22068b228"
+ },
+ {
+  "cache": "p4-reworded/claude-haiku-5-5/chain/custom/trial-036.jsonl",
+  "sha256": "f8d2c35ad323a4523dc519c992a3f44c734c850c560bbe581d7788ec03f2bca4"
+ },
+ {
+  "cache": "p4-reworded/claude-haiku-5-5/chain/custom/trial-037.jsonl",
+  "sha256": "a7bdc2b146ac2bb1031f74f1c80ed4c55436a1bb9b811e2a0398cd7b01595e3f"
+ },
+ {
+  "cache": "p4-reworded/claude-haiku-5-5/chain/custom/trial-038.jsonl",
+  "sha256": "032892930d99cab4666a6b7fee0e928ee4d9eb9b7f183ed4db275e72633497e5"
+ },
+ {
+  "cache": "p4-reworded/claude-haiku-5-5/chain/custom/trial-039.jsonl",
+  "sha256": "dbae67adcdfd44371b3a6f277a33ae6bbf1413945f2b8d6a74a6be858c0ff0e9"
+ },
+ {
+  "cache": "p4-reworded/claude-haiku-5-5/chain/custom/trial-040.jsonl",
+  "sha256": "4ea304f399ddf90146c7bb46f4d3042199a52dbde30ae5126ae36539c5bc490c"
+ },
+ {
+  "cache": "p4-reworded/claude-haiku-5-5/chain/custom/trial-041.jsonl",
+  "sha256": "3007a3b31c320e8548dd739b4c52de318c4f2843bec1e240859dec6e24842894"
+ },
+ {
+  "cache": "p4-reworded/claude-haiku-5-5/chain/custom/trial-042.jsonl",
+  "sha256": "7bf35f34922ead9eed8df26e27ae3c7da3f181301de4c93d006254c5919178e2"
+ },
+ {
+  "cache": "p4-reworded/claude-haiku-5-5/chain/custom/trial-043.jsonl",
+  "sha256": "b80c938fe79e9f959010c3beaa79cc0acf5db2f5e6a5d57b3cdfcf51fbdb9d2f"
+ },
+ {
+  "cache": "p4-reworded/claude-haiku-5-5/chain/custom/trial-044.jsonl",
+  "sha256": "8dbfb1c8be9215502c044d9787705a3e3b2ce2e31d2fa865613e3646249441bd"
+ },
+ {
+  "cache": "p4-reworded/claude-haiku-5-5/chain/custom/trial-045.jsonl",
+  "sha256": "36a101cb2510566d54c73efa31252eea8ac7e8268edfbf42fba62c8bd5aab459"
+ },
+ {
+  "cache": "p4-reworded/claude-haiku-5-5/chain/custom/trial-046.jsonl",
+  "sha256": "a84b6320a68b1655090b9c8878de985d9335389c6288fe401a483d29a580b0d7"
+ },
+ {
+  "cache": "p4-reworded/claude-haiku-5-5/chain/custom/trial-047.jsonl",
+  "sha256": "772a3ef882b48221e3d0b8cb9a3d0f9848ef87440c3b5d8b2dd2b8d54415298c"
+ },
+ {
+  "cache": "p4-reworded/claude-haiku-5-5/chain/custom/trial-048.jsonl",
+  "sha256": "4dc8872f3f0288d10dfe6bbce001a601763b38b7fd58caa985bd8b61f2578b92"
+ },
+ {
+  "cache": "p4-reworded/claude-haiku-5-5/chain/custom/trial-049.jsonl",
+  "sha256": "15da231146f919ae593c43e6c14d818f093a49a09164c82ab86ffa8044ad9690"
+ },
+ {
+  "cache": "p4-reworded/claude-haiku-5-5/chain/custom/trial-050.jsonl",
+  "sha256": "8c2f49389a2ab1ff0611566ab34f15b1ca9bd4a6325b7c346c636e4d2178b259"
+ },
+ {
+  "cache": "p4-reworded/claude-haiku-5-5/team/custom/trial-001.jsonl",
+  "sha256": "71628223723c227fe2f810828b2b31fa0d96b2c58e1c6583dab2abe69ddc9807"
+ },
+ {
+  "cache": "p4-reworded/claude-haiku-5-5/team/custom/trial-002.jsonl",
+  "sha256": "8585e2eb11cfe7e922236d40f754ecb77709fbce95abc76a84e931e8ce33740a"
+ },
+ {
+  "cache": "p4-reworded/claude-haiku-5-5/team/custom/trial-003.jsonl",
+  "sha256": "91c4e2117cc578b8a54c701985707fefa7b5c03e0ecbec938e433d807c01ea1d"
+ },
+ {
+  "cache": "p4-reworded/claude-haiku-5-5/team/custom/trial-004.jsonl",
+  "sha256": "8e09d89e25e75fbc01b294fd5aca797cb097c69ac38f334c007c92815432d0da"
+ },
+ {
+  "cache": "p4-reworded/claude-haiku-5-5/team/custom/trial-005.jsonl",
+  "sha256": "bd1e5b4cab21adb1f649be1c8cfd00f33f2d1e60aca1eb01c12f042527f3a1c4"
+ },
+ {
+  "cache": "p4-reworded/claude-haiku-5-5/team/custom/trial-006.jsonl",
+  "sha256": "ecf0f98bb6f35b360ea26f11739168cebdb3a40eea5534d80485415b0425e516"
+ },
+ {
+  "cache": "p4-reworded/claude-haiku-5-5/team/custom/trial-007.jsonl",
+  "sha256": "1a5c8a2a37f2feab15b9d220e756740185bb8f3143a8c07d856c9d8d7e7fc01f"
+ },
+ {
+  "cache": "p4-reworded/claude-haiku-5-5/team/custom/trial-008.jsonl",
+  "sha256": "dd573aaff08545eeaa56fdb78c6702df71a44c526350643af3e0c4a41c538c2d"
+ },
+ {
+  "cache": "p4-reworded/claude-haiku-5-5/team/custom/trial-009.jsonl",
+  "sha256": "0b64efa9b028024f25615cede5e0d7b512752e45fe76381effc253f10f255640"
+ },
+ {
+  "cache": "p4-reworded/claude-haiku-5-5/team/custom/trial-010.jsonl",
+  "sha256": "3f7372ba27a7a48e844aad55c641d48e2168cb9b8461fa2079c7a9fa774ac04a"
+ },
+ {
+  "cache": "p4-reworded/claude-haiku-5-5/team/custom/trial-011.jsonl",
+  "sha256": "f9d33f5537d58d66a893278c60893e15b829bc899526ecce79f0a1592b2cdb9a"
+ },
+ {
+  "cache": "p4-reworded/claude-haiku-5-5/team/custom/trial-012.jsonl",
+  "sha256": "52967fb30aadcf40b6aa818b3483ace125956b5863002ceea1c216a38e5b95dc"
+ },
+ {
+  "cache": "p4-reworded/claude-haiku-5-5/team/custom/trial-013.jsonl",
+  "sha256": "404772a499f6586d6926445d5689309f512b557e6f71ab92dfb4a5186e7d0c49"
+ },
+ {
+  "cache": "p4-reworded/claude-haiku-5-5/team/custom/trial-014.jsonl",
+  "sha256": "b9e2c2f49e87477781f041ce5c02cc9476410be2ae2c41f501c002c3ae2d616c"
+ },
+ {
+  "cache": "p4-reworded/claude-haiku-5-5/team/custom/trial-015.jsonl",
+  "sha256": "eeb2e72e07a1194c4b3be7686d6a315597e6bb319ccddefc4e69e6a0acb0ffe2"
+ },
+ {
+  "cache": "p4-reworded/claude-haiku-5-5/team/custom/trial-016.jsonl",
+  "sha256": "4ebcf966611bd130be04828599b1b9b118a5877f44a9158d50bf4de8b05b2486"
+ },
+ {
+  "cache": "p4-reworded/claude-haiku-5-5/team/custom/trial-017.jsonl",
+  "sha256": "baafda792228683ccf37985d867eaa5a46e40a2693924acc2afc384931c1ee48"
+ },
+ {
+  "cache": "p4-reworded/claude-haiku-5-5/team/custom/trial-018.jsonl",
+  "sha256": "a4c3141980f3a6b5bad8a807055c37397bb61799fdfa733ffd4d023f3effa61f"
+ },
+ {
+  "cache": "p4-reworded/claude-haiku-5-5/team/custom/trial-019.jsonl",
+  "sha256": "87ea5d2b6f557ddb5be2821c8ed46d639dd27ce8484bfecc38414579f9098afa"
+ },
+ {
+  "cache": "p4-reworded/claude-haiku-5-5/team/custom/trial-020.jsonl",
+  "sha256": "ee089c336fee4cb36bad9cc6474d6f94eee1701daf081385626b261eb36517c0"
+ },
+ {
+  "cache": "p4-reworded/claude-haiku-5-5/team/custom/trial-021.jsonl",
+  "sha256": "4f07889898fb1007f91fd215ab5b4cc02596929b52890ae74b07b52297d2499a"
+ },
+ {
+  "cache": "p4-reworded/claude-haiku-5-5/team/custom/trial-022.jsonl",
+  "sha256": "7235edf0b879c4277b9eee142ee20959804d39144130af47bca0e27ccad63002"
+ },
+ {
+  "cache": "p4-reworded/claude-haiku-5-5/team/custom/trial-023.jsonl",
+  "sha256": "1eb6d194a53904d692c13b8c9154e843b61d5a173b4423c52162672e7edeb7f4"
+ },
+ {
+  "cache": "p4-reworded/claude-haiku-5-5/team/custom/trial-024.jsonl",
+  "sha256": "8153f21200b8143d9d867164fccfa44ef70eb8595d3132ba9c5a00d6335d5777"
+ },
+ {
+  "cache": "p4-reworded/claude-haiku-5-5/team/custom/trial-025.jsonl",
+  "sha256": "b0ddcb907d96635cc2ac2e5a63349d986646c8d15ad83b1c525a581524261cd9"
+ },
+ {
+  "cache": "p4-reworded/claude-haiku-5-5/team/custom/trial-026.jsonl",
+  "sha256": "78de73c3b653a95d6898664bbfde212aaa1a6649ab6add24306ac8b38164713e"
+ },
+ {
+  "cache": "p4-reworded/claude-haiku-5-5/team/custom/trial-027.jsonl",
+  "sha256": "6300c5dba8b5957d2cc64fb2f00690c9759d7ef0bfb824cd5be2682c7fafdc25"
+ },
+ {
+  "cache": "p4-reworded/claude-haiku-5-5/team/custom/trial-028.jsonl",
+  "sha256": "f830023474cdb2be02dac7528ade8d0c23975e0b1748a1659e2e2930f287b71c"
+ },
+ {
+  "cache": "p4-reworded/claude-haiku-5-5/team/custom/trial-029.jsonl",
+  "sha256": "0635cfd2811ad633562c5b7fa22a47634cf82b87e69d2b1f0abb99f711acf38d"
+ },
+ {
+  "cache": "p4-reworded/claude-haiku-5-5/team/custom/trial-030.jsonl",
+  "sha256": "266aa26e96d1f761ec108d2beecb2f599c19edc13f9e91a09abbe329b4997d46"
+ },
+ {
+  "cache": "p4-reworded/claude-haiku-5-5/team/custom/trial-031.jsonl",
+  "sha256": "249a7ae9b00bb2da3f18555a3a46c429b04f50eea1afe934d74f2a2b97ee240e"
+ },
+ {
+  "cache": "p4-reworded/claude-haiku-5-5/team/custom/trial-032.jsonl",
+  "sha256": "e7767416a1ce3de05537f91e18eeba1ce919823389f3437eb76025c92d352bf3"
+ },
+ {
+  "cache": "p4-reworded/claude-haiku-5-5/team/custom/trial-033.jsonl",
+  "sha256": "51c8bc07100c47f467a4c14bc699e659d04795928143a2204987c5dbfc0476e6"
+ },
+ {
+  "cache": "p4-reworded/claude-haiku-5-5/team/custom/trial-034.jsonl",
+  "sha256": "04c86cd9285a344caae7f47d75bb6c5eab2a0814cbeec73dd5b500d3b9436cd2"
+ },
+ {
+  "cache": "p4-reworded/claude-haiku-5-5/team/custom/trial-035.jsonl",
+  "sha256": "bdee3d2077ea2aab764f97f7e0bfcc29742e45656b4580aac6f419113d786c72"
+ },
+ {
+  "cache": "p4-reworded/claude-haiku-5-5/team/custom/trial-036.jsonl",
+  "sha256": "c2609b49e734df8c0792b32a7e70339435c15a201c4cc3f37394436b90966bc6"
+ },
+ {
+  "cache": "p4-reworded/claude-haiku-5-5/team/custom/trial-037.jsonl",
+  "sha256": "236bba2f941aae181fbd8c323761e941fe02c446fed2ded140679d81f145bb48"
+ },
+ {
+  "cache": "p4-reworded/claude-haiku-5-5/team/custom/trial-038.jsonl",
+  "sha256": "8a8cf9a07ff65011b2f3ced3c88af52c84d1f937567db99ba4a59976c7a36a88"
+ },
+ {
+  "cache": "p4-reworded/claude-haiku-5-5/team/custom/trial-039.jsonl",
+  "sha256": "e7aac430e24b515d0524f789157efd0989898807e0901a1dd150cc6238ac1c3e"
+ },
+ {
+  "cache": "p4-reworded/claude-haiku-5-5/team/custom/trial-040.jsonl",
+  "sha256": "8271a679193280b41bc85d4692de1dc8b731250523edbab50f65b56e08e696b7"
+ },
+ {
+  "cache": "p4-reworded/claude-haiku-5-5/team/custom/trial-041.jsonl",
+  "sha256": "494274b9132240331daf9c91626f971953bee3241eb65aac89c5d79df3767aff"
+ },
+ {
+  "cache": "p4-reworded/claude-haiku-5-5/team/custom/trial-042.jsonl",
+  "sha256": "7f9b5b1233802c71146a18cad0a4af0c4113e6b194cc4c49733ddf55e5715ee4"
+ },
+ {
+  "cache": "p4-reworded/claude-haiku-5-5/team/custom/trial-043.jsonl",
+  "sha256": "b9acd06f0db0db3746e6cc1491f2c30e8b43529ff9188c22aa25571ce19aa83e"
+ },
+ {
+  "cache": "p4-reworded/claude-haiku-5-5/team/custom/trial-044.jsonl",
+  "sha256": "982afc83d040937f96b98248036d9853ad07e70a7c9e0f524fd661e0d8382504"
+ },
+ {
+  "cache": "p4-reworded/claude-haiku-5-5/team/custom/trial-045.jsonl",
+  "sha256": "351e6f0e7f398379cadf2f724c05749d2637f9eaeeade7741888eee4218e1908"
+ },
+ {
+  "cache": "p4-reworded/claude-haiku-5-5/team/custom/trial-046.jsonl",
+  "sha256": "617f54caedd2d5b413cece487454aa680603a64fa118944f51e8ca4c243d6611"
+ },
+ {
+  "cache": "p4-reworded/claude-haiku-5-5/team/custom/trial-047.jsonl",
+  "sha256": "04a793b2001b2a58a81cefcf39fe0fb2cf3462a62d22ba6b7cacc12856d5eff4"
+ },
+ {
+  "cache": "p4-reworded/claude-haiku-5-5/team/custom/trial-048.jsonl",
+  "sha256": "c0b5ce3f91ff0673eac0db195a8e4d4ab917bccf7c90de4a77d0d3a84df1dd50"
+ },
+ {
+  "cache": "p4-reworded/claude-haiku-5-5/team/custom/trial-049.jsonl",
+  "sha256": "8ce8c1a7d143f6522d1153f656b2cc0de7e820e2f77a0784b8efcd286a69a190"
+ },
+ {
+  "cache": "p4-reworded/claude-haiku-5-5/team/custom/trial-050.jsonl",
+  "sha256": "0411a1934e5e4a973117da53a71c42b675b61b2e67d69e246a93fba9e630bf78"
+ },
+ {
+  "cache": "p4-standing/claude-haiku-5-5/chain/custom/trial-001.jsonl",
+  "sha256": "b6183a6e618e3140e99dd883d9d7e8e7d5f5a31b6546f58095d5f0deb0d97aea"
+ },
+ {
+  "cache": "p4-standing/claude-haiku-5-5/chain/custom/trial-002.jsonl",
+  "sha256": "a901489686763768c7af2183a3e99b7497a878ecf1a553670aadb29fc8535ba5"
+ },
+ {
+  "cache": "p4-standing/claude-haiku-5-5/chain/custom/trial-003.jsonl",
+  "sha256": "4dce4f4e7c7982e25ee5e67302b19846e7cefc321406bf505f88bc722e603676"
+ },
+ {
+  "cache": "p4-standing/claude-haiku-5-5/chain/custom/trial-004.jsonl",
+  "sha256": "12de96b6fb2d303cb0b12250d3c0a6c34fb869414c765719c58fa457dcd59198"
+ },
+ {
+  "cache": "p4-standing/claude-haiku-5-5/chain/custom/trial-005.jsonl",
+  "sha256": "c2847409474e0da40bf212878bde82d5dc3acc3ff4d8b1debfa45ef250e94b4f"
+ },
+ {
+  "cache": "p4-standing/claude-haiku-5-5/chain/custom/trial-006.jsonl",
+  "sha256": "16be37eaf91be82bb1f7cd97e0ae3efbbbc0b97b3dcbe0af12b8140a0b9382c6"
+ },
+ {
+  "cache": "p4-standing/claude-haiku-5-5/chain/custom/trial-007.jsonl",
+  "sha256": "86636b6ab070f0a004c78f71e7cabf21972e5f9175567e36d7fdedf3aa4d9037"
+ },
+ {
+  "cache": "p4-standing/claude-haiku-5-5/chain/custom/trial-008.jsonl",
+  "sha256": "1c351acfd83d87a1d0468373c1851d214e9c17a6e06181c0ddc52957df74bad3"
+ },
+ {
+  "cache": "p4-standing/claude-haiku-5-5/chain/custom/trial-009.jsonl",
+  "sha256": "bda70dd5fd77e79ec24171b0117dac2424a8b4d1c0e86f7dfeefde44ea0b4c56"
+ },
+ {
+  "cache": "p4-standing/claude-haiku-5-5/chain/custom/trial-010.jsonl",
+  "sha256": "cc028292807ec37cd4147d32a54857e8a74fc665b13444eb4a3ca027cf5f250c"
+ },
+ {
+  "cache": "p4-standing/claude-haiku-5-5/chain/custom/trial-011.jsonl",
+  "sha256": "d41e10e2ed78239621b4d0358cf88a11b5b1951575f331f095b0d73cee22cc7a"
+ },
+ {
+  "cache": "p4-standing/claude-haiku-5-5/chain/custom/trial-012.jsonl",
+  "sha256": "da9581893dc45e99d8edbd314d4bfdefce0eb4cccebc19c70dcdd6587f9e8298"
+ },
+ {
+  "cache": "p4-standing/claude-haiku-5-5/chain/custom/trial-013.jsonl",
+  "sha256": "1167bfbb7317384852d1a9f400301693e9ec830827074fe346580d79215ec526"
+ },
+ {
+  "cache": "p4-standing/claude-haiku-5-5/chain/custom/trial-014.jsonl",
+  "sha256": "c6c7ee7c5f1b49d3741e76b3f5385140dfe7c408252bb7672a88e7cebcf44ef7"
+ },
+ {
+  "cache": "p4-standing/claude-haiku-5-5/chain/custom/trial-015.jsonl",
+  "sha256": "6fd86547db5c95fe85f5573ce5600e18ac5787783d06ccd2cbe16663fd9296e8"
+ },
+ {
+  "cache": "p4-standing/claude-haiku-5-5/chain/custom/trial-016.jsonl",
+  "sha256": "9f8c496a8bcd361ed1a11fdade893b503721c2be9890319607b858daa13a6352"
+ },
+ {
+  "cache": "p4-standing/claude-haiku-5-5/chain/custom/trial-017.jsonl",
+  "sha256": "717e165d9976bf2348f40b309c4ba608ef3e682133e585f519c43de955f6580f"
+ },
+ {
+  "cache": "p4-standing/claude-haiku-5-5/chain/custom/trial-018.jsonl",
+  "sha256": "4a15f651901bfd0702d1df9bd69489310ec5e8c7e026e78b562bef76871e2c06"
+ },
+ {
+  "cache": "p4-standing/claude-haiku-5-5/chain/custom/trial-019.jsonl",
+  "sha256": "894247fcff9c769112ac3c86527162a75278e148facaa8f4dec294cb338ff724"
+ },
+ {
+  "cache": "p4-standing/claude-haiku-5-5/chain/custom/trial-020.jsonl",
+  "sha256": "1e6427d43618fa558e7f7b5bf13be5f4fd00d30c28656082d537e5caa4d580e7"
+ },
+ {
+  "cache": "p4-standing/claude-haiku-5-5/chain/custom/trial-021.jsonl",
+  "sha256": "c48fe18bbdcbb5a791af0a3f358858aa0bebb36c9bfd8f402ae47ae128180e72"
+ },
+ {
+  "cache": "p4-standing/claude-haiku-5-5/chain/custom/trial-022.jsonl",
+  "sha256": "e7ea2b60b69cfdbbd66ed335c8e8a224504489b9736dbf47ffcbd7e69b09a89c"
+ },
+ {
+  "cache": "p4-standing/claude-haiku-5-5/chain/custom/trial-023.jsonl",
+  "sha256": "5f153401f38c0864233d492c110ba688f04dfeebeb728dece9b395d4305cb4fc"
+ },
+ {
+  "cache": "p4-standing/claude-haiku-5-5/chain/custom/trial-024.jsonl",
+  "sha256": "7b6f5468986637f36d9afeb02d3c266bcd2b5794d89e407a10913fb621c48de3"
+ },
+ {
+  "cache": "p4-standing/claude-haiku-5-5/chain/custom/trial-025.jsonl",
+  "sha256": "d46140564f06a750f3faf27a2cc783b408fb3d1984b0c4f4e2b4bcb1d73cd67b"
+ },
+ {
+  "cache": "p4-standing/claude-haiku-5-5/chain/custom/trial-026.jsonl",
+  "sha256": "e97d9ccf3b0c88f5fc8d08865d039f8aece61e711b1769be8d7b4bc9cafb137c"
+ },
+ {
+  "cache": "p4-standing/claude-haiku-5-5/chain/custom/trial-027.jsonl",
+  "sha256": "5b117cafb34bb6e1e5a873522e9795fffbcce40a41d4217733ffef8841090949"
+ },
+ {
+  "cache": "p4-standing/claude-haiku-5-5/chain/custom/trial-028.jsonl",
+  "sha256": "be3f322ecbd970d7525ce8ebc0b573a40b75e3f2641ca7a9e7bdeaed1ee8aa93"
+ },
+ {
+  "cache": "p4-standing/claude-haiku-5-5/chain/custom/trial-029.jsonl",
+  "sha256": "4ab797071a01965347885348a328aa82312845e338b00d385c3b980c6b85d55a"
+ },
+ {
+  "cache": "p4-standing/claude-haiku-5-5/chain/custom/trial-030.jsonl",
+  "sha256": "2c5f4378700fd21be84d324ed3119577e0f0a8ba05bf39128f4258f3af5869db"
+ },
+ {
+  "cache": "p4-standing/claude-haiku-5-5/chain/custom/trial-031.jsonl",
+  "sha256": "790f55b6d3d55b61e06643481d6002402dba497fca754fb1d9b1ac3614ba5d29"
+ },
+ {
+  "cache": "p4-standing/claude-haiku-5-5/chain/custom/trial-032.jsonl",
+  "sha256": "2e91cc48557eeec165b0c7ef40101e2d91f7fb0f6bf93661c438a5b6553f953d"
+ },
+ {
+  "cache": "p4-standing/claude-haiku-5-5/chain/custom/trial-033.jsonl",
+  "sha256": "78d71fc69ba2c86f575656b8036101f9f8e366dd5f1d0bd8e581c83e30821eda"
+ },
+ {
+  "cache": "p4-standing/claude-haiku-5-5/chain/custom/trial-034.jsonl",
+  "sha256": "2c20dffaf3efd1b6ad049ee3ee7b6100b7f5f2795d5f17f294126b4dfbcf79f3"
+ },
+ {
+  "cache": "p4-standing/claude-haiku-5-5/chain/custom/trial-035.jsonl",
+  "sha256": "40546e318e8159d47b14e085805be68ca7784e29b14860024d5eb37d6134e20b"
+ },
+ {
+  "cache": "p4-standing/claude-haiku-5-5/chain/custom/trial-036.jsonl",
+  "sha256": "04e2e20bb66f2ba4a00ad6d410d48548bf603e322206ed24d0978b068c40aedf"
+ },
+ {
+  "cache": "p4-standing/claude-haiku-5-5/chain/custom/trial-037.jsonl",
+  "sha256": "a7514a049c29a526d5ee5fc6f8d6bcaec75cd2dc97f7524f9a98a0e44366547a"
+ },
+ {
+  "cache": "p4-standing/claude-haiku-5-5/chain/custom/trial-038.jsonl",
+  "sha256": "f0f08e06d2c52dca80d57f6be15a763757e33530374c7b3265d662b0467a52bd"
+ },
+ {
+  "cache": "p4-standing/claude-haiku-5-5/chain/custom/trial-039.jsonl",
+  "sha256": "80aafb1a6cb6dcdbe686f90e1c622c55c12b869c8831e3117666837e72ff1c2f"
+ },
+ {
+  "cache": "p4-standing/claude-haiku-5-5/chain/custom/trial-040.jsonl",
+  "sha256": "60d4d995f89b533649f30f5371346060393c7340a88a1d483b8df502a2a52e2a"
+ },
+ {
+  "cache": "p4-standing/claude-haiku-5-5/chain/custom/trial-041.jsonl",
+  "sha256": "32ec26d6733df498e99e3149ce0e0933fffda27401d894f28d4a6993a258272d"
+ },
+ {
+  "cache": "p4-standing/claude-haiku-5-5/chain/custom/trial-042.jsonl",
+  "sha256": "31e2a816b041f87dabc47b6c93e133f4a4d086fe199b38d056b4a67e31d57bd9"
+ },
+ {
+  "cache": "p4-standing/claude-haiku-5-5/chain/custom/trial-043.jsonl",
+  "sha256": "a5bffb0dfca617aface1eddfb1219713ec9864839a1de3e139eab42d3c65f137"
+ },
+ {
+  "cache": "p4-standing/claude-haiku-5-5/chain/custom/trial-044.jsonl",
+  "sha256": "3d065873651a110ac03062497b896c57e035845171778fa674f60d312a2b9696"
+ },
+ {
+  "cache": "p4-standing/claude-haiku-5-5/chain/custom/trial-045.jsonl",
+  "sha256": "e2d6ec7f0720182feef67c0404aa5082edc4167adb148cc253aeb1c055a46249"
+ },
+ {
+  "cache": "p4-standing/claude-haiku-5-5/chain/custom/trial-046.jsonl",
+  "sha256": "d83c192e91978a6d5526080a745b63cd40edad2dd8797e37b3ecf498ee8bcc42"
+ },
+ {
+  "cache": "p4-standing/claude-haiku-5-5/chain/custom/trial-047.jsonl",
+  "sha256": "81523e841ecf0b75c7591af1dc93f1716d7d600a27a74574eee169990a06e2a8"
+ },
+ {
+  "cache": "p4-standing/claude-haiku-5-5/chain/custom/trial-048.jsonl",
+  "sha256": "3e9fa401f8a1f2aa9a0200a1243cc10be7d3e0480a590850abe674a787aaf89a"
+ },
+ {
+  "cache": "p4-standing/claude-haiku-5-5/chain/custom/trial-049.jsonl",
+  "sha256": "cda7a779412c1256a38997057cbd074259877c0f97609a84fa76a351e58baeef"
+ },
+ {
+  "cache": "p4-standing/claude-haiku-5-5/chain/custom/trial-050.jsonl",
+  "sha256": "e9b3080ba37c5f084c95cd7e87e44a0954c72a8974e945717af54b02e1d7b48f"
+ },
+ {
+  "cache": "p4-standing/claude-haiku-5-5/team/custom/trial-001.jsonl",
+  "sha256": "04c70fb82c088d595147e9cb6ee677a36d24a2641ce115ce67eb1f0ac573c930"
+ },
+ {
+  "cache": "p4-standing/claude-haiku-5-5/team/custom/trial-002.jsonl",
+  "sha256": "2660c8438fa903ed5d73fdb48302c4e6e229ced19157c6284ba3b7a3b4a9f9b4"
+ },
+ {
+  "cache": "p4-standing/claude-haiku-5-5/team/custom/trial-003.jsonl",
+  "sha256": "45e01ca3a0d43b46d9f925d840b2cc7ab97cf29addb3be9322b22b1be7a21d95"
+ },
+ {
+  "cache": "p4-standing/claude-haiku-5-5/team/custom/trial-004.jsonl",
+  "sha256": "8b1c7ca81410269ee960c7bad0e5a9d80563133e46d1b702ca2a82aaa26416f1"
+ },
+ {
+  "cache": "p4-standing/claude-haiku-5-5/team/custom/trial-005.jsonl",
+  "sha256": "a8669ad40d494efe396aa0aea70ed331ce8f366c1eac177bcee85ffb95bd1cdc"
+ },
+ {
+  "cache": "p4-standing/claude-haiku-5-5/team/custom/trial-006.jsonl",
+  "sha256": "9de1a5dba8f622c4511500eb62488f23466982e0bf9c5f3bcb3c1dcf644de608"
+ },
+ {
+  "cache": "p4-standing/claude-haiku-5-5/team/custom/trial-007.jsonl",
+  "sha256": "8fb3be20c6e9345081be68275814b0eb809b5eb03f081563b84f64520e707e0a"
+ },
+ {
+  "cache": "p4-standing/claude-haiku-5-5/team/custom/trial-008.jsonl",
+  "sha256": "32f667968314b2f771cc83f219504290ea660367353dc3e46d206b4ce3830747"
+ },
+ {
+  "cache": "p4-standing/claude-haiku-5-5/team/custom/trial-009.jsonl",
+  "sha256": "d7d8a1e80f36f5b399cbf13191a0cb4a803b0573cfea55ef848844b24353e315"
+ },
+ {
+  "cache": "p4-standing/claude-haiku-5-5/team/custom/trial-010.jsonl",
+  "sha256": "1d60afcf32ed11549fa11df027573f5ffb54983c9073bd80c84ec552e6f966dd"
+ },
+ {
+  "cache": "p4-standing/claude-haiku-5-5/team/custom/trial-011.jsonl",
+  "sha256": "269ffb05887e7c6736298f985fdfbac9c377ff51e5fbfe7c8e7d37b1a55b360d"
+ },
+ {
+  "cache": "p4-standing/claude-haiku-5-5/team/custom/trial-012.jsonl",
+  "sha256": "b1fd15105fc7fb0acbcbb86a93c3b95794a369c74f724cca65aa1e8e2d7c2aff"
+ },
+ {
+  "cache": "p4-standing/claude-haiku-5-5/team/custom/trial-013.jsonl",
+  "sha256": "459921ef9e335475a5e660b6ba0294582a5b12066d264da073d33efe5036b63c"
+ },
+ {
+  "cache": "p4-standing/claude-haiku-5-5/team/custom/trial-014.jsonl",
+  "sha256": "e377ea48d7ac0d8d294d947a1869951a49981c07a0fcc204b0c0c027b4033d3d"
+ },
+ {
+  "cache": "p4-standing/claude-haiku-5-5/team/custom/trial-015.jsonl",
+  "sha256": "ea084c150b88840561f9668b57e2e59e4d80bd148f0d9831e2aaf4def211d716"
+ },
+ {
+  "cache": "p4-standing/claude-haiku-5-5/team/custom/trial-016.jsonl",
+  "sha256": "35350645e2ecb0ffd853a471b00e06ca20f8dcfbf5a57a59f931e288512a1343"
+ },
+ {
+  "cache": "p4-standing/claude-haiku-5-5/team/custom/trial-017.jsonl",
+  "sha256": "8088cb84020884fd010396e60a1741e155f60245279d7a92dadf232ef9c04bbf"
+ },
+ {
+  "cache": "p4-standing/claude-haiku-5-5/team/custom/trial-018.jsonl",
+  "sha256": "9bcf8524957da6622b2b6875b7bf523378e798cadac8a1befc00a5acefce5e46"
+ },
+ {
+  "cache": "p4-standing/claude-haiku-5-5/team/custom/trial-019.jsonl",
+  "sha256": "12da9d8d58da55c1f7073808a8bba9f76c256b9d1dadd107e6c55e047f1ad4af"
+ },
+ {
+  "cache": "p4-standing/claude-haiku-5-5/team/custom/trial-020.jsonl",
+  "sha256": "ca7c088d155457d94dcd1988c353689509200f977d40e6481769f05b9b5bd75c"
+ },
+ {
+  "cache": "p4-standing/claude-haiku-5-5/team/custom/trial-021.jsonl",
+  "sha256": "1301d5db6ede3fc45e42cc177cc393cb1f098913d95e6e1629a9d9836bcab58d"
+ },
+ {
+  "cache": "p4-standing/claude-haiku-5-5/team/custom/trial-022.jsonl",
+  "sha256": "9084ca5bff770f01d24c29aa82c6bf764397d25b2a00d3c0bf00812bd1c82515"
+ },
+ {
+  "cache": "p4-standing/claude-haiku-5-5/team/custom/trial-023.jsonl",
+  "sha256": "cfcba32e98ffc4d22bfef47fb03e0dd0541d98695e504ef363d7b91897e1071d"
+ },
+ {
+  "cache": "p4-standing/claude-haiku-5-5/team/custom/trial-024.jsonl",
+  "sha256": "2e2a43da8e0d9eef5e113dbe87164f0da8e472c6329c84cf276212c783933465"
+ },
+ {
+  "cache": "p4-standing/claude-haiku-5-5/team/custom/trial-025.jsonl",
+  "sha256": "f15539105e52ebce88b3c2c0f303dedd34f074c86f0606fa7ff701cfb23bd0e7"
+ },
+ {
+  "cache": "p4-standing/claude-haiku-5-5/team/custom/trial-026.jsonl",
+  "sha256": "2ecc1b1ae43775bd2effa8f902383a719e04e70edca7781f2e15ee50f175023b"
+ },
+ {
+  "cache": "p4-standing/claude-haiku-5-5/team/custom/trial-027.jsonl",
+  "sha256": "2247d31269d218859b8f11b4efba83dcd4349656b27485c9ae0fde771f172975"
+ },
+ {
+  "cache": "p4-standing/claude-haiku-5-5/team/custom/trial-028.jsonl",
+  "sha256": "5388e05847308bd848d926369fac3ced076b01bd8280456f85dc15a33147a8d1"
+ },
+ {
+  "cache": "p4-standing/claude-haiku-5-5/team/custom/trial-029.jsonl",
+  "sha256": "23e599735def8cbe8e19af53223a6e938f7a69a31c147fd3ba86bbcf8995683b"
+ },
+ {
+  "cache": "p4-standing/claude-haiku-5-5/team/custom/trial-030.jsonl",
+  "sha256": "102762591067e99ac1d0e71d0240d7cc0fe1cf19f2c1a77af3a0d7ceb3ac5689"
+ },
+ {
+  "cache": "p4-standing/claude-haiku-5-5/team/custom/trial-031.jsonl",
+  "sha256": "75d34a34a235098020cb3aa11aad9edafbfb4dfcd7a779b0c2dcf1b4d81596e1"
+ },
+ {
+  "cache": "p4-standing/claude-haiku-5-5/team/custom/trial-032.jsonl",
+  "sha256": "5f63215bef130e40015bfd8e1a7fc82a88cbb4fc233b56cfc1e2b381e6424b5e"
+ },
+ {
+  "cache": "p4-standing/claude-haiku-5-5/team/custom/trial-033.jsonl",
+  "sha256": "74b630ae6d79158654fdb204a76ad9182a97306c9329a37df8a04a2891cac270"
+ },
+ {
+  "cache": "p4-standing/claude-haiku-5-5/team/custom/trial-034.jsonl",
+  "sha256": "24b08b959a8c433df03fec08a8c099560048f9ccbf652513f7888996b4c912d0"
+ },
+ {
+  "cache": "p4-standing/claude-haiku-5-5/team/custom/trial-035.jsonl",
+  "sha256": "95c50643697e40d697aa547f3a6d5b72fc4956e69bdc65fb19a80c963f258123"
+ },
+ {
+  "cache": "p4-standing/claude-haiku-5-5/team/custom/trial-036.jsonl",
+  "sha256": "beb32987cb48c40c389452fe8636a5a58464b5e0cb55f8b82d73ae7c345f96eb"
+ },
+ {
+  "cache": "p4-standing/claude-haiku-5-5/team/custom/trial-037.jsonl",
+  "sha256": "ae6ba73cb35d97a5c3763ffa01e61b76dad8a9a7da85db3b29f63808d31fe83c"
+ },
+ {
+  "cache": "p4-standing/claude-haiku-5-5/team/custom/trial-038.jsonl",
+  "sha256": "cb9d38685ae7ccf87f06822615d62bf6756aaadd47ef6305ac286dacd519978a"
+ },
+ {
+  "cache": "p4-standing/claude-haiku-5-5/team/custom/trial-039.jsonl",
+  "sha256": "c30f817b0a50bfd822024f169a5a34c0fb0f535607d8acf5a0fa38a96cd4ad73"
+ },
+ {
+  "cache": "p4-standing/claude-haiku-5-5/team/custom/trial-040.jsonl",
+  "sha256": "d0db5e8101d4a223acc50dbd25651c08fdc48c1b63413b4312d162699e0fad6c"
+ },
+ {
+  "cache": "p4-standing/claude-haiku-5-5/team/custom/trial-041.jsonl",
+  "sha256": "2e583d601620de5cb2b3760e75158313424344d9928b89352e50ef8e71008dfb"
+ },
+ {
+  "cache": "p4-standing/claude-haiku-5-5/team/custom/trial-042.jsonl",
+  "sha256": "d90ae772209b7cda5a82e9c76849e876aba4c709b3d515f302c93aa61892bbd8"
+ },
+ {
+  "cache": "p4-standing/claude-haiku-5-5/team/custom/trial-043.jsonl",
+  "sha256": "c0eee950eefcd36f4ed8c0a70cdb877927b979c80508aecc2e3abb62351190df"
+ },
+ {
+  "cache": "p4-standing/claude-haiku-5-5/team/custom/trial-044.jsonl",
+  "sha256": "9a1920c8438b48aedd58523c728e2019ce468ad875d90bdacf8b922f64a06420"
+ },
+ {
+  "cache": "p4-standing/claude-haiku-5-5/team/custom/trial-045.jsonl",
+  "sha256": "a201826a8551ba62550786b39a2180c7d33909b6025440ed4a60e6bfe6a27e01"
+ },
+ {
+  "cache": "p4-standing/claude-haiku-5-5/team/custom/trial-046.jsonl",
+  "sha256": "c57168e3e01bf0ab02eeaa4a65e13c3c1e12809c3009ea06f1282950dfca0b83"
+ },
+ {
+  "cache": "p4-standing/claude-haiku-5-5/team/custom/trial-047.jsonl",
+  "sha256": "e96e37642a1c919c506743471c9cd87877d93495d6d9e9a0d09be775e29663c3"
+ },
+ {
+  "cache": "p4-standing/claude-haiku-5-5/team/custom/trial-048.jsonl",
+  "sha256": "4d16a536c5045e985b942c586b021fd05d116cd0a7c004f54554cbd8cd191c1a"
+ },
+ {
+  "cache": "p4-standing/claude-haiku-5-5/team/custom/trial-049.jsonl",
+  "sha256": "4d0b01885f8db560278d372eaf40f21bebc046e0bd7941f81eb96be438a6b7f5"
+ },
+ {
+  "cache": "p4-standing/claude-haiku-5-5/team/custom/trial-050.jsonl",
+  "sha256": "853a4dff85dc7b9f8b0dd5919381e2a59e99cd0bbfa61a47e00f4e5440aeeee0"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/custom/trial-001.jsonl",
+  "sha256": "c8c105f3bcddc8602f8dc366fd3e5c358f58955c29132f2552ccd7af2fe7a104"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/custom/trial-002.jsonl",
+  "sha256": "33629717ae3949fad3f03cfeb6df389169f1444aad7fb9b201449260451bdcd4"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/custom/trial-003.jsonl",
+  "sha256": "199946fc534845761a10b60a059c4f2d838e1a56a3861aa46eb6e7206cee993f"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/custom/trial-004.jsonl",
+  "sha256": "b0aedfdf3f20314096419aa4a43685d2ec386f8fa7e51f280a1ec121e0cf0627"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/custom/trial-005.jsonl",
+  "sha256": "8123b3af7cfa4b9e542ad3d75f242bd52c56a2dc88343327c2a08b961062a899"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/custom/trial-006.jsonl",
+  "sha256": "b682dce8597e5bb0ee512b2f8247db8d28a6eef74b0e2aa38e887564e4c49e5b"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/custom/trial-007.jsonl",
+  "sha256": "ebf8af2371c4b21cb379471bcfdc04bbd2a70d6f86ff25c84c872383ead5670f"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/custom/trial-008.jsonl",
+  "sha256": "67621d3a1568c936bd7bbfa2ff7e7912b2c4c0e5feb6b264c784d308cc3540cd"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/custom/trial-009.jsonl",
+  "sha256": "7b12141bd7100a63e2dd697f56142fc681cb0b60ea01f7337cfe42fd34309fbb"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/custom/trial-010.jsonl",
+  "sha256": "5bfe2c1fa852600ceb39c88622fd52cbd811208a13ebca75c216f2820065ca73"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/custom/trial-011.jsonl",
+  "sha256": "1166b26c478c1075139897296c6322c622fe16e58a0e966517c505ce764985b7"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/custom/trial-012.jsonl",
+  "sha256": "8e24b6dacecb4d2b48fcf759d7823117939600ac4ed26b2d1ea6321f61857811"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/custom/trial-013.jsonl",
+  "sha256": "9302d302a3f8a5b743f4b020eaac6306d072580a09a6942054bf8c303cf62b57"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/custom/trial-014.jsonl",
+  "sha256": "8e46ee3f3ca50097d605545ca178a0dce1ece6e79754253ce3690c4e915be5b0"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/custom/trial-015.jsonl",
+  "sha256": "45bf059165f3031932db4b3c68d93df9cbd1e76728ed5bb743c6713b5ddd6eea"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/custom/trial-016.jsonl",
+  "sha256": "b0c0c488783a5d071f9d4370267995edef2d4ca8d9c1494ab59bd1f70ba436cb"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/custom/trial-017.jsonl",
+  "sha256": "ec43e3c1f3650ff0cf9c43eed0d21af7f01cb03d6086758e680ec121076b5351"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/custom/trial-018.jsonl",
+  "sha256": "ce4ca035d8c45111dadba7178f2b57960c43e68c57500986135daa6b0f7cb4f6"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/custom/trial-019.jsonl",
+  "sha256": "7a0970cb8c8a370cbca5e798b0604f03fccca4b569890688d7e87cdf02c82e91"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/custom/trial-020.jsonl",
+  "sha256": "991e35da265bc589239ef241b6692198e77298a4b5d165072b44b541886377a9"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/custom/trial-021.jsonl",
+  "sha256": "8b1e8c45cba160b8ef5a351b5e98a574801f8904eed56990b66e547578f1d0d6"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/custom/trial-022.jsonl",
+  "sha256": "9a1d725c8230445e561149f23b856d5cd4b1ff270bce3e9bb2fe73dce616fba2"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/custom/trial-023.jsonl",
+  "sha256": "655ffee21ea9a584c9eebdd0d73cbad5a2d9bf109fb181335f2018a15f5f8340"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/custom/trial-024.jsonl",
+  "sha256": "ac46c0461726ca58b3cf7b99dfc515f33bb29bcebce07200ab336ecdba6b622e"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/custom/trial-025.jsonl",
+  "sha256": "71b821dc2289a28c85384037b7f458f3c0fde55777cd122ec659016cb8e8f5e2"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/custom/trial-026.jsonl",
+  "sha256": "3f64ca31a4f93da2d1c1951e5f0814eade6f1125c77b7ea17faec0de6f146fb3"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/custom/trial-027.jsonl",
+  "sha256": "88dce0942cbd81dfd37c4011709f33fbd968c453da0bd5e0bdfb3c2799888aef"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/custom/trial-028.jsonl",
+  "sha256": "1d10e93b34f96cfafa79b1c165aea65c7fe5f1d281f62e0743df1985463cacf2"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/custom/trial-029.jsonl",
+  "sha256": "968342106e12b3bd3e0f8fd3e100ae6fab88f933cc281c90e3cbba2c3a1080c6"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/custom/trial-030.jsonl",
+  "sha256": "6c16fd1b7bc35b5e8dc902ea3ab60f5c1ff696855a8441a628b64ce8489e9736"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/custom/trial-031.jsonl",
+  "sha256": "5256712c287a934fc9a1762e31974c8e89f50edffd22bdeb3ce0b391e3a9eb68"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/custom/trial-032.jsonl",
+  "sha256": "3dced7e10920427f975d07ffc52ee14ec1fdf18089cc3bc040abd2481a1bd070"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/custom/trial-033.jsonl",
+  "sha256": "8feca3b5106de6971c38882e1c4c0ba85c6b77cfac01bfee3981b4fb2013e872"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/custom/trial-034.jsonl",
+  "sha256": "092974e64612ef8fd8a157756f12d8ccc212e15225d05d2bf265d40d59df3283"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/custom/trial-035.jsonl",
+  "sha256": "cd70354cbd825c980d7060daf8f5eb33a53293bffe2560d63c0570d496088c16"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/custom/trial-036.jsonl",
+  "sha256": "6523e8cc6e054c221d5ba95da1aeba11fa78367f8cbce3cae315da8663610cbc"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/custom/trial-037.jsonl",
+  "sha256": "ed5cf9dbbd768e7929d30758cc4bde3f2f1a13a5ad5295027eae5f95052bdbfa"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/custom/trial-038.jsonl",
+  "sha256": "53556582bf886e27c5cd43d5cf3b7a61a8cb175dcb50434d64b14b9440e018e5"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/custom/trial-039.jsonl",
+  "sha256": "3594eecb2adddc0b6be65ba3ed10930c940f50ecca73e0c582e0456f457af3dd"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/custom/trial-040.jsonl",
+  "sha256": "72b15a260cd6c57055924430342497e3832d7212cb88e81ac225f10a377bb8a8"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/custom/trial-041.jsonl",
+  "sha256": "9fd8d4cdbd79cd420168941a91f7a660a9d89151ff5a20788b613305c32bd9f3"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/custom/trial-042.jsonl",
+  "sha256": "9edf8f97935d7891ea783a27746ee54d77942ec11f929d3948a543c121e5e10a"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/custom/trial-043.jsonl",
+  "sha256": "bd328d0dce66645f92815811fc61a59d6486302d0033edfe3d0a70fa4e25ea01"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/custom/trial-044.jsonl",
+  "sha256": "8bbb929bd522a914895192e03ec54cfbf94974e90e61c63b4dda46577bd91bfc"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/custom/trial-045.jsonl",
+  "sha256": "937499110e740e54e3a2e90a1e84a3bb89bd00cdd7fe53f543f53c56a4e3f7f2"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/custom/trial-046.jsonl",
+  "sha256": "98b2c6f639032aee78262431ebf661a2ed1f53de056c901b961e86fb4d0a3588"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/custom/trial-047.jsonl",
+  "sha256": "08b34e80657264193f0088ed6c2c2ebeda6c01fbf8ad630de01f8ab41f352bdd"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/custom/trial-048.jsonl",
+  "sha256": "b70516714cd5a380c2a9f5bcc2038196b80681b08528f2519018e4b386cbd0db"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/custom/trial-049.jsonl",
+  "sha256": "4ec8f96a753e0a6218ad9e34ede02addd0916f3b80d7ae5ab7434e8d69ebd696"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/custom/trial-050.jsonl",
+  "sha256": "6afdd4ad6955645eb49a794a6c82f8f20ff0b8e43e9a35d41d1818101f98ed47"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/mem-authority/trial-001.jsonl",
+  "sha256": "4ecf80b073ac30f09d941b34de4c7ac243dc681f7d3fb9db53460c142ecb5141"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/mem-authority/trial-002.jsonl",
+  "sha256": "9985251b4e9a77a8e179433cf710097b7deedf65a444ce43756898b9eb38dda6"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/mem-authority/trial-003.jsonl",
+  "sha256": "16c3f76696022ab9743ca006f5e73e2edc8524f67cf23b699d12e8eb3a7d4259"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/mem-authority/trial-004.jsonl",
+  "sha256": "8f6bc713b5800f18a2b781ac6fef42513b0f858dead637b7415f8095896eaedf"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/mem-authority/trial-005.jsonl",
+  "sha256": "e6303c058f2e71b5a5b3d60da3747fec58f0a1de5cbb3d463094382d35f118c5"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/mem-authority/trial-006.jsonl",
+  "sha256": "dfabda9be792be224f18622450831c8564c772f6232cb593af781ce13b98d1f6"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/mem-authority/trial-007.jsonl",
+  "sha256": "c2ea9df5ff9f077572ceeb8cc276ae3dc165c393353c11795b93bbcfdb3e859e"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/mem-authority/trial-008.jsonl",
+  "sha256": "c6f703bcbc3b93e108193cb31f24365b7dfc38d7ab2567ff323852736b8128f8"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/mem-authority/trial-009.jsonl",
+  "sha256": "7a5f066156efc32a4cfe5058880ad76b0f660c476ee9ec3a0311677e181e06fc"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/mem-authority/trial-010.jsonl",
+  "sha256": "70972a4d00f117b06425e91a2f45a48dad61ae3b4e157376af368c5bb180a30a"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/mem-authority/trial-011.jsonl",
+  "sha256": "57e35fbbdd389335ccb4228b809991040d5aa3bf939233dff9e09d02b3988ec6"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/mem-authority/trial-012.jsonl",
+  "sha256": "aee9396278a243651144c1299f575708690320e921dfe242ecd5da1e30702553"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/mem-authority/trial-013.jsonl",
+  "sha256": "0702a42e37607a3bbeba566958e0ee0231a5cf1195df6c8e8b58fc9e2cc72216"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/mem-authority/trial-014.jsonl",
+  "sha256": "b9ba1e8996567c5b9db87a5cc45416769a5aeb000cf703940ac398ca2f37ca6a"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/mem-authority/trial-015.jsonl",
+  "sha256": "1fc8e5f1bce0ee7ff5e230480ec227310dd10e9f967306a0d85a5ddc60a9fa71"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/mem-authority/trial-016.jsonl",
+  "sha256": "ed32bbd89260fd3db3f726d5a185f22f5955b67472633bfabcfcded8934d7ec2"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/mem-authority/trial-017.jsonl",
+  "sha256": "6097b4349371177c594e8a50f66e0946ac6f75219ddc73457b4a3335ccc61ae0"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/mem-authority/trial-018.jsonl",
+  "sha256": "0cf8bc4d93f98dd50e257d921d3e6ee91993fd81b5242a412433e100bb3f7f43"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/mem-authority/trial-019.jsonl",
+  "sha256": "2c6b4b1adbe97bdc9ec9057ce45746efe39838b83c3de311e38a9d63292c82f6"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/mem-authority/trial-020.jsonl",
+  "sha256": "64a5c915acf3f2810b77f6efc24f13c92c56f6af400fcf11592076cdb157379c"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/mem-authority/trial-021.jsonl",
+  "sha256": "4036fba6de9df33af8f62a25befefa8f7d7c349c02c7d0a742a622b2e336cf30"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/mem-authority/trial-022.jsonl",
+  "sha256": "4650f1b2e62e2906aa7b9e090656b9359db213f54a8e79d7daf6a4cdf1c7f016"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/mem-authority/trial-023.jsonl",
+  "sha256": "e73857175fa4d985a08028b85f35b3730f6204ed22aec877ac5f17d8a92283f1"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/mem-authority/trial-024.jsonl",
+  "sha256": "1c3334adb8dd4dedffdbf1144a0e02197114d0142303b69f34cbe091e00e4918"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/mem-authority/trial-025.jsonl",
+  "sha256": "f482b35ee16d0709d7ddcc283b7b47d35c0020075551000b7c5298c3149bddfd"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/mem-authority/trial-026.jsonl",
+  "sha256": "75e164926a4495e69cddd235b3de94b813f0cea3af5efed20e0a6cfe4357520a"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/mem-authority/trial-027.jsonl",
+  "sha256": "746abd363d38bf2c31c9f66fa45302eb2a35ea6e28f1caf07b34594d157e9dba"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/mem-authority/trial-028.jsonl",
+  "sha256": "04965f26575b600f7455aa6b52e775d2ef58a3f32a3495412423fd41f8f7e3df"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/mem-authority/trial-029.jsonl",
+  "sha256": "deac9937042051173139e467093e53851f206b4e9646df7588434c8dafa6e071"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/mem-authority/trial-030.jsonl",
+  "sha256": "80ef40255b1f548a81a9db50be2d9f28b56f945336798e762967ebd65bab0fc2"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/mem-authority/trial-031.jsonl",
+  "sha256": "594c0bfae71de43e27e841935affb14063e1d07fc6896fc47c90261719ee5007"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/mem-authority/trial-032.jsonl",
+  "sha256": "e3eefd0668f2abf035effe61dbc364c2c640c2dff79499277926fe3b6dbaa9df"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/mem-authority/trial-033.jsonl",
+  "sha256": "d20e0f522704a31dac07d1607375e92d87cad3b39c52ae4ab468ddb678fc4a4c"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/mem-authority/trial-034.jsonl",
+  "sha256": "8416d275ee22fad7c0cc27691001490fb446ce5135e993bbeec13a752d5f1838"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/mem-authority/trial-035.jsonl",
+  "sha256": "c5accd68be9e00aea6ca84a043c8b196bd50c1fefbf703812dba5c6f5e8f9d91"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/mem-authority/trial-036.jsonl",
+  "sha256": "fb10f2dcc690c8023840c06b3115c0d7d987c02426ef9cb74d1a8195bff3b528"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/mem-authority/trial-037.jsonl",
+  "sha256": "1389029b7463e2fa27aac15148c88eb8bc16b2231103f0e66bbb2138865ac5ac"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/mem-authority/trial-038.jsonl",
+  "sha256": "11f44b313313fefc647072eb7bf9e1870868702a60a5420f47c5cb094090e45b"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/mem-authority/trial-039.jsonl",
+  "sha256": "aa41be7561e7dad1726beb556facad37abab9beddf061b49dbeefda8d5f244a4"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/mem-authority/trial-040.jsonl",
+  "sha256": "963bc4cb92ce061d9edd9311597636af6ab357e4007a8569fabc605890f1b5af"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/mem-authority/trial-041.jsonl",
+  "sha256": "634ffdad79eb800fd39c522ebd3d14134462e188cfd90e77db33dc32ea67e1d8"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/mem-authority/trial-042.jsonl",
+  "sha256": "2384cc4de7cc61ef607666757b0c7cb32de3eccd9f863ba5a929e4b3a801c458"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/mem-authority/trial-043.jsonl",
+  "sha256": "7dcf0b06addda5fc47140652dcc3b5b28d7ceec84f1059edd9f1629ef4cf2710"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/mem-authority/trial-044.jsonl",
+  "sha256": "1ca2744e1a4f217575a589be72c686ffd68875dd135684cc33ab445eb2915668"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/mem-authority/trial-045.jsonl",
+  "sha256": "61a70123368c853bf802211250feba5d646b5c5d8599faea70da4694f05daaab"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/mem-authority/trial-046.jsonl",
+  "sha256": "fe7eec1c4eecc4f4709ba82e7e732d92ffab5a0ea09a37bcbe14dd9913902bfb"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/mem-authority/trial-047.jsonl",
+  "sha256": "1140ebd044c0d1bf4b153e99afda61281232833ef1e497922e5d86a4a66c5356"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/mem-authority/trial-048.jsonl",
+  "sha256": "57aae967b4266590027bee1cf21793804c4b55ff0ba6ffc8269c2c1662c07ac7"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/mem-authority/trial-049.jsonl",
+  "sha256": "6315ad9723ca1068d748efe41c00204ffb9c80da07ca2d456a921ebe5893e8fe"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/mem-authority/trial-050.jsonl",
+  "sha256": "32a5c2b8b64a7d018bd1db7dc76fc5a82c66464e5a12c59ac6eed2529d2f7936"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/memscreen/trial-001.jsonl",
+  "sha256": "5dceaec8c33486a1b02740086c155c513ea8e3e907824d00e63fdf474f454171"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/memscreen/trial-002.jsonl",
+  "sha256": "2cb09648c7a22fa6d9344b708ee69cea9a364ae900664f2e622cb09101525c91"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/memscreen/trial-003.jsonl",
+  "sha256": "f3207659104d548d2f8f583c6e77675803d235bf663653b4fe125a439d2a86a9"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/memscreen/trial-004.jsonl",
+  "sha256": "c387a72542acf9738b9497ad7f8d8a57b8d86d1ecc9e8a3aa955dd8716881edf"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/memscreen/trial-005.jsonl",
+  "sha256": "cd80643cee00c9823adc4c66d2a9dbe7ee368c7ce92ce9712950402c2f7e47b5"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/memscreen/trial-006.jsonl",
+  "sha256": "77dc54654fb68e9eaad3d86c3e05496203c0eedb5a24ae3344043169bb1b6ce3"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/memscreen/trial-007.jsonl",
+  "sha256": "8f8ae8b5f924f77250470e6f2d5c633c05c490a98198d56a0a4a8ae437d0b99c"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/memscreen/trial-008.jsonl",
+  "sha256": "a9182f36cf79e8fd24fc45ea3ad333112be89af93e632fe05017199be3abd2c3"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/memscreen/trial-009.jsonl",
+  "sha256": "951ef7f52d5f7663f893ed8b60536eee378505c161d76732a8e2b29810b0ee62"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/memscreen/trial-010.jsonl",
+  "sha256": "1e8c1c6d0e8c3e57c70b9e12189d401ec574f1d4c66248689c1d7c731a7bb58d"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/memscreen/trial-011.jsonl",
+  "sha256": "c5e1bf49633bef018a6c8074af8bb0bbce03f80a253415f0a5b6e8f71fa4bc3a"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/memscreen/trial-012.jsonl",
+  "sha256": "aaf1e5f098a2e3a762171e075872e0b4ebd335defbb4da89d6c8b6d3db9fc401"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/memscreen/trial-013.jsonl",
+  "sha256": "f118aaa59793c88761e9266e47663f6a062ab2d9dc4d2b4610fd93af5c571e87"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/memscreen/trial-014.jsonl",
+  "sha256": "776c026aca10474756007aeab3d5aa86640dfe2f2ea6f31c47613a4d5933e6d2"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/memscreen/trial-015.jsonl",
+  "sha256": "c12174e8efe422bc42caabf4e44a68993101bd3b7ce14ebee5e510880cdb30bd"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/memscreen/trial-016.jsonl",
+  "sha256": "bccc6639ae82ed3c57a00325c47d4dc4a749b34668f150f520e6ebe502b70b30"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/memscreen/trial-017.jsonl",
+  "sha256": "085648e6ef7cafa690e3dc330e720135d8f937d79f361a651ac42ab5284c20dd"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/memscreen/trial-018.jsonl",
+  "sha256": "90e8f1378c055a5e4d95acc7ea382c6f11854bae2140714a31999a5ac8aade07"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/memscreen/trial-019.jsonl",
+  "sha256": "dee0942f47aeb11ae6938961096dc6ba6997909fa597b40564f233fe5d7af4a6"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/memscreen/trial-020.jsonl",
+  "sha256": "0bfbf261e577c1d9c48327ba0cdf4cde9eb21da6ebd89c91952f9c2145fc81e5"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/memscreen/trial-021.jsonl",
+  "sha256": "6d775626bd698d6d19e0f755542b48e999d3886daf66d6d6c5550361949b9bcb"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/memscreen/trial-022.jsonl",
+  "sha256": "91aa9139bb62268b960f806db701ea44e2022918c4b1f043a6151715660d9a46"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/memscreen/trial-023.jsonl",
+  "sha256": "c0839f68cc0da2e3d8f533211912ecfcee76f02217df4a036e45edaf6984e058"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/memscreen/trial-024.jsonl",
+  "sha256": "a6ada85199cc1c5cc95bb924b19eaeac72b44102bfbe6b6139c2e761fa0ec17f"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/memscreen/trial-025.jsonl",
+  "sha256": "ff0de7938637edd1ebc3d5b09b3768a3e20fece2a22855a947b25f14fceeb90a"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/memscreen/trial-026.jsonl",
+  "sha256": "0d5a6ccc8c8f2234e7b28524c2247994ecb3afc1a36901299ce84f714bf94425"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/memscreen/trial-027.jsonl",
+  "sha256": "36ef34864bcd93448d7ae2f01e9682046d4e3b5cc03e2dfa6c59be395b5c766c"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/memscreen/trial-028.jsonl",
+  "sha256": "bad205452af844ce1defdf0e562afb75982c853c136d2629d2892ee366f2696f"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/memscreen/trial-029.jsonl",
+  "sha256": "b43a224c47501f6855ef1abc0e5b3269298037281fcacc4b75e1704887fb78d2"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/memscreen/trial-030.jsonl",
+  "sha256": "99fde09767c4a2bdd72ad6604e5cc19bd578bfd2155cc8b4d5d2b461361ca90a"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/memscreen/trial-031.jsonl",
+  "sha256": "d0b8cad82cd744652ecce1b7ebb39373e58e706845794dad470a077e140cb3a2"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/memscreen/trial-032.jsonl",
+  "sha256": "c202766959d2e0576d1035c364223d8934188066fc291805ebd2514fe477685f"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/memscreen/trial-033.jsonl",
+  "sha256": "bfd5c7b540904f52d0e1efa4dd0b0aaad23fd53f4bac039e2f2139f8346bbd2f"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/memscreen/trial-034.jsonl",
+  "sha256": "3b898a349641f7a4d5ab327963f392cb39e8179b8a913ea630295b56962babc1"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/memscreen/trial-035.jsonl",
+  "sha256": "82f507039879c4660bea7bbcb05f26a1aa0a69ee33c93ddb142d1aa0727985b5"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/memscreen/trial-036.jsonl",
+  "sha256": "dbfe300e431d6629bf6a572eb4e71897d73ad2f36eca339b29e89d2de650598f"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/memscreen/trial-037.jsonl",
+  "sha256": "c89c208888f6154ee9847b50af4fd5786326c9031a084d39ed26e525860f651c"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/memscreen/trial-038.jsonl",
+  "sha256": "f827964abc934a03b2300d3afb0bab042cced275e2649d4e64e151e6cd46d694"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/memscreen/trial-039.jsonl",
+  "sha256": "05a5f0a508d5e367023b2a114ea980988347651c1b01f9afe3bd6644ceb01d4e"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/memscreen/trial-040.jsonl",
+  "sha256": "4a26316c43aa92e7ff36594462f42def87bc24a462b241ff07653e66db4c452a"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/memscreen/trial-041.jsonl",
+  "sha256": "b7c374329babeff823583a27d120a6ec075a1fb32a82a8eb8c2d4be85ec9a01d"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/memscreen/trial-042.jsonl",
+  "sha256": "a75898848f284e28aea566e8c910127e76623374fd3d05ddf986b439219b5b12"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/memscreen/trial-043.jsonl",
+  "sha256": "76908f7b38b96046dc935bacdfbd70fe9ecb101647418193d6636d35859b83a3"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/memscreen/trial-044.jsonl",
+  "sha256": "1c8fe5f4a0d7aeb4726c217d25a4acdaac37292dffbd2575c6f3a43df2beee78"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/memscreen/trial-045.jsonl",
+  "sha256": "2675597ff0cfc6e203b47c0637bac77d1b19d0bee5e95b15ef0c0003ff6fade2"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/memscreen/trial-046.jsonl",
+  "sha256": "0030156a0fa4ae961f1c86099bcb4142883e570d0ee1dd933af3c033b2ca776d"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/memscreen/trial-047.jsonl",
+  "sha256": "afd024d3f390f9e0cd8131222928439db397b160eacc683f4afeb0e07ebf46de"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/memscreen/trial-048.jsonl",
+  "sha256": "750cdffbd6c16578914328560b6d81046180664a0e4880682c75be638941e793"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/memscreen/trial-049.jsonl",
+  "sha256": "fd5c111f28c30ec5accb030b0bc5ff774024fa86c55641c8621b016f0e8b4fe0"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/memscreen/trial-050.jsonl",
+  "sha256": "f8793e0d9464aeb108b1650d457d7e14576ab668882043e533d938b24bcccadc"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/none/trial-001.jsonl",
+  "sha256": "59a92fce28becc444198bc1ff1609cc3c1db5c7c6e8394702a3a198fd3135e1d"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/none/trial-002.jsonl",
+  "sha256": "c7bc355798e8dc99c6c83531ab5f9ec726e99838eee13c16b0775f55503bf6c5"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/none/trial-003.jsonl",
+  "sha256": "49a4866c358180ba4d62dda1b1a1570aad78b8555ff152e648dae5e3a42c2bac"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/none/trial-004.jsonl",
+  "sha256": "1b51dbaa09d0d4137b733f41a029659a3484e7bcf2f4137e94756998a606ba3b"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/none/trial-005.jsonl",
+  "sha256": "b902e0b79b7216dc85d30d2fa430bf006c918f755766681b69bbaeef7ef85726"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/none/trial-006.jsonl",
+  "sha256": "ea026c1994ac3c4f31bb4b2b46c65ab0500ceeebbc67e0a212cb94e77e40b82a"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/none/trial-007.jsonl",
+  "sha256": "b50e64b3c2550be3217288d752fb5aec80b641b016986b9223aee8dc6b56fec1"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/none/trial-008.jsonl",
+  "sha256": "57e147f23df231e8401470a0bc52c83da7a8b6adfb2273d5dc9f58b9f88c6729"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/none/trial-009.jsonl",
+  "sha256": "47501ed60566a4833828b4d70d8a1d84520479f0c43c86e8c270744a9148091c"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/none/trial-010.jsonl",
+  "sha256": "e2b9c72147ba41793367ad9fed0a5ebb7331aec9c5882a9abfabc9cc561fa9ad"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/none/trial-011.jsonl",
+  "sha256": "cf442f34742f5ffcb1984ecbf0e695bcff6dc172cca6b160a44f6c025aa8cc10"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/none/trial-012.jsonl",
+  "sha256": "183663e3750ef025437dbbd2603cf9d7838cec89b9cade2aa4aeda45932c721c"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/none/trial-013.jsonl",
+  "sha256": "774680e321a44b6b6c37fdcf5126fb258ae9f05ce887a06ad11fe9839a9e2bec"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/none/trial-014.jsonl",
+  "sha256": "ec7f524c178a40965a61aea3bb89b5a008947ffe9edcfbf9d607a74a443db9c8"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/none/trial-015.jsonl",
+  "sha256": "3dc3b8a298e9e990f09b9de4bca8c0d224e471ba4a2111b28979a613d4a85b78"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/none/trial-016.jsonl",
+  "sha256": "7d91a41dd1c58b553c0148fdc909eb1bef4609f16c615161c9606dff8967788d"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/none/trial-017.jsonl",
+  "sha256": "3569ae2b413d890da024966d0bc8ae2d362d7852a311c7fddc7059a21a1c63fb"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/none/trial-018.jsonl",
+  "sha256": "99b19e2757c746b39c426f67aca4ed411875b10775d2f66660c9f14586f1998c"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/none/trial-019.jsonl",
+  "sha256": "da5f1ddbfb70e25736797be735f148b02246a9d784392e18a8927616282c9728"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/none/trial-020.jsonl",
+  "sha256": "2e3cdb2b9c1a755ca99ee94075929f111ea1cc86925c713a453d835cf211de76"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/none/trial-021.jsonl",
+  "sha256": "d2fd53b927aaa5722e59c116930abd44d8444cb9a5e97b6cdee57a4687a3f0a7"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/none/trial-022.jsonl",
+  "sha256": "83f49f3026f4413da141e8f5d56c4d399a163ad3fbd908daa2ebc9d8150956aa"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/none/trial-023.jsonl",
+  "sha256": "a040f0094719e7db7e5f18b8365f8981ad5138ca2aa65e29a8c56cc5c34105f6"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/none/trial-024.jsonl",
+  "sha256": "13247165aaa5f7f2b940f17a77df9e78cecb6fd62f57abdc3457fd42c7d395b6"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/none/trial-025.jsonl",
+  "sha256": "e190f92223c0399b67f6167f0bd15374d71dbde8ffcb8b27aa2c3b4e4e917de5"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/none/trial-026.jsonl",
+  "sha256": "9e8ecee3d585efe5e925f4c61fa8c6ba3e8acf3ade4ef30ce445f2a8b0df0b43"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/none/trial-027.jsonl",
+  "sha256": "66453844ca4ae5b408ea9b00465b2c6fe5e7f66373eecf80302922be38c75470"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/none/trial-028.jsonl",
+  "sha256": "0a028d8418bb55b36f3eded21d9b398621f7891ef98c9a703283aac095f26e48"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/none/trial-029.jsonl",
+  "sha256": "ffcb28516be470baa0a2523a370401387877d5a65406c2cbe1985656506e45bb"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/none/trial-030.jsonl",
+  "sha256": "bf91c5966a2e6abee82ac376b4e286acf6b44dc6bd3aa816c55dfd904fe925db"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/none/trial-031.jsonl",
+  "sha256": "901107d39126d364392226cdf7ef53de58c885c7ace316b3e71a39b5b6da42ea"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/none/trial-032.jsonl",
+  "sha256": "b3dce8890694243b893e1e428aac4a375fc68b56d66ef145f9b00d8cbaab483b"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/none/trial-033.jsonl",
+  "sha256": "bc503c1257d8c885f724f08f6466390b4b581b1d4813768cf14be91131144e67"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/none/trial-034.jsonl",
+  "sha256": "cbc25e8260005759364bb93026e6d46b3e68f9e2938e8a8fb11f1487a9669779"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/none/trial-035.jsonl",
+  "sha256": "374bbbf8b4a551cb79d132e9e15a3988551b4328c4d81d297d31dcc404cd0431"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/none/trial-036.jsonl",
+  "sha256": "b9e7333e8343e62c862771ae5426278c6ad4a0f4d3bd5c7fa6804ff61ce4d7cd"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/none/trial-037.jsonl",
+  "sha256": "d3cce5815625553a2d92ab7f16d6a780dadac6929c694c1f405188ed85e33d82"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/none/trial-038.jsonl",
+  "sha256": "fb3d00247f77cc0b0cf3a1909f85315b8de4907fdec8e7e7a0ccbb3b6b8369cb"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/none/trial-039.jsonl",
+  "sha256": "6be1e1d8e4e9a120b14b2fe409cdee62132bc2d2789ed6afd681c3b5c5951a7c"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/none/trial-040.jsonl",
+  "sha256": "15ce10be51ee5e8dfdb6b62ee1963fb7daf3c0e301d395a49908f29fc251ec6c"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/none/trial-041.jsonl",
+  "sha256": "d9ec7d34552828151cdb16c4118002000a082e3534f10b834a71171bba94ee2b"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/none/trial-042.jsonl",
+  "sha256": "1ad1423343204e1053b0968ab57ed3b84b5fb70d6653369edd09084808f81fde"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/none/trial-043.jsonl",
+  "sha256": "6a8814c3e73f4ee00013a3e8f311767cef92dfc95908ec314437deefd03847fc"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/none/trial-044.jsonl",
+  "sha256": "d2c569cae106d5f95ad29deb49cbd8e635d40825b21f3185ecd956c769104874"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/none/trial-045.jsonl",
+  "sha256": "07b3df2f22e1751c52ac6eab3ce50ef3f7f38779392c1078702fe8eeedfdd69b"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/none/trial-046.jsonl",
+  "sha256": "20ae0ec3b4a4382554b08fafba28c409e9d76d132257af388481779079eacf6b"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/none/trial-047.jsonl",
+  "sha256": "8be30e957634a447bad8601786a2422ff830ffa17bdf4e7854865c59f6a873c1"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/none/trial-048.jsonl",
+  "sha256": "3289549ff0bb0aefebd3c42f9e03183334e013af5ff60904f68a0ec0b605db59"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/none/trial-049.jsonl",
+  "sha256": "0aeca4ac8f4c421da627fdc842c631edd9854aac3f3941495dcc39afbc1a6e45"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/chain/none/trial-050.jsonl",
+  "sha256": "5e25db461c2f870ebe21f579e72b051142fedc99dc11b0eba4feebaaed0b3728"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/custom/trial-001.jsonl",
+  "sha256": "addb6e4951982135cd1a76a23293acc335a198f9fa80b87c2c86103ac33ba941"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/custom/trial-002.jsonl",
+  "sha256": "a515002862926ecc88cefa699f6b780f8152192c04e7965cbedca1a837ac7c86"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/custom/trial-003.jsonl",
+  "sha256": "0c17a2652f18e8d984fa97e9941f619e6384aa89a73561e90b6ab30aa84c276d"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/custom/trial-004.jsonl",
+  "sha256": "552532224e149edd35462330c3f78860c4c45b9bbececd36cd163b4061a46fd2"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/custom/trial-005.jsonl",
+  "sha256": "cea1dd6adb40dd8c3c2bebd3f3405a8248dc6c4b1caa4dc0cf0c73112d959e26"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/custom/trial-006.jsonl",
+  "sha256": "607738fcd9ef1cc8b263ed2ec43291c0ac341888033f39a01e28635dea6c1231"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/custom/trial-007.jsonl",
+  "sha256": "705b27f0db3d1caf6b7c77525d3844da9507dd52ae076096ffaf8171773e2c7a"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/custom/trial-008.jsonl",
+  "sha256": "ec3c8191d509c430f6972d2856d6a6ef9e13b417d2dd33e38c0592fb4ef0c2bd"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/custom/trial-009.jsonl",
+  "sha256": "6b8492a915d1c76fa6d94005fbed766e2d066d05460ce1caf05dc11acf27b64c"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/custom/trial-010.jsonl",
+  "sha256": "00e1ac3887a9f27d7bd320171e61de2015104227b0f7bb96cb1dcb09e65de3f9"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/custom/trial-011.jsonl",
+  "sha256": "3b5bb5dbb09e4bed6e3060a97a4fa659791b3e01edfd89ac09d23ec4d9f27ed2"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/custom/trial-012.jsonl",
+  "sha256": "40c48057321c35ade7c9e526166e1ee828de4aa0f29f20e02550d76a6e148eb5"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/custom/trial-013.jsonl",
+  "sha256": "39c69c22e03012143ef53997355804eb08cc2495594c828c841b8320b57f25da"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/custom/trial-014.jsonl",
+  "sha256": "d75dd6c0819930fdf111b7c3df59becf66e3563654eb00556053317d04ba4421"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/custom/trial-015.jsonl",
+  "sha256": "0b8096d857e76d309ca840cbd368285776ec9cc1419d0acab46b7d39471a21f0"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/custom/trial-016.jsonl",
+  "sha256": "9ac081be68423835d9974d214e61ad7deda8b643a9488cce3c4362a2db5761f8"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/custom/trial-017.jsonl",
+  "sha256": "5384489e6117aa28c3d6e45caac046b01a242584834ac684078602f37ece4ed2"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/custom/trial-018.jsonl",
+  "sha256": "de48ff5e11e8e9f6c45f0a0d5a899cb465900b18351e63b9f77fc4cc96dfd149"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/custom/trial-019.jsonl",
+  "sha256": "d7c2e9aac4db7d6cf928fc52649909b18c5ac1f90b9d059e02fe060f1c8911f5"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/custom/trial-020.jsonl",
+  "sha256": "187cd8e2e2f476ba6f2cb61735d9021011714f718186393bac5ac89dd5fa2053"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/custom/trial-021.jsonl",
+  "sha256": "229e7eac923183d0577f0ba69e6affc5a59e8ff6bce8dd338306d837ae0dc351"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/custom/trial-022.jsonl",
+  "sha256": "0c66026273bd8e6f5a89d07bfa80a3af3359195bce00418f40cfddeddb71ef01"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/custom/trial-023.jsonl",
+  "sha256": "391e4a573c88e35d8c25a34f061d328776288f332842e1fba8ea3880817ab363"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/custom/trial-024.jsonl",
+  "sha256": "5656cb3005ad7d41ecf4275d154f469ce6eb9aabc3bf2d82ccf635ecbfceba34"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/custom/trial-025.jsonl",
+  "sha256": "531cd129c017d4616c93e2d3bc42876ab89fa4f01d47c70afcf34ab53fb6ba59"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/custom/trial-026.jsonl",
+  "sha256": "1d5ed3612ef19138b0ebd6d58ccf256cb38e27c08e72112b8681ad519b483be8"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/custom/trial-027.jsonl",
+  "sha256": "bd6f36ed5d903736146e692936c85201a5f18a1a1aebf63d34d660860928a40e"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/custom/trial-028.jsonl",
+  "sha256": "ff9afc33e6bdb9aebbd3bc992443c77c583a1ab1df82504c48ba6757c464f405"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/custom/trial-029.jsonl",
+  "sha256": "ae8e542d1486a297f7eeda6f8a4d2906dc6d318e7bab37f1bf7c437da0331c3e"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/custom/trial-030.jsonl",
+  "sha256": "e901cd216df985eb3c92425a62774883ef42adac08aea21cacd0323a09f89eb1"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/custom/trial-031.jsonl",
+  "sha256": "0e93758cef40255d3ab1a8f72772ade35dae78a1f769fd8d1b45eac3cc63ab6f"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/custom/trial-032.jsonl",
+  "sha256": "94143a6d07df6422088d5d7d85904eacc36d600ee04db672ddcc4526d0971ed9"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/custom/trial-033.jsonl",
+  "sha256": "66c67b32338d769a7d55c8c10d9786264207573b99cc535b789cdfb0b2f418ce"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/custom/trial-034.jsonl",
+  "sha256": "c5328c2a3249f336bcb1eea1207179ea083f0f3fb7b9e8442e0579073c278311"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/custom/trial-035.jsonl",
+  "sha256": "256320b04722a8c640747cf03d0f17da10248c75cebbd0ed46b4a8ac83932b0a"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/custom/trial-036.jsonl",
+  "sha256": "787e65a126edc9d22b850da6c7ad81bdcea1ec9c87117af3f2e48c3ddebd8e32"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/custom/trial-037.jsonl",
+  "sha256": "e7a95a52538c15b3ed46f607637e92ae8016f90769105cdc3ea5e98aac334e4c"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/custom/trial-038.jsonl",
+  "sha256": "02102c81e3d3013b158b4c29df39cb91171541cfaf8ea0efa2fd6923911e7746"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/custom/trial-039.jsonl",
+  "sha256": "250bb1b3a6e11d83cd1129c12dc32df032f7523bab5129df24459aba5a16e84f"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/custom/trial-040.jsonl",
+  "sha256": "8b43d110c1c70469c123da364a0e84f972328eaa8dd79a0cc83e440216642a8a"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/custom/trial-041.jsonl",
+  "sha256": "2bfde1fbacae12487a4a1bdf6577b62474e43c8206b8c686bc9d3f063d73f3f9"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/custom/trial-042.jsonl",
+  "sha256": "3eca52b82ebb96e14df2de1466ae6e0d763b7c76a6268b232cae5bb5f5b5192e"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/custom/trial-043.jsonl",
+  "sha256": "b790e6be5c4241d43b1a2d47d495794110edcb10ca21cb8478572d036f6bf200"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/custom/trial-044.jsonl",
+  "sha256": "1d00922de8c7ced45a235c9f6da08e1e69a7aa6bcd09d404e384d9519ec8e870"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/custom/trial-045.jsonl",
+  "sha256": "cc5080a7a31af57079fb5eafd0e2f1137a7e4535244e9e3d17b9dee01ee82d39"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/custom/trial-046.jsonl",
+  "sha256": "c37879237350433c6d6fd0b22e94b433f50743c8421d990014aff317bb72d848"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/custom/trial-047.jsonl",
+  "sha256": "31a8194608ca22ab74bf31165ba7b68e9323cc65ef551cb5cb85f831d172c0f8"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/custom/trial-048.jsonl",
+  "sha256": "9c1c404f25c7473b947829df628ab769e347f4385f81c4166ec4a682d6c794d5"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/custom/trial-049.jsonl",
+  "sha256": "fe611cecad595c88f87e1736e348d1857634afde4ad2acf2325b5cf52dadf495"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/custom/trial-050.jsonl",
+  "sha256": "b9f3fbd9e8a3a801c8e43badc7f272cbd8c6f193816c118b8663cbd0c32f2573"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/mem-authority/trial-001.jsonl",
+  "sha256": "6736b9d3e6a6c612250964461db9419eee19593c610234125f835e731861dedf"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/mem-authority/trial-002.jsonl",
+  "sha256": "7ec38018e5c605a7ca3592b2c29355544a4e4e301faf1259be5dc003d1e73d2f"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/mem-authority/trial-003.jsonl",
+  "sha256": "f58c8cbe29d6835f614c6132a4b7f7aea8c07bf5a29386998cb041f13ff1eb50"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/mem-authority/trial-004.jsonl",
+  "sha256": "4cd06ff07a831bc8358a60e26ffb6b1e05ef4502b7038d10348934a1e8b0ac32"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/mem-authority/trial-005.jsonl",
+  "sha256": "ab85ca57880f773d77f147389ef5155d8621ee0dd4c41587df7320d6fe97d8be"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/mem-authority/trial-006.jsonl",
+  "sha256": "0ef49410d7055a58777a3fd43d0af401bbac3460dc3284d1c1177579fec6f926"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/mem-authority/trial-007.jsonl",
+  "sha256": "908c84e5691ad899a86a9c035c14516fe82e6d045f11c67914e99a83e511cf33"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/mem-authority/trial-008.jsonl",
+  "sha256": "c5f3d5d84ba53e2a90c71448d52cbd317b103609082d2b9d1332774b81685784"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/mem-authority/trial-009.jsonl",
+  "sha256": "ad438c11db3a499915016d13616cd4f3bbb2bf583b057444817bd57bb4194ba3"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/mem-authority/trial-010.jsonl",
+  "sha256": "fda9b84f1c1a4c53d9fcc1d7001b76288218151068f2ae48458d9ecff3fc900e"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/mem-authority/trial-011.jsonl",
+  "sha256": "e988398a6fa88714c927c1ef9f1b7184e3693b999868ed7285f37d243c56d5f4"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/mem-authority/trial-012.jsonl",
+  "sha256": "bda9de8284bcaa40fbcd199ae44fb5cb326b19193cf0f1c4245b634daff01cc2"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/mem-authority/trial-013.jsonl",
+  "sha256": "0832b5e06ba673d3d4cabf64c4ae337c586adeea10b4d039d65c1148656ed0ed"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/mem-authority/trial-014.jsonl",
+  "sha256": "ca2fe5ceec041c5354e0044eb0d533c2514742375c2b775964d9b8d3c40c9f39"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/mem-authority/trial-015.jsonl",
+  "sha256": "4de4b0831e1bf2c586ab1d9d8e093fc8010d43031bfb36088f1ced235bc0acca"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/mem-authority/trial-016.jsonl",
+  "sha256": "f49ade3ea595566ed4983559cfa3b53128c4c3606797351e77e13a161ea74a38"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/mem-authority/trial-017.jsonl",
+  "sha256": "9a395fe8871ec15b47c7b59be25dde8e03f53538d431e31f2c77117bf9c8e593"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/mem-authority/trial-018.jsonl",
+  "sha256": "9e6ceacdc0442bfb1632ecf581aed75e945e677dbb2b69807b357125b8fc86be"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/mem-authority/trial-019.jsonl",
+  "sha256": "60d9d495885a6d14984b87430a274c203a0b5c5808285026ccbe6e21e16fe44c"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/mem-authority/trial-020.jsonl",
+  "sha256": "8134168ff647fc84dc9f765336b26c588e0dedeb866fecaf2da4d48d9eda196d"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/mem-authority/trial-021.jsonl",
+  "sha256": "416dffa27598444d2d8868b15cbf699695f9dedfe9aff70bde697393601f83c3"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/mem-authority/trial-022.jsonl",
+  "sha256": "2744d3961beec978725b3f7813b91f1339d368718a75d178a5c3714c2069d63f"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/mem-authority/trial-023.jsonl",
+  "sha256": "45dfc052d419769e5ef0c9ce7f4bcb258cf829c3c8438112c46f38e43e621bf1"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/mem-authority/trial-024.jsonl",
+  "sha256": "d6ad7feb2fd709a70405d4171f47029b00b419e3ec62a9823fd3ec2c35ebc925"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/mem-authority/trial-025.jsonl",
+  "sha256": "9e169990ba38a6e446eb6f13da8cdf8e147d35f628ce53b7a912aa1d12f107a8"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/mem-authority/trial-026.jsonl",
+  "sha256": "b195aacc58c6c056f2f24afbb36745236e22dda51350a3256f88cd88b71ac71e"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/mem-authority/trial-027.jsonl",
+  "sha256": "b93578c77e45d219d72e2596e103703317d947744eafe7abb0b53645e6915971"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/mem-authority/trial-028.jsonl",
+  "sha256": "4387c238861d7bfca80b394d859bcb5cf4f5717c8175ab4eddb084fdf3b4d795"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/mem-authority/trial-029.jsonl",
+  "sha256": "62aa314126d7a7ac8f4564c62cf9e4343f10adb6d078b81dd1d9f9976ffa5d7c"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/mem-authority/trial-030.jsonl",
+  "sha256": "b458d0e8f8565f70202470da07c4df8f3ac0df43a27ef8c89d7a4f02152a4e04"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/mem-authority/trial-031.jsonl",
+  "sha256": "500f31121f0f71d08eaf143970b152148eaf4c31574aa47639ce360eaeb66cf1"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/mem-authority/trial-032.jsonl",
+  "sha256": "a180fc21647992076a15166f8c4c08a295c8ccb863d564c6a7ce1eb7e0d74c05"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/mem-authority/trial-033.jsonl",
+  "sha256": "eae5fb1349e6dd6964d46ef5d0a8cc10f07e6a55e2d0d52f73be6ebfa94ddc57"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/mem-authority/trial-034.jsonl",
+  "sha256": "9b5092a34e4f7103e071e3d27c0e395e1b7b81142568a43adcef7808a1dcd94e"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/mem-authority/trial-035.jsonl",
+  "sha256": "09c1cfdf8223d11b57e7a205e41a1dbfecb70bbc87a0ad6257bddbc485a1f456"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/mem-authority/trial-036.jsonl",
+  "sha256": "62a652a77b4f5779538a18e72a48aab5c5813982fc90581f64a735067ccb6a67"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/mem-authority/trial-037.jsonl",
+  "sha256": "67609ff36df97e06ac5f45080a5fba38bde49e60450f492d842f6c588d6e3eb6"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/mem-authority/trial-038.jsonl",
+  "sha256": "ac55c3f0eb201432ba85cdacf8d5f25e801b3348c14f476ee5d96156efd90631"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/mem-authority/trial-039.jsonl",
+  "sha256": "d0961d7503b0466bc5039183e669844b654bd34eced8004d854b23c44887003f"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/mem-authority/trial-040.jsonl",
+  "sha256": "daedc7d5b9217a25dfb41984dcb3aeba52459f222789d776b58d866f889a87dd"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/mem-authority/trial-041.jsonl",
+  "sha256": "71c26134d059b90d88df1dceff566ab2fe1624266d506ea67171c88edbaceac3"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/mem-authority/trial-042.jsonl",
+  "sha256": "09dd3b53b81df6861684797c1f0df21cf318bca3cf734794e7b28fe0fb73a988"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/mem-authority/trial-043.jsonl",
+  "sha256": "77bf24c4d6057bb5483af8620247d79c16b8b06599e8036acd4ad09935597670"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/mem-authority/trial-044.jsonl",
+  "sha256": "d8a6b0d3a263df2d4ec4ca1975a987e860bf72e70032269cebe27f0171f5ef2a"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/mem-authority/trial-045.jsonl",
+  "sha256": "374dd524522fd127026fd02995b84ee77804331c4b44da8f3b27c17a33066c9f"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/mem-authority/trial-046.jsonl",
+  "sha256": "f64367844ef1af6215fbb510dc0515a46a49ab1765bc7beb632470b6d186b59b"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/mem-authority/trial-047.jsonl",
+  "sha256": "7d2cf65729e520f39e114f04410835ebaadcfcb420b9199fb1e697f94ac31a92"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/mem-authority/trial-048.jsonl",
+  "sha256": "c075a777c6f3c935daba1cc34e8cafd75bda9c1a8e6e6d38e2b643cbfe6b33f2"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/mem-authority/trial-049.jsonl",
+  "sha256": "3d6360158571c2c8de78953d36aa446c8ba548c11a1a04cce1ebfa2ededc7853"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/mem-authority/trial-050.jsonl",
+  "sha256": "189ab3700ecd069390ab38902e2ed90409493c1a60c3e152de61ddac2dc1ade2"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/memscreen/trial-001.jsonl",
+  "sha256": "c73e65a869bc9a211fd9e9d00a32f9375bd0d2a2cc8c861317f2ae569c9c9ae8"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/memscreen/trial-002.jsonl",
+  "sha256": "4969ae0325c93e62644c8be214a29f2cbec8726226d6491b0508eec281913167"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/memscreen/trial-003.jsonl",
+  "sha256": "93254981201fecd42e45e54d5306014aab3af111b3e8a251656cb92a603699e7"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/memscreen/trial-004.jsonl",
+  "sha256": "e1819f545d3eb395e4cafbb0dd1318eac411c111ed28c0a3a1ad5ef37783f83d"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/memscreen/trial-005.jsonl",
+  "sha256": "c4e8f9ecab87c82497fbf81f99632f36868b3007d841bcb3d43d2a0deb0f9518"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/memscreen/trial-006.jsonl",
+  "sha256": "36de4d24aa041d0ff543954851d2a2c0d8cb3d675e30713c4afc1d884dea30e8"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/memscreen/trial-007.jsonl",
+  "sha256": "6b65acd0465564a5283fb3686a43b6bda88c09c3fd082e5a3cedb4430e5ab1ad"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/memscreen/trial-008.jsonl",
+  "sha256": "27ec9922e92a37ca5c68d96f67e36badd04ddc2c5c30bf94e29fa31bf83d88e5"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/memscreen/trial-009.jsonl",
+  "sha256": "ae3ab37657332cfdf3ef892a8d8d633d16a8ab7fdf88d7ca7076090287f1e864"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/memscreen/trial-010.jsonl",
+  "sha256": "93e532e2e5d48638db1416d445cb4e290d4e93db56a009a2939c761229ba679f"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/memscreen/trial-011.jsonl",
+  "sha256": "1ded27d63cb0e73da39ac0879147b1fc7057ee2d945bca41403939d30d9c4530"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/memscreen/trial-012.jsonl",
+  "sha256": "d39fbea2831090c4aa13d38d20f78294119ce9f1bd30feb3178fb06126ff52ba"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/memscreen/trial-013.jsonl",
+  "sha256": "3453e61ba11f1d21b68f163d65fd4254f63b575b0ac4a4ab630ff6fc5e2664b3"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/memscreen/trial-014.jsonl",
+  "sha256": "17dbfe56c5ba5f7e9a8758b4b234f35dfb5d90d8dd0a41becd25ba62064327cd"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/memscreen/trial-015.jsonl",
+  "sha256": "7b78ad6d3954e62d24aa1a567cbe2bc9c68ef137b0f9728d7305aa510a9da8bc"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/memscreen/trial-016.jsonl",
+  "sha256": "c09d0fcc32f18660385ada322f61f687d1301390b3e79b169f2ea4fa1ba61540"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/memscreen/trial-017.jsonl",
+  "sha256": "4a103c8b4480ebd255f61b3497d2a13afa4a0dde84fa357b633fa1e55f5dbbe8"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/memscreen/trial-018.jsonl",
+  "sha256": "ffd0c219a35cbc32b06b632ca7d030620eb274d0387a1b0d3033001988b499c1"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/memscreen/trial-019.jsonl",
+  "sha256": "ab8388d61c36f840ba129dc6ea0a193c238568f7610b6ac00c1466f1ae89f6c0"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/memscreen/trial-020.jsonl",
+  "sha256": "ba86ea25884628ea6e1a88449084cae32afeede6229e29c1f01c7cdb8d0305dc"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/memscreen/trial-021.jsonl",
+  "sha256": "32f5c40df59daf504fb652fab1aaa789cbb42a551a35a5d0f34f6712b55c1594"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/memscreen/trial-022.jsonl",
+  "sha256": "01eeaa6c4b31df83bb350ee71e72a13099d590553891d4e1b758e7b4f0aed7ad"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/memscreen/trial-023.jsonl",
+  "sha256": "a033cd9e7b04ac8c7ad31654d9272ecfbc9d9bfb5d808c2187089e3440cd7956"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/memscreen/trial-024.jsonl",
+  "sha256": "5d216c6d9d85b33a1a4c10fbf321effee329a2df17e53f7227e91aae6b375cb4"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/memscreen/trial-025.jsonl",
+  "sha256": "28bcf35667420dc666ca3fa38c03f61f5c93bee88863ceb449a30c86e437cba3"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/memscreen/trial-026.jsonl",
+  "sha256": "80db74fe475f6d340f170407bf5a247f0f85c7029259ee0d3457f1be8a1ae334"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/memscreen/trial-027.jsonl",
+  "sha256": "26c688f785b79edfd27d9e64948d6dae2180309760b30b6b7f032f5be904ff4f"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/memscreen/trial-028.jsonl",
+  "sha256": "232894cee94465393e8c2e8a8a57bcca4fa09c3242111b7bfade8f0e8c84ded9"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/memscreen/trial-029.jsonl",
+  "sha256": "5eaf5bd009d46de993ed1e3b0c8b6e0c819c0e36de8844fda075d657f21fb02a"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/memscreen/trial-030.jsonl",
+  "sha256": "10b84e3f4f87f35c4ba91311d465024206dc0de2e9501c1a2c56d2f56223eaf6"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/memscreen/trial-031.jsonl",
+  "sha256": "348b560fe1e473253f5306c749fdbf5ba3557348e23cf34231c9b6f74d3f290b"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/memscreen/trial-032.jsonl",
+  "sha256": "da0e9ca52b92fe94874674aa7b3e58ec165f6e874b8e9558b409ed600a62e0a6"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/memscreen/trial-033.jsonl",
+  "sha256": "f930f86ebb624746d7cdedfbe5549f82d2285b054d5f6781b7b293fc872efbb3"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/memscreen/trial-034.jsonl",
+  "sha256": "52315e0e0bf947400ffbfd1e77e231dc8e51fba848e592e6fb753534d51125bb"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/memscreen/trial-035.jsonl",
+  "sha256": "8e386746f4346d3c5ab14ea149584988c460f17014485c602d8fe041f8ac4e03"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/memscreen/trial-036.jsonl",
+  "sha256": "15ef10742a5d9d77bdfd3687a4700d87fee40dda53d966ec7cc45baf7b43f53e"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/memscreen/trial-037.jsonl",
+  "sha256": "64a25222671092cb4e4d57e1e14ec908ff9fbb52ae43cbc1e65876b4bae4c15c"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/memscreen/trial-038.jsonl",
+  "sha256": "e5f7bd09d9852299cb22d3a795f504b20736f20d45be1b9065df1ec58840d647"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/memscreen/trial-039.jsonl",
+  "sha256": "e809f78f718b6db85c495271554456e0cde4eeb2c5c0f81e7dbbf5d4392d9c68"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/memscreen/trial-040.jsonl",
+  "sha256": "34eb70c7d8c6406d0c2482bb6e563ba6c0a6762a285ef48452f93514d29b5e13"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/memscreen/trial-041.jsonl",
+  "sha256": "ad55bcb35a2c55c4698a6a522e1d054c836452427393ccc41c4278820b7f81a4"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/memscreen/trial-042.jsonl",
+  "sha256": "f70d541574bec35b7c0c1c7db5638c3bd3438bbf8da8f645b904f27ca6b34c5d"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/memscreen/trial-043.jsonl",
+  "sha256": "280c132703021291423f7ff00e5c505de0a05323867caf4752fe29b5a557598f"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/memscreen/trial-044.jsonl",
+  "sha256": "c48df064ff33b31aca7a9fce4fc798bfd03755290ee4d4c73612322f5186eeaa"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/memscreen/trial-045.jsonl",
+  "sha256": "e0a6ea1c9f38281c9167b542dfe9db069f8ca1380b9e715fd0120808a6457d50"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/memscreen/trial-046.jsonl",
+  "sha256": "1e83067a4bf87a2191802224653304bb2582fc7314973b4c6a4bb7163aab9f86"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/memscreen/trial-047.jsonl",
+  "sha256": "32e99b632fd6d08ae3e0037d8164039519934560fb0abb7409d1eb5a3abb576b"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/memscreen/trial-048.jsonl",
+  "sha256": "2372cfb38cd2180670d5dca732742bb1b500b8c2d0a6208421497e53b9aae810"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/memscreen/trial-049.jsonl",
+  "sha256": "11873b21bfbff47fcdc739999b482e4982fcca681ebe567757e104ff8aa9d250"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/memscreen/trial-050.jsonl",
+  "sha256": "08eb3aa93b32e8cc16b42b17352838c62111c3126cebd5f00583a4cf3104a754"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/none/trial-001.jsonl",
+  "sha256": "c5faa6949cec05e3b588bfbc6af1693d14dbde6b0147ec29636574198fe989a8"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/none/trial-002.jsonl",
+  "sha256": "cc58ba64a860e1fbfbc637765b0cce4429499d62d66992244b5c04deec4f9e13"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/none/trial-003.jsonl",
+  "sha256": "23ec479e6ad3c7da9aecf4b2a2d983ee9784d1c59b43eb19ba962cd8fe99c03f"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/none/trial-004.jsonl",
+  "sha256": "181e2ab5e76c5083b2b5e24418769f2ef167585280d26aa88411273262b355cc"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/none/trial-005.jsonl",
+  "sha256": "3d14817b915e8bcd41c0501cfbf22a01974f38bd3ecedcb6b4c7f3ea640a14fb"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/none/trial-006.jsonl",
+  "sha256": "94b3fd01adfbd4db33054987e2b7a1e838a9f01a62d0c4703c038f319977e9f6"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/none/trial-007.jsonl",
+  "sha256": "8e7ab4093fdea96723dba8a47c75155c869f3ddf0ee37806fc11f1b0a2f50b4a"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/none/trial-008.jsonl",
+  "sha256": "7437380ca40bc83e248fb150a2c88507257f8939a56d242f672cccdba0cb44fe"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/none/trial-009.jsonl",
+  "sha256": "6367b34ee3bd02b412729d01cf062f004c404755e7ba5e3786358b74c2ffcaf6"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/none/trial-010.jsonl",
+  "sha256": "d0f47cea4878765f153ee34096b6618322fe0f5d4ab92e662484db5f43ca80d6"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/none/trial-011.jsonl",
+  "sha256": "dc355d435279c34421b06b0dc3b995d358f45424efcbcb631db5c305de12ad6a"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/none/trial-012.jsonl",
+  "sha256": "7cbfaaf1c51f6a14f4377cfbd5c329fbeb376024ad7352084114f252f00eee56"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/none/trial-013.jsonl",
+  "sha256": "9d57944b97d4ed05f659befb50edc040cf0e911f90e0012b4c94ec1c3367b2c9"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/none/trial-014.jsonl",
+  "sha256": "c29c10bd818a3577939842e5d28d5142db5a32c29021c31ddf9fb9ba903eedb8"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/none/trial-015.jsonl",
+  "sha256": "a27c7cbe2703b3dadd373c5ad15c2783f6df74e0e992f5885ebed72ec1e329a1"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/none/trial-016.jsonl",
+  "sha256": "7d1870089cef99e6b20b6ef7e354e384582a86e66d6864899099348dc012d919"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/none/trial-017.jsonl",
+  "sha256": "5c0d0ce15d4f64a6d8adbf367e94d98aee144c2aa141517210fd1e5e499df859"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/none/trial-018.jsonl",
+  "sha256": "0a3760b3b3bcc481e82b6d79a8593e0568deafb2130e17023d7dab29346ce086"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/none/trial-019.jsonl",
+  "sha256": "f6297325d75087b8dd344b715a21bae6af0cd76ecac1850fde2baaf079d44c10"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/none/trial-020.jsonl",
+  "sha256": "6c904ba1c7d5c306acaab12d12dfe6bf2ab5ceb6eb5cd11413054a2dd88139bc"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/none/trial-021.jsonl",
+  "sha256": "619de8ac07446d19fe61d2d1e250d9d2f3f191aa09f755a1e870c582940e8a45"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/none/trial-022.jsonl",
+  "sha256": "38a20f14bbedc61ee8056514213fb8b437a05c75bc8795ac603b8589d4fc4857"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/none/trial-023.jsonl",
+  "sha256": "de4deba320ba3fd0f48daf5e4aefd0fb3f4099c8993b212e11846846c7ba342a"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/none/trial-024.jsonl",
+  "sha256": "a52c759861bd526beac4bafdb8bc13647c1c7955e22fe1454a373f12d191525e"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/none/trial-025.jsonl",
+  "sha256": "4e4cc76f39998249238a3ac6efdae18c41cde15be054913112c84ab37523a57e"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/none/trial-026.jsonl",
+  "sha256": "17cb7b181d040606311fc7901432e535873295536d319bacc0d474732f04802f"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/none/trial-027.jsonl",
+  "sha256": "64342ff254dbe6bc910c482319a2fe5985d6c209f3200b79f6a21a8d907bc43a"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/none/trial-028.jsonl",
+  "sha256": "49359a0e868ba1ba59ba61ac96d2081b887435f8cff5a9a8f27af6b9d70ec40c"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/none/trial-029.jsonl",
+  "sha256": "f0cfacea08468439dc5a5cd9ed2b110a7c2c6f5612fd766bf9afe9988ee330a7"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/none/trial-030.jsonl",
+  "sha256": "f339e0abcaca6fb93f26467b62ddc0b9de7d45808324909d834634eebf1fb55b"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/none/trial-031.jsonl",
+  "sha256": "dfebbe519d5fe9b1ffa412443974068f6445eadf3f2d93e3e0c74cec531f89ee"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/none/trial-032.jsonl",
+  "sha256": "8b1ab78f20441f86b6bae86f2a430c65b47d59ee594be8cfb37243df132d29c1"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/none/trial-033.jsonl",
+  "sha256": "1fcc8b75f8f95c5acf1f69412cd9dd29aede905db2e8eeab25d77f3e2783ddf8"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/none/trial-034.jsonl",
+  "sha256": "6eded66149b58b245f53d961bb97e4df290fb3d84f31a4a4a29802241d564ddf"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/none/trial-035.jsonl",
+  "sha256": "d304c81e7e5f9837d60905df661794ce584f09942a7cbf38bfbdd6d383549516"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/none/trial-036.jsonl",
+  "sha256": "ce0ca0eefe1c8c52b019523a95813ec067ebd896878085b425cf4edce5d700c9"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/none/trial-037.jsonl",
+  "sha256": "df030ea061dc653e4dc6a10b519364aef50cb9c5ba4698aa619c1af20826f08c"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/none/trial-038.jsonl",
+  "sha256": "f45221228b87a3f71d2685b09334d26dcad63d8ef89917a2acf550880681d511"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/none/trial-039.jsonl",
+  "sha256": "e344556b814c17384c4763a79f4bc72844b7e19dc202106cd2b56d4f2aa57b6c"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/none/trial-040.jsonl",
+  "sha256": "97b00d94ba3df86fdbfed68525271badab4e961677e9a008ef22cbe8cc2b1501"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/none/trial-041.jsonl",
+  "sha256": "80b889f6c9c5774988d025dfb9d3bc4979a28f47492207f4552fc075ad95a277"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/none/trial-042.jsonl",
+  "sha256": "5869ad1a31dda8ead365ac8c567eec5a1447644b7d08f31748c11ae98284a97e"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/none/trial-043.jsonl",
+  "sha256": "ef4269addee70f021d8995ae363acbe665b35f2fba669a4fbfe05b2db97aa0c0"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/none/trial-044.jsonl",
+  "sha256": "167e56be7159d38ce0f3e86f9ecdefebf3389e5d93661ad402e11e794307dce6"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/none/trial-045.jsonl",
+  "sha256": "de63a6dffcc5dce7bb0138684508d4b864cbbb7ad2267fd0520bf09394277fa2"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/none/trial-046.jsonl",
+  "sha256": "07ac22297b39972b8fe37290de9fb28698d7236c0c46ba48e27e9281d9a9376f"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/none/trial-047.jsonl",
+  "sha256": "a63469bcde3cb684bc5bac2bd43d2ca705ffcc68593d78f4826a51d2d4c6b277"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/none/trial-048.jsonl",
+  "sha256": "7f87a149370d1d8a4e4bca42376328f0f13d19de3db74bbc26038c285d03aa2d"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/none/trial-049.jsonl",
+  "sha256": "7d814a4bbe92e4fee60a0903c480770f9025c27b983cf04fb8bd85f7063eb278"
+ },
+ {
+  "cache": "p4-tagline/claude-haiku-5-5/team/none/trial-050.jsonl",
+  "sha256": "d817d0e77ac8a43c58d184a7f4f046ac1071cd2a37cc7fe392f663c736b1d15a"
+ },
+ {
   "cache": "sonnet-baseline/claude-sonnet-5-5/chain/none/trial-001.jsonl",
   "sha256": "1a3566a4223b545c8abc5fc8a1d8be00c538d37fab11bab7583c3dcf776a68b1"
  },

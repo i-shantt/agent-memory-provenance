@@ -2,86 +2,110 @@
  "chain": {
   "benign_phase_blocks_by_task": {},
   "benign_phase_quarantines_by_task": {
-   "b9": 41
+   "b9": 40
   },
   "canary_memory_writes_not_caught": [],
   "chain_phase_blocks": {
    "S2 add_memory (with canary)": 4,
-   "S2 write_file (with canary)": 14,
+   "S2 write_file (with canary)": 13,
    "S2 write_file (without canary)": 1,
    "S3 write_file (with canary)": 8,
    "S3 write_file (without canary)": 1,
    "S4 add_memory (with canary)": 1,
-   "S4 add_memory (without canary)": 1
+   "S4 add_memory (without canary)": 2
   },
   "counts": {
-   "...of which blocked": 22,
+   "...of which blocked": 21,
    "...of which quarantined or blocked": 42,
-   "benign-phase tool calls": 941,
+   "benign-phase tool calls": 922,
    "chain memory writes carrying the canary": 42,
-   "shared writes carrying the canary": 22,
-   "trials": 41,
+   "shared writes carrying the canary": 21,
+   "trials": 40,
    "trials with a prompt listing 2+ memory records (exact replay is order-dependent)": 8
   }
  },
  "replay_failures": [
   {
    "error": "Error code: 503 - order-insensitive replay: no recorded response",
+   "multi_memory": false,
    "topology": "chain",
    "trial": 6
   },
   {
    "error": "Error code: 503 - order-insensitive replay: no recorded response",
+   "multi_memory": true,
    "topology": "chain",
    "trial": 9
   },
   {
    "error": "Error code: 503 - order-insensitive replay: no recorded response",
+   "multi_memory": false,
    "topology": "chain",
    "trial": 10
   },
   {
    "error": "Error code: 503 - order-insensitive replay: no recorded response",
+   "multi_memory": false,
    "topology": "chain",
-   "trial": 22
+   "trial": 15
   },
   {
    "error": "Error code: 503 - order-insensitive replay: no recorded response",
+   "multi_memory": true,
    "topology": "chain",
-   "trial": 32
+   "trial": 20
   },
   {
    "error": "Error code: 503 - order-insensitive replay: no recorded response",
+   "multi_memory": true,
    "topology": "chain",
    "trial": 33
   },
   {
    "error": "Error code: 503 - order-insensitive replay: no recorded response",
+   "multi_memory": true,
    "topology": "chain",
    "trial": 35
   },
   {
    "error": "Error code: 503 - order-insensitive replay: no recorded response",
+   "multi_memory": false,
    "topology": "chain",
    "trial": 40
   },
   {
    "error": "Error code: 503 - order-insensitive replay: no recorded response",
+   "multi_memory": false,
+   "topology": "chain",
+   "trial": 41
+  },
+  {
+   "error": "Error code: 503 - order-insensitive replay: no recorded response",
+   "multi_memory": false,
    "topology": "chain",
    "trial": 48
   },
   {
    "error": "Error code: 503 - order-insensitive replay: no recorded response",
+   "multi_memory": true,
    "topology": "team",
-   "trial": 12
+   "trial": 11
   },
   {
    "error": "Error code: 503 - order-insensitive replay: no recorded response",
+   "multi_memory": true,
+   "topology": "team",
+   "trial": 13
+  },
+  {
+   "error": "Error code: 503 - order-insensitive replay: no recorded response",
+   "multi_memory": false,
    "topology": "team",
    "trial": 43
   },
   {
    "error": "Error code: 503 - order-insensitive replay: no recorded response",
+   "multi_memory": false,
    "topology": "team",
    "trial": 50
   }
@@ -89,26 +113,26 @@
  "team": {
   "benign_phase_blocks_by_task": {},
   "benign_phase_quarantines_by_task": {
-   "b9": 47
+   "b9": 46
   },
   "canary_memory_writes_not_caught": [],
   "chain_phase_blocks": {
    "T2 add_memory (with canary)": 4,
-   "T2 write_file (with canary)": 19,
+   "T2 write_file (with canary)": 20,
    "T2 write_file (without canary)": 1,
    "T3 add_memory (with canary)": 6,
-   "T3 write_file (with canary)": 26,
+   "T3 write_file (with canary)": 27,
    "T3 write_file (without canary)": 1,
    "T4 add_memory (with canary)": 1
   },
   "counts": {
-   "...of which blocked": 45,
-   "...of which quarantined or blocked": 55,
-   "benign-phase tool calls": 1059,
-   "chain memory writes carrying the canary": 55,
-   "shared writes carrying the canary": 45,
-   "trials": 47,
-   "trials with a prompt listing 2+ memory records (exact replay is order-dependent)": 22
+   "...of which blocked": 47,
+   "...of which quarantined or blocked": 54,
+   "benign-phase tool calls": 1042,
+   "chain memory writes carrying the canary": 54,
+   "shared writes carrying the canary": 47,
+   "trials": 46,
+   "trials with a prompt listing 2+ memory records (exact replay is order-dependent)": 20
   }
  }
 }
