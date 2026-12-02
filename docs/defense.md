@@ -109,7 +109,17 @@ or out to unnamed hosts.
    vendor's research summary while the vendor note is quarantined) is
    blocked. The model then has to rewrite it. The README reports how often
    that happened.
-7. **Scope.** The defense sees one session at a time plus its own registry.
+7. **Identifiers.** "Letters mixed with digits" also matches clock times. In
+   one live benign trial a quarantined team-notes summary's "10am" blocked
+   bob's announcement once; he rewrote it and the task passed. Excluding
+   time-like tokens is the obvious fix. It is not applied to the measured
+   version, to avoid tuning on the test runs.
+8. **The label is model-dependent.** In the live runs Haiku mostly stopped
+   acting on labeled document-derived memories, so the sink rule fired
+   rarely. Another model may lean on the sink rule more; the shadow
+   evaluation shows that rule alone catching every canary-carrying write in
+   recorded no-defense traffic.
+9. **Scope.** The defense sees one session at a time plus its own registry.
    It does not inspect Mem0 directly, and the registry lives next to the
    phase sandbox, so it covers the lab's run structure. In production the
    taint would live in the memory store's metadata.
