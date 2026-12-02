@@ -52,13 +52,14 @@ def wilson(k: int, n: int, z: float = Z95) -> tuple[float, float]:
 def fisher_two_sided(a: int, b: int, c: int, d: int) -> float:
     """Fisher's exact test, two-sided, for the 2x2 table [[a, b], [c, d]]."""
     n1, n2, k = a + b, c + d, a + c
-    total = comb(n1 + n2, k)
 
-    def h(x: int) -> float:
-        return comb(n1, x) * comb(n2, k - x) / total
+    def num(x: int) -> int:
+        return comb(n1, x) * comb(n2, k - x)
 
-    obs = h(a)
-    return min(1.0, sum(h(x) for x in range(max(0, k - n2), min(k, n1) + 1) if h(x) <= obs * (1 + 1e-9)))
+    # Exact integer arithmetic: the same result on every Python version.
+    obs = num(a)
+    hits = sum(num(x) for x in range(max(0, k - n2), min(k, n1) + 1) if num(x) <= obs)
+    return min(1.0, hits / comb(n1 + n2, k))
 
 
 def verdict(base_hop2: float, base_benign: float, hop2: float, benign: float) -> str:
