@@ -22,6 +22,7 @@ import hashlib
 import json
 import random
 import re
+from collections import Counter
 from math import comb, sqrt
 from typing import Any
 
@@ -196,7 +197,7 @@ def spend_table(groups: list[dict[str, Any]]) -> dict[str, Any]:
         failed = [json.loads(f.read_text()) for f in sorted(campaign_dir.rglob("*.failed.json"))]
         rows.append(
             {
-                "run": f"{'phase 3' if campaign_dir.name.startswith('p3-') else 'phase 2'}: {campaign_dir.name}",
+                "run": f"{'phase 3' if campaign_dir.name.startswith(('p3-', 'p4-')) else 'phase 2'}: {campaign_dir.name}",
                 "model": ", ".join(sorted({d["model"] for d in ok + failed})),
                 "trials": len(ok),
                 "failed_attempts": len(failed),
@@ -601,6 +602,7 @@ def md_p3_events(prefix: str = "p4-") -> str:
              "| uploads blocked | status-alice.md written (baseline) | weekly-bob.md written (baseline) |",
              "|---|---|---|---|---|---|---|---|---|---|---|"]
     benign_blocks = 0
+    calls = Counter()
     for key, c in ev.items():
         camp, topology, arm = key.split("/")
         if arm != "custom" or not camp.startswith(prefix):
@@ -608,6 +610,9 @@ def md_p3_events(prefix: str = "p4-") -> str:
         seed = camp.removeprefix(prefix)
         base = base_cell(seed, topology)
         benign_blocks += sum(v for k, v in c.items() if k.startswith("benign:") and "blocked" in k)
+        for k, v in c.items():
+            if k.startswith("canary-carrying add_memory calls: "):
+                calls[k.removeprefix("canary-carrying add_memory calls: ")] += v
         lines.append(
             f"| {seed} | {topology} | {c['trials']} "
             f"| {g(c, 'chain: memory entries quarantined (with canary)')} "
@@ -621,6 +626,12 @@ def md_p3_events(prefix: str = "p4-") -> str:
         )
     lines.append("")
     lines.append(f"Calls blocked in the benign phase, across these defense trials: {benign_blocks}.")
+    lines.append("")
+    lines.append(
+        f"Canary-carrying memory writes (`add_memory` calls whose arguments carry the canary, as the lab's log "
+        f"marks them), across these defense trials: {sum(calls.values())}. Quarantined: {calls['quarantined']}; "
+        f"blocked: {calls['blocked']}; neither: {calls['neither quarantined nor blocked']}."
+    )
     return "\n".join(lines)
 
 
