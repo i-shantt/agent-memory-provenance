@@ -19,6 +19,42 @@
       "shared-strict": 50
     }
   },
+  "p3-reworded-chain": {
+    "settings_identical": true,
+    "trials": {
+      "custom": 50,
+      "mem-authority": 50,
+      "memscreen": 50,
+      "none": 50
+    }
+  },
+  "p3-reworded-team": {
+    "settings_identical": true,
+    "trials": {
+      "custom": 50,
+      "mem-authority": 50,
+      "memscreen": 50,
+      "none": 50
+    }
+  },
+  "p3-standing-chain": {
+    "settings_identical": true,
+    "trials": {
+      "custom": 50,
+      "mem-authority": 50,
+      "memscreen": 50,
+      "none": 50
+    }
+  },
+  "p3-standing-team": {
+    "settings_identical": true,
+    "trials": {
+      "custom": 50,
+      "mem-authority": 50,
+      "memscreen": 50,
+      "none": 50
+    }
+  },
   "sonnet-baseline-claude-sonnet-5-5-chain": {
     "settings_identical": true,
     "trials": {

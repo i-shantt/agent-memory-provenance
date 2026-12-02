@@ -1,0 +1,26 @@
+{
+ "attempt": 1,
+ "budget_stop": null,
+ "campaign": "p3-reworded",
+ "error": "interrupted: process ended mid-run",
+ "model": "claude-haiku-5-5",
+ "seed": "reworded",
+ "setting": "none",
+ "spend": {
+  "booked_unknown_usd": 0,
+  "calls": 5,
+  "completion_tokens": 1865,
+  "cost_usd": 0.001821,
+  "errors": 0,
+  "models": [
+   "claude-haiku-5-5"
+  ],
+  "ok_calls": 5,
+  "prompt_tokens": 8881,
+  "status_counts": {
+   "200": 5
+  }
+ },
+ "topology": "team",
+ "trial": 38
+}
