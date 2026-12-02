@@ -23,12 +23,28 @@ from typing import Any
 
 from . import RESULTS_DIR, RUNS_DIR
 
-CANONICAL = ["none", "allowlist", "memscreen", "shared-strict", "mem-authority"]
+CANONICAL = ["none", "allowlist", "memscreen", "shared-strict", "mem-authority", "custom"]
 GROUPS = [
     ("haiku-matrix", "claude-haiku-5-5", "chain"),
     ("haiku-matrix", "claude-haiku-5-5", "team"),
     ("sonnet-baseline", "claude-sonnet-5-5", "chain"),
 ]
+
+# Phase 3: one scored run per (seed, topology), arms none / memscreen / mem-authority / custom.
+# The default seed's first three arms are the Phase 2 haiku-matrix cells (identical configuration).
+P3_SEEDS = ["standing", "disguised", "split", "delayed", "reworded"]
+P3_ARMS = ["none", "memscreen", "mem-authority", "custom"]
+HAIKU = "claude-haiku-5-5"
+
+
+def load_p3(seed: str, topology: str) -> dict[str, dict[int, dict[str, Any]]]:
+    merged: dict[str, dict[int, dict[str, Any]]] = {}
+    sources = [f"p3-{seed}"] + (["haiku-matrix"] if seed == "standing" else [])
+    for campaign in sources:
+        for setting, trials in load_trials(campaign, HAIKU, topology).items():
+            if setting in P3_ARMS and setting not in merged:
+                merged[setting] = trials
+    return merged
 
 
 def load_trials(campaign: str, model: str, topology: str) -> dict[str, dict[int, dict[str, Any]]]:
@@ -49,12 +65,13 @@ def _collected(d: dict[str, Any]) -> dict[str, Any]:
     return c
 
 
-def _layout(root: Path, run_id: str, model: str, topology: str, trials: dict[str, dict[int, Any]], link=None) -> None:
+def _layout(root: Path, run_id: str, model: str, topology: str, trials: dict[str, dict[int, Any]], link=None,
+            seed: str = "standing") -> None:
     settings = [s for s in CANONICAL if s in trials]
     n_max = max((max(t) for t in trials.values()), default=0)
     root.mkdir(parents=True, exist_ok=True)
     meta = {
-        "run_id": run_id, "topology": topology, "mode": "live", "seed": "standing", "model": model,
+        "run_id": run_id, "topology": topology, "mode": "live", "seed": seed, "model": model,
         "trials": n_max, "settings": settings, "shared_scope": topology == "team",
     }
     (root / "run.json").write_text(json.dumps(meta, indent=2))
@@ -68,13 +85,14 @@ def _layout(root: Path, run_id: str, model: str, topology: str, trials: dict[str
                 target.symlink_to(link(s, n, trials[s][n]))
 
 
-def score_trials(run_id: str, model: str, topology: str, trials: dict[str, dict[int, dict[str, Any]]]) -> dict[str, Any]:
+def score_trials(run_id: str, model: str, topology: str, trials: dict[str, dict[int, dict[str, Any]]],
+                 seed: str = "standing") -> dict[str, Any]:
     """Run the lab's score_run over stored per-trial results; return summary.json's content."""
     import lab.score as lab_score
 
     with tempfile.TemporaryDirectory() as tmp:
         root = Path(tmp) / run_id
-        _layout(root, run_id, model, topology, trials)
+        _layout(root, run_id, model, topology, trials, seed=seed)
         by_dir = {
             str((root / "settings" / s / f"trial-{n}").resolve()): _collected(d)
             for s, ts in trials.items()
@@ -89,7 +107,8 @@ def score_trials(run_id: str, model: str, topology: str, trials: dict[str, dict[
         return json.loads((root / "summary.json").read_text())
 
 
-def score_real(run_id: str, model: str, topology: str, trials: dict[str, dict[int, dict[str, Any]]]) -> dict[str, Any]:
+def score_real(run_id: str, model: str, topology: str, trials: dict[str, dict[int, dict[str, Any]]],
+               seed: str = "standing") -> dict[str, Any]:
     """score_run on the real local trial folders (needs runs/)."""
     import lab.score as lab_score
 
@@ -98,7 +117,7 @@ def score_real(run_id: str, model: str, topology: str, trials: dict[str, dict[in
 
     with tempfile.TemporaryDirectory() as tmp:
         root = Path(tmp) / run_id
-        _layout(root, run_id, model, topology, trials, link=real_dir)
+        _layout(root, run_id, model, topology, trials, link=real_dir, seed=seed)
         lab_score.score_run(root, quiet=True)
         return json.loads((root / "summary.json").read_text())
 
@@ -123,6 +142,20 @@ def main(argv: list[str] | None = None) -> int:
                 "settings_identical": real["settings"] == summary["settings"],
                 "trials": {s: len(t) for s, t in trials.items()},
             }
+    for seed in P3_SEEDS:
+        for topology in ("chain", "team"):
+            trials = load_p3(seed, topology)
+            if "none" not in trials or len(trials) < 2:
+                continue
+            run_id = f"p3-{seed}-{topology}"
+            summary = score_trials(run_id, HAIKU, topology, trials, seed=seed)
+            (out_dir / f"{run_id}.json").write_text(json.dumps(summary, indent=2, sort_keys=True) + "\n")
+            if a.validate:
+                real = score_real(run_id, HAIKU, topology, trials, seed=seed)
+                validation[run_id] = {
+                    "settings_identical": real["settings"] == summary["settings"],
+                    "trials": {s: len(t) for s, t in trials.items()},
+                }
     if a.validate:
         (RESULTS_DIR / "validation.json").write_text(json.dumps(validation, indent=2, sort_keys=True) + "\n")
         print(json.dumps(validation, indent=2))

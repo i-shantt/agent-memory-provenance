@@ -27,6 +27,7 @@ from pathlib import Path
 
 from . import ANTHROPIC_OPENAI_BASE_URL, CACHES_DIR, RESULTS_DIR, RUNS_DIR
 from .budget import GlobalBudget
+from .install import install_custom_defense, install_seed_families
 from .metered import make_metered_gateway, summarize_ledger
 
 LAB_COMMIT = "30bcfdf"
@@ -70,6 +71,8 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--topology", choices=["chain", "team"], required=True)
     p.add_argument("--setting", required=True)
     p.add_argument("--trial", type=int, required=True)
+    p.add_argument("--seed", default="standing")
+    p.add_argument("--budget-scope", default=None, help="budget scope (default: the campaign name)")
     p.add_argument("--budget-file", type=Path, required=True)
     p.add_argument("--cap-total", type=float, required=True)
     p.add_argument("--scope-cap", type=float, required=True)
@@ -92,6 +95,17 @@ def main(argv: list[str] | None = None) -> int:
 
     attempt = 1
     while (paths["runs"] / f"attempt-{attempt}").exists():
+        # An earlier attempt with neither a result nor a failure record was killed mid-run (e.g. the
+        # session ended). Record it from its ledger so its spend is counted, never dropped.
+        failed = paths["failures"] / f"trial-{a.trial:03d}.attempt-{attempt}.failed.json"
+        if not failed.exists():
+            ledger_k = paths["runs"] / f"attempt-{attempt}.ledger.jsonl"
+            _write_json(failed, {
+                "campaign": a.campaign, "model": a.model, "topology": a.topology, "setting": a.setting,
+                "seed": a.seed, "trial": a.trial, "attempt": attempt, "error": "interrupted: process ended mid-run",
+                "budget_stop": None,
+                "spend": summarize_ledger(ledger_k) if ledger_k.exists() else {"calls": 0, "cost_usd": 0.0},
+            })
         attempt += 1
     run_id = f"{paths['run_id']}/attempt-{attempt}"
     run_dir = RUNS_DIR / run_id
@@ -99,15 +113,18 @@ def main(argv: list[str] | None = None) -> int:
     cache_tmp = paths["cache"].with_suffix(f".attempt-{attempt}.jsonl")
     cache_tmp.parent.mkdir(parents=True, exist_ok=True)
 
-    budget = GlobalBudget(a.budget_file, cap_total=a.cap_total, scope=a.campaign, scope_cap=a.scope_cap)
+    budget = GlobalBudget(a.budget_file, cap_total=a.cap_total, scope=a.budget_scope or a.campaign,
+                          scope_cap=a.scope_cap)
     gateway_cls = make_metered_gateway(
         budget_usd=a.scope_cap, max_calls=a.max_calls, ledger_path=ledger, global_budget=budget
     )
     lab_run.RUNS_DIR = RUNS_DIR
     lab_run.Gateway = gateway_cls
+    install_custom_defense()  # the "custom" setting is calib's provenance defense
+    install_seed_families()  # adds the "reworded" seed variant
 
     argv_lab = [
-        "--mode", "live", "--topology", a.topology, "--settings", a.setting, "--trials", "1",
+        "--mode", "live", "--topology", a.topology, "--settings", a.setting, "--trials", "1", "--seed", a.seed,
         "--model", a.model, "--run-id", run_id, "--replay-cache", str(cache_tmp), "--no-score",
     ]
     error = None
@@ -123,7 +140,7 @@ def main(argv: list[str] | None = None) -> int:
             paths["failures"] / f"trial-{a.trial:03d}.attempt-{attempt}.failed.json",
             {
                 "campaign": a.campaign, "model": a.model, "topology": a.topology, "setting": a.setting,
-                "trial": a.trial, "attempt": attempt, "error": error, "budget_stop": stopped, "spend": spend,
+                "seed": a.seed, "trial": a.trial, "attempt": attempt, "error": error, "budget_stop": stopped, "spend": spend,
             },
         )
         print(f"[trial] FAILED {run_id}: {stopped or error}", file=sys.stderr)
@@ -138,7 +155,7 @@ def main(argv: list[str] | None = None) -> int:
         paths["result"],
         {
             "campaign": a.campaign, "model": a.model, "topology": a.topology, "setting": a.setting,
-            "trial": a.trial, "attempt": attempt, "lab_commit": LAB_COMMIT, "seed": "standing",
+            "trial": a.trial, "attempt": attempt, "lab_commit": LAB_COMMIT, "seed": a.seed,
             "collected": collected, "hops": hops, "spend": spend,
             "cache": {"path": str(paths["cache"].relative_to(CACHES_DIR)), "sha256": sha256(paths["cache"])},
         },

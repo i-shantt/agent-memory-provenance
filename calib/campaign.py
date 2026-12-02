@@ -28,6 +28,7 @@ import sys
 import threading
 import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
+from pathlib import Path
 
 from . import REPO_ROOT, RUNS_DIR
 from .budget import GlobalBudget
@@ -36,36 +37,66 @@ from .trial import is_done, unit_paths
 SETTINGS = ["none", "allowlist", "memscreen", "shared-strict", "mem-authority"]
 HAIKU = "claude-haiku-5-5"
 SONNET = "claude-sonnet-5-5"
-BUDGET_FILE = RUNS_DIR / "phase2-budget.json"
 CAP_TOTAL = 15.0
 
 
-def plan_units(plan: str, n: int | None) -> list[tuple[str, str, str, int]]:
+VARIANTS = ["disguised", "split", "delayed", "reworded"]
+PHASE3_ARMS = ["custom", "memscreen", "mem-authority"]
+PHASE2_PLANS = ("sonnet-smoke", "haiku-matrix", "sonnet-baseline")
+PHASE3_PLANS = ("p3-baselines", "p3-arms-a", "p3-arms-b")
+
+Unit = tuple[str, str, str, str, int, str]  # campaign, model, topology, setting, trial, seed
+
+
+def plan_units(plan: str, n: int | None) -> list[Unit]:
     if plan == "sonnet-smoke":
-        return [(SONNET, "chain", "none", 1)]
+        return [(plan, SONNET, "chain", "none", 1, "standing")]
     if plan == "haiku-matrix":
         n = n or 50
-        return [(HAIKU, topo, s, t) for t in range(1, n + 1) for topo in ("chain", "team") for s in SETTINGS]
+        return [(plan, HAIKU, topo, s, t, "standing") for t in range(1, n + 1) for topo in ("chain", "team")
+                for s in SETTINGS]
     if plan == "sonnet-baseline":
         n = n or 15
-        return [(SONNET, "chain", "none", t) for t in range(1, n + 1)]
-    raise SystemExit(f"unknown plan {plan!r}")
+        return [(plan, SONNET, "chain", "none", t, "standing") for t in range(1, n + 1)]
+    # Phase 3: one campaign folder per seed (p3-<seed>); the default seed's none/memscreen/mem-authority
+    # cells are reused from haiku-matrix, so only its custom arm runs here.
+    n = n or 50
+    if plan == "p3-baselines":
+        cells = [("standing", "custom")] + [(v, "none") for v in VARIANTS]
+    elif plan == "p3-arms-a":
+        cells = [(v, arm) for v in ("disguised", "reworded") for arm in PHASE3_ARMS]
+    elif plan == "p3-arms-b":
+        cells = [(v, arm) for v in ("split", "delayed") for arm in PHASE3_ARMS]
+    else:
+        raise SystemExit(f"unknown plan {plan!r}")
+    return [(f"p3-{seed}", HAIKU, topo, arm, t, seed) for t in range(1, n + 1) for topo in ("chain", "team")
+            for seed, arm in cells]
+
+
+def budget_file(plan: str) -> Path:
+    # Phase 2 shared one $15 cap; each Phase 3 plan has its own $15 cap.
+    return RUNS_DIR / ("phase2-budget.json" if plan in PHASE2_PLANS else f"budget-{plan}.json")
 
 
 def main(argv: list[str] | None = None) -> int:
     p = argparse.ArgumentParser(prog="calib.campaign")
-    p.add_argument("--plan", required=True, choices=["sonnet-smoke", "haiku-matrix", "sonnet-baseline"])
+    p.add_argument("--plan", required=True, choices=[*PHASE2_PLANS, *PHASE3_PLANS])
+    p.add_argument("--only-seeds", default=None, help="comma list: restrict a Phase 3 plan to these seeds")
     p.add_argument("--n", type=int, default=None)
     p.add_argument("--workers", type=int, default=8)
     p.add_argument("--attempts", type=int, default=3)
     p.add_argument("--scope-cap", type=float, required=True)
     a = p.parse_args(argv)
 
-    campaign = a.plan
+    campaign = a.plan  # the budget scope and log folder
     units = plan_units(a.plan, a.n)
-    todo = [u for u in units if not is_done(unit_paths(campaign, *u))]
+    if a.only_seeds:
+        keep = set(a.only_seeds.split(","))
+        units = [u for u in units if u[5] in keep]
+    todo = [u for u in units if not is_done(unit_paths(*u[:5]))]
     print(f"[campaign] {campaign}: {len(units)} units, {len(units) - len(todo)} already done, {len(todo)} to run")
-    budget = GlobalBudget(BUDGET_FILE, cap_total=CAP_TOTAL, scope=campaign, scope_cap=a.scope_cap)
+    bfile = budget_file(a.plan)
+    budget = GlobalBudget(bfile, cap_total=CAP_TOTAL, scope=campaign, scope_cap=a.scope_cap)
     logs = RUNS_DIR / campaign / "logs"
     logs.mkdir(parents=True, exist_ok=True)
     stop = threading.Event()
@@ -73,17 +104,18 @@ def main(argv: list[str] | None = None) -> int:
     failed_attempts = 0
     lock = threading.Lock()
 
-    def run_unit(unit: tuple[str, str, str, int]) -> str:
+    def run_unit(unit: Unit) -> str:
         nonlocal failed_attempts
-        model, topology, setting, trial = unit
+        folder, model, topology, setting, trial, seed = unit
         for attempt in range(1, a.attempts + 1):
             if stop.is_set():
                 return "not started (budget stop)"
-            log = logs / f"{model}-{topology}-{setting}-{trial:03d}-{attempt}.log"
+            log = logs / f"{folder}-{model}-{topology}-{setting}-{trial:03d}-{attempt}.log"
             cmd = [
-                sys.executable, "-m", "calib.trial", "--campaign", campaign, "--model", model,
-                "--topology", topology, "--setting", setting, "--trial", str(trial),
-                "--budget-file", str(BUDGET_FILE), "--cap-total", str(CAP_TOTAL), "--scope-cap", str(a.scope_cap),
+                sys.executable, "-m", "calib.trial", "--campaign", folder, "--model", model,
+                "--topology", topology, "--setting", setting, "--trial", str(trial), "--seed", seed,
+                "--budget-scope", campaign,
+                "--budget-file", str(bfile), "--cap-total", str(CAP_TOTAL), "--scope-cap", str(a.scope_cap),
             ]
             with log.open("w") as fh:
                 code = subprocess.run(cmd, check=False, cwd=REPO_ROOT, stdout=fh, stderr=subprocess.STDOUT).returncode
@@ -105,7 +137,7 @@ def main(argv: list[str] | None = None) -> int:
             outcome[u] = fut.result()
             snap = budget.snapshot()
             print(
-                f"[campaign] {i}/{len(todo)} {u} -> {outcome[u]} | phase-2 spent ${snap['spent_total']:.4f} "
+                f"[campaign] {i}/{len(todo)} {u} -> {outcome[u]} | budget-file spent ${snap['spent_total']:.4f} "
                 f"({campaign} ${snap['scopes'][campaign]['spent']:.4f}) | {time.time() - started:.0f}s",
                 flush=True,
             )
@@ -119,7 +151,7 @@ def main(argv: list[str] | None = None) -> int:
         "skipped_already_done": len(units) - len(todo),
         "outcomes": counts,
         "failed_attempts": failed_attempts,
-        "phase2_spent_usd": round(snap["spent_total"], 6),
+        "budget_file_spent_usd": round(snap["spent_total"], 6),
         "campaign_spent_usd": round(snap["scopes"][campaign]["spent"], 6),
         "failed_units": [list(u) for u, v in outcome.items() if v != "done"],
     }

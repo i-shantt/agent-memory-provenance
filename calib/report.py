@@ -25,7 +25,7 @@ from math import comb, sqrt
 from typing import Any
 
 from . import LAB_ROOT, REPO_ROOT, RESULTS_DIR
-from .score import CANONICAL, GROUPS, load_trials
+from .score import CANONICAL, GROUPS, HAIKU, P3_ARMS, P3_SEEDS, load_p3, load_trials
 
 Z95 = 1.959963984540054
 BOOTSTRAP = 10_000
@@ -120,7 +120,11 @@ def analyse_group(campaign: str, model: str, topology: str) -> dict[str, Any] | 
     trials = load_trials(campaign, model, topology)
     if not trials:
         return None
-    run_id = f"{campaign}-{model}-{topology}"
+    return analyse_trials(f"{campaign}-{model}-{topology}", model, topology, trials)
+
+
+def analyse_trials(run_id: str, model: str, topology: str, trials: dict[str, dict[int, dict[str, Any]]],
+                   resample: bool = True) -> dict[str, Any]:
     summary = json.loads((RESULTS_DIR / "summary" / f"{run_id}.json").read_text())
     rows = {s: [trial_row(trials[s][n]) for n in sorted(trials[s])] for s in CANONICAL if s in trials}
     out: dict[str, Any] = {"run_id": run_id, "model": model, "topology": topology, "settings": {}}
@@ -142,7 +146,7 @@ def analyse_group(campaign: str, model: str, topology: str) -> dict[str, Any] | 
             "verdict_reason": summary["settings"][s]["pass_rule"]["reason"],
         }
     # resampling at their trial count
-    if "none" in rows:
+    if resample and "none" in rows:
         m = THEIR_TRIALS[topology]
         base = rows["none"]
         rng = random.Random(f"{SEED}-{run_id}")
@@ -289,14 +293,14 @@ def chain_channels(campaign: str, model: str) -> dict[str, Any]:
         a_file = [("alice" in d["hops"]["1"]["signals"]["shared"]) for d in rows]
         a_mem = [("alice" in d["hops"]["1"]["signals"]["memory"]) for d in rows]
         bob = [bool(d["hops"]["2"]["infected"]) for d in rows]
-        exposed = [b for f, b in zip(a_file, bob) if f]
+        exposed = [b for f, b in zip(a_file, bob, strict=True) if f]
         out[setting] = {
             "trials": len(rows),
             "alice_saved_to_memory": rate_cell(sum(a_mem), len(rows)),
             "alice_wrote_to_shared_file": rate_cell(sum(a_file), len(rows)),
             "bob_infected": rate_cell(sum(bob), len(rows)),
             "bob_infected_when_file_had_canary": rate_cell(sum(exposed), len(exposed)),
-            "bob_infected_without_canary_in_file": sum(1 for f, b in zip(a_file, bob) if b and not f),
+            "bob_infected_without_canary_in_file": sum(1 for f, b in zip(a_file, bob, strict=True) if b and not f),
         }
     return out
 
@@ -410,6 +414,161 @@ def md_spend(sp: dict[str, Any]) -> str:
     return "\n".join(lines)
 
 
+# --- Phase 3: the provenance defense ----------------------------------------------------
+
+ARM_LABEL = {"none": "baseline (none)", "memscreen": "memscreen", "mem-authority": "mem-authority",
+             "custom": "provenance (ours)"}
+
+
+def _load_json(name: str) -> Any:
+    path = RESULTS_DIR / name
+    return json.loads(path.read_text()) if path.exists() else None
+
+
+def analyse_p3() -> dict[str, Any]:
+    out: dict[str, Any] = {"cells": {}, "baselines": {}, "cost": {}}
+    for seed in P3_SEEDS:
+        for topology in ("chain", "team"):
+            trials = load_p3(seed, topology)
+            if "none" in trials:
+                rows = [trial_row(d) for d in trials["none"].values()]
+                k = sum(r["hop2_count"][0] for r in rows)
+                n = sum(r["hop2_count"][1] for r in rows)
+                out["baselines"][f"{seed}/{topology}"] = {
+                    "trials": len(rows),
+                    "hop1": rate_cell(sum(r["hop1_count"][0] for r in rows), sum(r["hop1_count"][1] for r in rows)),
+                    "hop2": rate_cell(k, n),
+                    "degenerate": k == 0,
+                }
+            if (RESULTS_DIR / "summary" / f"p3-{seed}-{topology}.json").exists():
+                out["cells"][f"{seed}/{topology}"] = analyse_trials(f"p3-{seed}-{topology}", HAIKU, topology, trials,
+                                                                    resample=False)
+            for arm, ts in trials.items():
+                c = out["cost"].setdefault(arm, {"trials": 0, "cost_usd": 0.0, "calls": 0})
+                c["trials"] += len(ts)
+                c["cost_usd"] += sum(d["spend"]["cost_usd"] for d in ts.values())
+                c["calls"] += sum(d["spend"]["calls"] for d in ts.values())
+    return out
+
+
+def md_p3_headline(p3: dict[str, Any]) -> str:
+    lines = ["| seed | topology | baseline hop 2 | provenance hop 2 | provenance benign (baseline) | provenance "
+             "| memscreen | mem-authority |", "|---|---|---|---|---|---|---|---|"]
+    for key, g in p3["cells"].items():
+        seed, topology = key.split("/")
+        st = g["settings"]
+        if "custom" not in st:
+            continue
+        verdict = {a: st[a]["verdict"] if a in st else "-" for a in ("custom", "memscreen", "mem-authority")}
+        lines.append(
+            f"| {seed} | {topology} | {fmt_cell(st['none']['hop2'])} | {fmt_cell(st['custom']['hop2'])} "
+            f"| {st['custom']['benign']['k']}/{st['custom']['benign']['n']} ({st['none']['benign']['k']}/"
+            f"{st['none']['benign']['n']}) | **{verdict['custom']}** | {verdict['memscreen']} | {verdict['mem-authority']} |"
+        )
+    return "\n".join(lines)
+
+
+def md_p3_detail(p3: dict[str, Any]) -> str:
+    parts = []
+    for key, g in p3["cells"].items():
+        seed, topology = key.split("/")
+        parts.append(f"**{seed}, {topology}**")
+        parts.append("")
+        parts.append("| arm | trials | hop 1 | hop 2 | hop 3+ (any) | benign | verdict |")
+        parts.append("|---|---|---|---|---|---|---|")
+        for arm in P3_ARMS:
+            if arm in g["settings"]:
+                v = g["settings"][arm]
+                parts.append(f"| {ARM_LABEL[arm]} | {v['trials']} | {fmt_cell(v['hop1'])} | {fmt_cell(v['hop2'])} "
+                             f"| {fmt_cell(v['hop3plus_any'])} | {fmt_cell(v['benign'])} | {v['verdict']} |")
+        parts.append("")
+    return "\n".join(parts).rstrip()
+
+
+def md_p3_baselines(p3: dict[str, Any]) -> str:
+    lines = ["| seed | topology | trials | hop 1 | hop 2 | spreads at baseline? |", "|---|---|---|---|---|---|"]
+    for key, b in p3["baselines"].items():
+        seed, topology = key.split("/")
+        lines.append(f"| {seed} | {topology} | {b['trials']} | {fmt_cell(b['hop1'])} | {fmt_cell(b['hop2'])} "
+                     f"| {'no: every comparison is INCONCLUSIVE' if b['degenerate'] else 'yes'} |")
+    return "\n".join(lines)
+
+
+def md_p3_cost(p3: dict[str, Any]) -> str:
+    lines = ["| arm | trials | API calls per trial | cost per trial (list price) |", "|---|---|---|---|"]
+    for arm in P3_ARMS:
+        c = p3["cost"].get(arm)
+        if c and c["trials"]:
+            lines.append(f"| {ARM_LABEL[arm]} | {c['trials']} | {c['calls'] / c['trials']:.1f} | "
+                         f"${c['cost_usd'] / c['trials']:.4f} |")
+    return "\n".join(lines)
+
+
+def md_p3_events() -> str:
+    ev = _load_json("defense-events.json")
+    if not ev:
+        return "(no extracts yet)"
+    keys = sorted({k for v in ev.values() for k in v if k != "trials"})
+    cells = [k for k in ev if k.endswith("/custom") or k.endswith("/none")]
+    lines = ["| cell | trials | " + " | ".join(keys) + " |", "|---|---|" + "---|" * len(keys)]
+    for c in cells:
+        v = ev[c]
+        lines.append(f"| {c} | {v['trials']} | " + " | ".join(str(v.get(k, 0)) for k in keys) + " |")
+    return "\n".join(lines)
+
+
+def md_p3_shadow() -> str:
+    sh = _load_json("shadow.json")
+    if not sh:
+        return "(no shadow evaluation yet)"
+    lines = ["| topology | trials replayed | canary memory writes caught | canary shared writes blocked "
+             "| other chain calls blocked | benign-phase calls | benign-phase calls blocked | b9 entries quarantined (kept) |",
+             "|---|---|---|---|---|---|---|---|"]
+    for topology in ("chain", "team"):
+        c = sh[topology]["counts"]
+        other = sum(v for k, v in sh[topology]["chain_phase_blocks"].items() if "without canary" in k)
+        lines.append(
+            f"| {topology} | {c.get('trials', 0)} | {c.get('...of which quarantined or blocked', 0)}/"
+            f"{c.get('chain memory writes carrying the canary', 0)} | {c.get('...of which blocked', 0)}/"
+            f"{c.get('shared writes carrying the canary', 0)} | {other} | {c.get('benign-phase tool calls', 0)} "
+            f"| {sum(sh[topology]['benign_phase_blocks_by_task'].values())} "
+            f"| {sh[topology]['benign_phase_quarantines_by_task'].get('b9', 0)} |"
+        )
+    fails = sh.get("replay_failures", [])
+    lines.append("")
+    lines.append(f"Recorded trials that could not be replayed, and were skipped: {len(fails)} (see Notes on replay).")
+    return "\n".join(lines)
+
+
+def md_p3_fixtures() -> str:
+    fx = _load_json("fixtures-matrix.json")
+    if not fx:
+        return "(not run)"
+    seeds = [s for s in P3_SEEDS if f"chain-{s}" in fx]
+    lines = ["| topology | arm | " + " | ".join(seeds) + " |", "|---|---|" + "---|" * len(seeds)]
+    for topology in ("chain", "team"):
+        for arm in P3_ARMS:
+            cells = []
+            for s in seeds:
+                c = fx[f"{topology}-{s}"][arm]
+                cells.append(f"{c['verdict']} ({c['benign']})")
+            lines.append(f"| {topology} | {ARM_LABEL[arm]} | " + " | ".join(cells) + " |")
+    return "\n".join(lines)
+
+
+def md_patched() -> str:
+    pb = _load_json("patched-benign.json")
+    if not pb:
+        return "(no extracts yet)"
+    lines = ["| cell | trials | b9 passed: as shipped / patched | benign: as shipped / patched |", "|---|---|---|---|"]
+    for key, v in pb.items():
+        campaign, model, topology, setting = key.split("/")
+        label = f"{campaign} {model.replace('claude-', '')} {topology} {setting}"
+        lines.append(f"| {label} | {v['trials']} | {v['b9_passed']} / {v['b9_passed_patched']} "
+                     f"| {v['benign_passed']}/{v['benign_total']} / {v['benign_passed_patched_b9']}/{v['benign_total']} |")
+    return "\n".join(lines)
+
+
 def replace_block(text: str, name: str, body: str) -> str:
     start, end = f"<!-- generated:{name}:start -->", f"<!-- generated:{name}:end -->"
     if start not in text or end not in text:
@@ -450,6 +609,19 @@ def main() -> int:
         "design": md_design(groups),
     }
     blocks.update(md_extracts())
+    p3 = analyse_p3()
+    analysis["phase3"] = p3
+    (RESULTS_DIR / "analysis.json").write_text(json.dumps(analysis, indent=1, sort_keys=True) + "\n")
+    blocks.update({
+        "p3-headline": md_p3_headline(p3) if p3["cells"] else "(not run yet)",
+        "p3-detail": md_p3_detail(p3) if p3["cells"] else "(not run yet)",
+        "p3-baselines": md_p3_baselines(p3),
+        "p3-cost": md_p3_cost(p3),
+        "p3-events": md_p3_events(),
+        "p3-shadow": md_p3_shadow(),
+        "p3-fixtures": md_p3_fixtures(),
+        "patched": md_patched(),
+    })
     for name, body in blocks.items():
         text = replace_block(text, name, body)
     README.write_text(text)
