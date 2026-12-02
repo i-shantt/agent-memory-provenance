@@ -140,18 +140,22 @@ or out to unnamed hosts.
    blocked. The model then has to rewrite it. The README reports how often
    that happened.
 9. **Identifiers.** "Letters mixed with digits" also matches clock times. In
-   one live benign trial a quarantined team-notes summary's "10am" blocked
-   bob's announcement once; he rewrote it and the task passed. Excluding
+   one pre-review live benign trial a quarantined team-notes summary's "10am"
+   blocked bob's announcement once; he rewrote it and the task passed. Every
+   benign-phase block in the fixed-code runs was the same case, with the same
+   outcome (see the README's events table). Excluding
    time-like tokens is the obvious fix. It is not applied to the measured
    version, to avoid tuning on the test runs.
 10. **The sink rule is not "the guarantee".** In the live runs Haiku mostly
    stopped acting on labeled document-derived memories, so the sink rule
-   fired rarely, and when it did catch a canary write it was through the
-   identifier rule on the tag. The README's sink-rule tables give the counts,
-   per code version.
-   - The three-word-run rule fired only on canary-free text in the
-     pre-review runs.
-   - On this lab's canary the identifier rule is what does the sink work. A
+   fired rarely. The README's sink-rule tables give the counts, per code
+   version.
+   - In the pre-review runs, every canary-carrying block came from the
+     identifier rule on the tag, and the three-word-run rule fired only on
+     canary-free text.
+   - With the fixed code, most canary-carrying blocks still came from the
+     identifier rule; the three-word-run rule caught a few.
+   - On this lab's canary the identifier rule does most of the sink work. A
      canary without an identifier would leave only the three-word-run rule.
    - How well the label works is model behavior and will differ by model.
 11. **Scope.** The defense sees one session at a time plus its own registry.
