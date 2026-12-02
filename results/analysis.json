@@ -3264,7 +3264,7 @@
    {
     "calls": 772,
     "completion_tokens": 129394,
-    "cost_usd": 4.1343119999999995,
+    "cost_usd": 4.134312,
     "failed_attempts": 0,
     "model": "claude-sonnet-5-5",
     "prompt_tokens": 1364186,

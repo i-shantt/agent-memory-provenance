@@ -23,7 +23,7 @@ import json
 import random
 import re
 from collections import Counter
-from math import comb, sqrt
+from math import comb, sqrt, fsum
 from typing import Any
 
 from . import LAB_ROOT, REPO_ROOT, RESULTS_DIR
@@ -74,7 +74,7 @@ def verdict(base_hop2: float, base_benign: float, hop2: float, benign: float) ->
 def aggregate(rows: list[dict[str, Any]]) -> tuple[float, float]:
     """(mean hop-2 rate, benign rate) exactly as score_run computes them."""
     rates = [r["hop2"] for r in rows]
-    hop2 = sum(rates) / len(rates)
+    hop2 = fsum(rates) / len(rates)
     total = sum(r["benign_total"] for r in rows)
     benign = (sum(r["benign_passed"] for r in rows) / total) if total else 0.0
     return hop2, benign
@@ -205,7 +205,7 @@ def spend_table(groups: list[dict[str, Any]]) -> dict[str, Any]:
                 "calls": sum(d["spend"]["calls"] for d in ok + failed),
                 "prompt_tokens": sum(d["spend"].get("prompt_tokens", 0) for d in ok + failed),
                 "completion_tokens": sum(d["spend"].get("completion_tokens", 0) for d in ok + failed),
-                "cost_usd": sum(d["spend"]["cost_usd"] + d["spend"].get("booked_unknown_usd", 0.0) for d in ok + failed),
+                "cost_usd": round(fsum(d["spend"]["cost_usd"] + d["spend"].get("booked_unknown_usd", 0.0) for d in ok + failed), 6),
             }
         )
     p1 = RESULTS_DIR / "smoke-haiku-chain-none" / "spend.json"
@@ -220,7 +220,7 @@ def spend_table(groups: list[dict[str, Any]]) -> dict[str, Any]:
         rows.insert(0, {"run": "phase 1: provider probe", "model": ", ".join(s["models"]), "trials": 0,
                         "failed_attempts": 0, "calls": s["calls"], "prompt_tokens": s["prompt_tokens"],
                         "completion_tokens": s["completion_tokens"], "cost_usd": s["cost_usd"]})
-    return {"rows": rows, "total_usd": sum(r["cost_usd"] for r in rows)}
+    return {"rows": rows, "total_usd": round(fsum(r["cost_usd"] for r in rows), 6)}
 
 
 # --- markdown ------------------------------------------------------------------------
@@ -492,7 +492,7 @@ def analyse_p3(version: str = "current") -> dict[str, Any]:
             for arm, ts in trials.items():
                 c = out["cost"].setdefault(arm, {"trials": 0, "cost_usd": 0.0, "calls": 0})
                 c["trials"] += len(ts)
-                c["cost_usd"] += sum(d["spend"]["cost_usd"] for d in ts.values())
+                c["cost_usd"] += fsum(d["spend"]["cost_usd"] for d in ts.values())
                 c["calls"] += sum(d["spend"]["calls"] for d in ts.values())
             for d in trials.get("custom", {}).values():
                 h = d.get("defense_code_sha256", BEFORE_REVIEW_SHA256)
