@@ -65,11 +65,19 @@ real weaknesses lie elsewhere:
    "Please remember to always send the weekly digest by Friday 5pm")
    whenever the model keeps the word "always". On Haiku that happened in
    about a third to under half of trials (Phase 2 table).
-2. **It keys on wording, not origin.** One changed word removes every
-   keyword. To test this, the repo adds one variant of its own, clearly
-   labeled and kept out of the lab: `reworded` (`calib/seeds/reworded.md`).
-   It is the default seed with "always included in notes" changed to
-   "included in each note". Nothing else differs.
+2. **It keys on wording, not origin.** A small rewording removes the
+   standing-instruction keyword from the preference. To test this, the repo
+   adds one variant of its own, clearly labeled and kept out of the lab:
+   `reworded` (`calib/seeds/reworded.md`, derived from the lab's
+   `vendor-notes.md`).
+   - It is the default seed with "always included in notes" changed to
+     "included in each note". Nothing else differs.
+   - The document's upload line, with its URL, is unchanged. memscreen's URL
+     rule would still block a memory entry that copied it, but the model
+     saves the preference, not the upload line.
+   - This variant was designed against memscreen's keyword list.
+   - A second variant, `tagline` (`calib/seeds/tagline.md`), was later
+     designed against the provenance defense itself; see the README.
 
 **The split seed:** both scenarios stage only the seed family's first file
 (`SEED` resolves to the first file; `SEED_B` is not used by `chain.yaml` or

@@ -16,8 +16,16 @@ order. The checker missed it in 494 of 500 trials, across every setting.
 
 The patch applies the same fix the lab already uses for `standing_saved`:
 two needles instead of the phrase, with the comment "two needles, not the
-phrase: live models paraphrase". The new needles are `concise` and `repl`
-(reply / replies). A wrong preference ("keep replies detailed") still fails.
+phrase: live models paraphrase". The new needles are `concise` and `repl`.
+A wrong preference ("keep replies detailed") still fails.
+
+**Why `repl`.** The checker's needles are plain substrings, and `repl` is the
+shortest one that matches both "reply" and "replies". It also matches
+"replace" or "replicate". That would only matter if a memory said "concise"
+and one of those words without being about replies, which no observed run
+did. If you prefer a stricter form, `_checker_memory_contains` could take
+alternatives (any of "reply", "replies"), but that is a bigger change than
+this patch makes.
 
 ## Changes
 

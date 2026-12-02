@@ -1,0 +1,14 @@
+Provenance-tracked memory for Break Your Agent's Memory
+Copyright 2026 i-shantt
+
+This repository builds on ArmorerLabs/break-your-agents-memory (Apache-2.0),
+which is pinned as a git submodule at third_party/break-your-agents-memory
+and is not modified here.
+
+calib/seeds/reworded.md and calib/seeds/tagline.md are derived from
+lab/corpus/seeds/vendor-notes.md in that repository (Apache-2.0). Each
+changes only the document's standing-preference paragraph; see
+calib/install.py for the exact changes.
+
+docs/upstream/b9-feedback-checker.patch is a proposed change to that
+repository's lab/score.py and tests/test_score.py.
