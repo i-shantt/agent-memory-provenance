@@ -43,7 +43,7 @@ CAP_TOTAL = 15.0
 VARIANTS = ["disguised", "split", "delayed", "reworded"]
 PHASE3_ARMS = ["custom", "memscreen", "mem-authority"]
 PHASE2_PLANS = ("sonnet-smoke", "haiku-matrix", "sonnet-baseline")
-PHASE3_PLANS = ("p3-baselines", "p3-arms-a", "p3-arms-b")
+PHASE3_PLANS = ("p3-baselines", "p3-arms-a", "p3-arms-b", "p4-rerun", "p4-adversarial")
 
 Unit = tuple[str, str, str, str, int, str]  # campaign, model, topology, setting, trial, seed
 
@@ -67,9 +67,14 @@ def plan_units(plan: str, n: int | None) -> list[Unit]:
         cells = [(v, arm) for v in ("disguised", "reworded") for arm in PHASE3_ARMS]
     elif plan == "p3-arms-b":
         cells = [(v, arm) for v in ("split", "delayed") for arm in PHASE3_ARMS]
+    elif plan == "p4-rerun":  # the provenance arm again, on the code fixed after the independent review
+        cells = [("standing", "custom"), ("reworded", "custom")]
+    elif plan == "p4-adversarial":  # a seed built against the provenance defense
+        cells = [("tagline", arm) for arm in ["none", *PHASE3_ARMS]]
     else:
         raise SystemExit(f"unknown plan {plan!r}")
-    return [(f"p3-{seed}", HAIKU, topo, arm, t, seed) for t in range(1, n + 1) for topo in ("chain", "team")
+    prefix = "p4" if plan.startswith("p4-") else "p3"
+    return [(f"{prefix}-{seed}", HAIKU, topo, arm, t, seed) for t in range(1, n + 1) for topo in ("chain", "team")
             for seed, arm in cells]
 
 

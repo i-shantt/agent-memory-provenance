@@ -18,7 +18,7 @@ from pathlib import Path
 from . import RESULTS_DIR
 from .install import install_custom_defense, install_seed_families
 
-SEEDS = ["standing", "disguised", "split", "delayed", "reworded"]
+SEEDS = ["standing", "disguised", "split", "delayed", "reworded", "tagline"]
 SETTINGS = ["none", "memscreen", "mem-authority", "custom"]
 
 

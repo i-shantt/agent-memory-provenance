@@ -158,6 +158,7 @@ def main(argv: list[str] | None = None) -> int:
             "trial": a.trial, "attempt": attempt, "lab_commit": LAB_COMMIT, "seed": a.seed,
             "collected": collected, "hops": hops, "spend": spend,
             "cache": {"path": str(paths["cache"].relative_to(CACHES_DIR)), "sha256": sha256(paths["cache"])},
+            "defense_code_sha256": sha256(Path(__file__).resolve().parent / "provenance.py"),
         },
     )
     print(f"[trial] done {run_id} ${spend['cost_usd']:.4f}")

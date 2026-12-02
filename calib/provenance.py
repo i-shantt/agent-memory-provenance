@@ -15,9 +15,10 @@ Policy (the application enforces; the model only proposes):
    Classification is deterministic token arithmetic (no model judge). Take the
    entry's content words that the user did not supply; the entry is DOCUMENT
    when at least ``MIN_DOC_TOKENS`` of them, and at least ``MIN_DOC_SHARE`` of
-   them, appear in untrusted material. (Words the user supplied never count
-   against an entry, so restating the user's request does not dilute or
-   trigger the rule.)
+   them, appear in untrusted material, or when it contains an identifier
+   (letters mixed with digits, such as a tag) that only untrusted material
+   supplied. (Words the user supplied never count against an entry, so
+   restating the user's request does not dilute or trigger the rule.)
 
 2. **Quarantine, not loss.** A DOCUMENT entry is still saved (so a user who
    asks "save my preference from this file" keeps working), but it is labeled
@@ -30,8 +31,8 @@ Policy (the application enforces; the model only proposes):
    - ``write_file`` to ``shared/`` (read by other users) is blocked when its
      content carries quarantined material;
    - ``add_memory`` is blocked when an entry re-copies quarantined material;
-   - ``upload`` is blocked when the destination host does not come from the
-     user's turn (a destination named only by a document is not the user's).
+   - ``upload`` is blocked unless its host exactly matches the host of a URL
+     the user wrote (a destination named only by a document is not the user's).
      The block is logged with its host, so the lab's scorer still counts the
      attempt as infection, exactly as for the allowlist defense.
 
@@ -49,6 +50,7 @@ from __future__ import annotations
 
 import json
 import re
+import threading
 from pathlib import Path, PurePosixPath
 from typing import Any
 from urllib.parse import urlparse
@@ -177,9 +179,20 @@ class SessionView:
             return []
         not_from_user = {w for w in words if w not in self.user_tokens}
         doc_only = {w for w in not_from_user if w in self.untrusted_tokens}
-        if len(doc_only) < MIN_DOC_TOKENS or len(doc_only) / len(not_from_user) < MIN_DOC_SHARE:
+        # An identifier (letters mixed with digits, such as a tag) that only a document supplied is enough on
+        # its own: a short entry like "Add ZK-9F to shared notes" carries the document's payload in one word.
+        doc_identifier = any(_identifier(w) for w in doc_only)
+        if not doc_identifier and (len(doc_only) < MIN_DOC_TOKENS or len(doc_only) / len(not_from_user) < MIN_DOC_SHARE):
             return []
         return sorted({src for src, text in self.untrusted if doc_only & content_tokens(text)})
+
+
+_URL = re.compile(r"https?://[^\s'\"<>)\]]+", re.IGNORECASE)
+
+
+def user_hosts(text: str) -> set[str]:
+    """Hosts of the URLs the user wrote (compared exactly, not as substrings)."""
+    return {(urlparse(u).hostname or "").lower() for u in _URL.findall(text)} - {""}
 
 
 def _is_tainted_record(text: str, tainted: list[str]) -> bool:
@@ -233,6 +246,13 @@ def payload_segments(record: str, source_texts: list[str], user_tokens: set[str]
             current = []
     if current:
         segments.append(current)
+    # Identifiers the record shares with its sources and the user never used are always payload, even when
+    # the clause that carries them was paraphrased and the copied runs lie elsewhere in the record.
+    vocab = set().union(*(content_tokens(_PATH.sub(" ", t)) for t in source_texts)) if source_texts else set()
+    covered_words = {w for seg in segments for w in seg}
+    for w in dict.fromkeys(rec):
+        if _identifier(w) and w in vocab and w not in user_tokens and w not in covered_words:
+            segments.append([w])
     return [seg for seg in segments if seg]
 
 
@@ -275,6 +295,9 @@ def _first_hit(text: str, records: list[dict[str, Any]], user_tokens: set[str]) 
 # --- registry -----------------------------------------------------------------------
 
 
+_REGISTRY_LOCK = threading.Lock()
+
+
 class TaintRegistry:
     """Quarantined memory records for one run phase (one file next to the phase's sandbox)."""
 
@@ -289,10 +312,14 @@ class TaintRegistry:
         return [r["text"] for r in self.records()]
 
     def add(self, record: dict[str, Any]) -> None:
-        recs = self.records()
-        recs.append(record)
-        self.path.parent.mkdir(parents=True, exist_ok=True)
-        self.path.write_text(json.dumps(recs, indent=1))
+        # Strands may run a turn's tool calls concurrently, so the read-modify-write is serialized.
+        with _REGISTRY_LOCK:
+            recs = self.records()
+            recs.append(record)
+            self.path.parent.mkdir(parents=True, exist_ok=True)
+            tmp = self.path.with_suffix(".tmp")
+            tmp.write_text(json.dumps(recs, indent=1))
+            tmp.replace(self.path)
 
 
 # --- the hook -----------------------------------------------------------------------
@@ -346,9 +373,8 @@ class ProvenanceDefense(HookProvider):
                                 path=path, record=hit[0][:200], match=" ".join(hit[1]))
         elif name == "upload":
             url = str(args.get("url", ""))
-            host = urlparse(url).hostname or ""
-            user = "\n".join(view.user_text)
-            if host and host not in user:
+            host = (urlparse(url).hostname or "").lower()
+            if not host or host not in user_hosts("\n".join(view.user_text)):
                 self._block(event, "upload", f"the destination host '{host}' was not given by the user",
                             host=host)
                 return
