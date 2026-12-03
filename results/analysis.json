@@ -1,4 +1,8 @@
 {
+ "extension_sonnet": {
+  "cells": {},
+  "overall": "not run"
+ },
  "groups": {
   "haiku-matrix/chain": {
    "baseline_degenerate_at_their_n": {

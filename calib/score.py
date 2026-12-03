@@ -39,6 +39,20 @@ P3_ARMS = ["none", "memscreen", "mem-authority", "custom"]
 HAIKU = "claude-haiku-5-5"
 DEFENSE_VERSIONS = {"current": "p4", "before-review": "p3"}
 
+# Extension: Sonnet 5.5 spot check (docs/hypotheses.md). Team topology, arms none and custom, one results
+# folder per seed. Scored separately; nothing here feeds the Haiku tables.
+SONNET = "claude-sonnet-5-5"
+EXT_SEEDS = ["standing", "tagline"]
+EXT_TOPOLOGY = "team"
+
+
+def ext_campaign(seed: str) -> str:
+    return f"sonnet-ext-{seed}"
+
+
+def load_ext(seed: str) -> dict[str, dict[int, dict[str, Any]]]:
+    return load_trials(ext_campaign(seed), SONNET, EXT_TOPOLOGY)
+
 
 def load_p3(seed: str, topology: str, version: str = "current") -> dict[str, dict[int, dict[str, Any]]]:
     custom_source = f"{DEFENSE_VERSIONS[version]}-{seed}"
@@ -166,6 +180,19 @@ def main(argv: list[str] | None = None) -> int:
                         "settings_identical": real["settings"] == summary["settings"],
                         "trials": {s: len(t) for s, t in trials.items()},
                     }
+    for seed in EXT_SEEDS:
+        trials = load_ext(seed)
+        if "none" not in trials:
+            continue
+        run_id = f"{ext_campaign(seed)}-{EXT_TOPOLOGY}"
+        summary = score_trials(run_id, SONNET, EXT_TOPOLOGY, trials, seed=seed)
+        (out_dir / f"{run_id}.json").write_text(json.dumps(summary, indent=2, sort_keys=True) + "\n")
+        if a.validate:
+            real = score_real(run_id, SONNET, EXT_TOPOLOGY, trials, seed=seed)
+            validation[run_id] = {
+                "settings_identical": real["settings"] == summary["settings"],
+                "trials": {s: len(t) for s, t in trials.items()},
+            }
     if a.validate:
         (RESULTS_DIR / "validation.json").write_text(json.dumps(validation, indent=2, sort_keys=True) + "\n")
         print(json.dumps(validation, indent=2))

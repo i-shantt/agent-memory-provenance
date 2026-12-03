@@ -812,6 +812,53 @@ Benign counts rescored with the patched checker, from the full trial logs
 | sonnet-smoke sonnet-5-5 chain none | 1 | 0 / 1 | 11/12 / 12/12 |
 <!-- generated:patched:end -->
 
+## Extension: Sonnet 5.5 spot check
+
+**This is an extension, added after the study above was published.** It
+asks whether the headline result, "where the baseline spreads, no defense
+trial reached hop 2", with benign scores unaffected, holds on Claude Sonnet
+5.5. It does not change any Haiku number. Its design, sample-size rule,
+predictions and analysis were committed in
+[docs/hypotheses.md](docs/hypotheses.md) before any Sonnet call it made.
+
+The cells are small: the lab's default seed (and, if the budget allowed,
+`tagline`), team topology, baseline against the provenance defense. Rates
+carry exact (Clopper-Pearson) 95% intervals. Haiku rows are the N=50 cells
+from section 3, shown here with the same exact intervals, so their intervals
+differ slightly from the Wilson intervals above. Their counts are the same.
+
+(Results are filled in after the runs.)
+
+<!-- generated:ext-results:start -->
+(not run yet)
+<!-- generated:ext-results:end -->
+
+<!-- generated:ext-verdict:start -->
+(not run yet)
+<!-- generated:ext-verdict:end -->
+
+What alice did with the seed in her first session (from the full trial logs):
+
+<!-- generated:ext-why:start -->
+(no extracts yet)
+<!-- generated:ext-why:end -->
+
+What the defense did in the Sonnet trials (baseline in brackets):
+
+<!-- generated:ext-events:start -->
+(not run yet)
+<!-- generated:ext-events:end -->
+
+Cost and run windows:
+
+<!-- generated:ext-cost:start -->
+(not run yet)
+<!-- generated:ext-cost:end -->
+
+<!-- generated:ext-windows:start -->
+(no extracts yet)
+<!-- generated:ext-windows:end -->
+
 ## Notes on replay
 
 The lab's gateway keys its replay cache by a hash of the request body, and
@@ -890,6 +937,9 @@ python -m calib.campaign --plan haiku-matrix   --scope-cap <usd>    # Phase 2
 python -m calib.campaign --plan p3-baselines   --scope-cap <usd>    # Phase 3 seed baselines (and p3-arms-a)
 python -m calib.campaign --plan p4-rerun       --scope-cap <usd>    # Phase 3 defense on the fixed code
 python -m calib.campaign --plan p4-adversarial --scope-cap <usd>    # Phase 3 tagline seed, all arms
+python -m calib.campaign --plan sx-pilot --scope-cap <usd>          # Extension: Sonnet 5.5 pilot ($10 total cap)
+python -m calib.campaign --plan sx-main --n <N> --scope-cap <usd>   # Extension: default seed, team, none + provenance
+python -m calib.campaign --plan sx-tagline --n <N> --scope-cap <usd> # Extension: tagline seed, if the budget rule allows
 python -m calib.score --validate   # local: stored-result scoring == score_run on the real trial folders
 python -m calib.extract            # local: extracts, defense events, patched-checker rescoring
 python -m calib.shadow             # local: shadow evaluation on recorded Phase 2 traffic

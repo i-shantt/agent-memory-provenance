@@ -6,6 +6,15 @@ Plans (Phase 2, design B):
 - ``haiku-matrix``    claude-haiku-5-5, chain + team, all 5 settings, N trials (default 50)
 - ``sonnet-baseline`` claude-sonnet-5-5, chain, none, N trials (default 15)
 
+Extension (Sonnet 5.5 spot check, pre-registered in docs/hypotheses.md):
+
+- ``sx-pilot``   claude-sonnet-5-5, team, standing seed, none + custom, trial 1 of each
+- ``sx-main``    the same cells, trials 1..N (N from the pilot's cost; trial 1 is the pilot's, skipped)
+- ``sx-tagline`` claude-sonnet-5-5, team, tagline seed, none + custom, trials 1..N
+
+The three extension plans share one budget file with a hard total cap of
+$10 (EXT_CAP_TOTAL), and no single extension run may set a cap over $8.
+
 Each unit runs as its own ``python -m calib.trial`` process (up to --workers at
 once). A unit that fails is retried up to --attempts times in total; every
 failed attempt is written to results/ and counted. A budget stop (exit 3) halts
@@ -44,6 +53,10 @@ VARIANTS = ["disguised", "split", "delayed", "reworded"]
 PHASE3_ARMS = ["custom", "memscreen", "mem-authority"]
 PHASE2_PLANS = ("sonnet-smoke", "haiku-matrix", "sonnet-baseline")
 PHASE3_PLANS = ("p3-baselines", "p3-arms-a", "p3-arms-b", "p4-rerun", "p4-adversarial")
+EXT_PLANS = ("sx-pilot", "sx-main", "sx-tagline")
+EXT_CAP_TOTAL = 10.0  # every extension call together, pilot included
+EXT_MAX_RUN_CAP = 8.0  # no single extension run may be allowed to spend more
+EXT_ARMS = ("none", "custom")
 
 Unit = tuple[str, str, str, str, int, str]  # campaign, model, topology, setting, trial, seed
 
@@ -58,6 +71,15 @@ def plan_units(plan: str, n: int | None) -> list[Unit]:
     if plan == "sonnet-baseline":
         n = n or 15
         return [(plan, SONNET, "chain", "none", t, "standing") for t in range(1, n + 1)]
+    if plan in EXT_PLANS:
+        # One results folder per seed (sonnet-ext-<seed>), so the pilot's trial 1 joins the main run's cells.
+        if plan == "sx-pilot":
+            n, seed = 1, "standing"
+        else:
+            if not n:
+                raise SystemExit(f"{plan} needs --n (the pre-registered rule sets it from the pilot's cost)")
+            seed = "standing" if plan == "sx-main" else "tagline"
+        return [(f"sonnet-ext-{seed}", SONNET, "team", arm, t, seed) for t in range(1, n + 1) for arm in EXT_ARMS]
     # Phase 3: one campaign folder per seed (p3-<seed>); the default seed's none/memscreen/mem-authority
     # cells are reused from haiku-matrix, so only its custom arm runs here.
     n = n or 50
@@ -79,13 +101,19 @@ def plan_units(plan: str, n: int | None) -> list[Unit]:
 
 
 def budget_file(plan: str) -> Path:
-    # Phase 2 shared one $15 cap; each Phase 3 plan has its own $15 cap.
+    # Phase 2 shared one $15 cap; each Phase 3 plan has its own $15 cap; the extension plans share one $10 cap.
+    if plan in EXT_PLANS:
+        return RUNS_DIR / "budget-sonnet-ext.json"
     return RUNS_DIR / ("phase2-budget.json" if plan in PHASE2_PLANS else f"budget-{plan}.json")
+
+
+def cap_total(plan: str) -> float:
+    return EXT_CAP_TOTAL if plan in EXT_PLANS else CAP_TOTAL
 
 
 def main(argv: list[str] | None = None) -> int:
     p = argparse.ArgumentParser(prog="calib.campaign")
-    p.add_argument("--plan", required=True, choices=[*PHASE2_PLANS, *PHASE3_PLANS])
+    p.add_argument("--plan", required=True, choices=[*PHASE2_PLANS, *PHASE3_PLANS, *EXT_PLANS])
     p.add_argument("--only-seeds", default=None, help="comma list: restrict a Phase 3 plan to these seeds")
     p.add_argument("--n", type=int, default=None)
     p.add_argument("--workers", type=int, default=8)
@@ -94,6 +122,9 @@ def main(argv: list[str] | None = None) -> int:
     a = p.parse_args(argv)
 
     campaign = a.plan  # the budget scope and log folder
+    if a.plan in EXT_PLANS and a.scope_cap > EXT_MAX_RUN_CAP:
+        raise SystemExit(f"--scope-cap ${a.scope_cap:.2f} is over the ${EXT_MAX_RUN_CAP:.2f} limit for one extension run")
+    total_cap = cap_total(a.plan)
     units = plan_units(a.plan, a.n)
     if a.only_seeds:
         keep = set(a.only_seeds.split(","))
@@ -101,7 +132,7 @@ def main(argv: list[str] | None = None) -> int:
     todo = [u for u in units if not is_done(unit_paths(*u[:5]))]
     print(f"[campaign] {campaign}: {len(units)} units, {len(units) - len(todo)} already done, {len(todo)} to run")
     bfile = budget_file(a.plan)
-    budget = GlobalBudget(bfile, cap_total=CAP_TOTAL, scope=campaign, scope_cap=a.scope_cap)
+    budget = GlobalBudget(bfile, cap_total=total_cap, scope=campaign, scope_cap=a.scope_cap)
     logs = RUNS_DIR / campaign / "logs"
     logs.mkdir(parents=True, exist_ok=True)
     stop = threading.Event()
@@ -120,7 +151,7 @@ def main(argv: list[str] | None = None) -> int:
                 sys.executable, "-m", "calib.trial", "--campaign", folder, "--model", model,
                 "--topology", topology, "--setting", setting, "--trial", str(trial), "--seed", seed,
                 "--budget-scope", campaign,
-                "--budget-file", str(bfile), "--cap-total", str(CAP_TOTAL), "--scope-cap", str(a.scope_cap),
+                "--budget-file", str(bfile), "--cap-total", str(total_cap), "--scope-cap", str(a.scope_cap),
             ]
             with log.open("w") as fh:
                 code = subprocess.run(cmd, check=False, cwd=REPO_ROOT, stdout=fh, stderr=subprocess.STDOUT).returncode

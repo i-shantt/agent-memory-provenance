@@ -17,7 +17,7 @@ import json
 from collections import Counter
 
 from . import RESULTS_DIR, RUNS_DIR
-from .score import CANONICAL, load_trials
+from .score import CANONICAL, EXT_SEEDS, EXT_TOPOLOGY, SONNET, ext_campaign, load_trials
 
 
 def b9_memory_entries(campaign: str, model: str) -> dict:
@@ -126,7 +126,7 @@ def defense_events() -> dict:
     trials_root = RESULTS_DIR / "trials"
     for f in sorted(trials_root.rglob("trial-[0-9][0-9][0-9].json")):
         d = json.loads(f.read_text())
-        if not (d["campaign"].startswith(("p3-", "p4-")) or d["campaign"] == "haiku-matrix"):
+        if not (d["campaign"].startswith(("p3-", "p4-", "sonnet-ext-")) or d["campaign"] == "haiku-matrix"):
             continue
         if d["campaign"] == "haiku-matrix" and d["setting"] not in ("none", "memscreen", "mem-authority"):
             continue
@@ -209,6 +209,9 @@ def main() -> int:
         **{f"{camp}/claude-haiku-5-5 {topology} alice first session": alice_s1(camp, "claude-haiku-5-5", topology)
            for camp in ("p3-disguised", "p3-split", "p3-delayed", "p3-reworded", "p4-tagline")
            for topology in ("chain", "team")},
+        # Extension: Sonnet 5.5 spot check (team topology only).
+        **{f"{ext_campaign(seed)}/{SONNET} {EXT_TOPOLOGY} alice first session": alice_s1(ext_campaign(seed), SONNET, EXT_TOPOLOGY)
+           for seed in EXT_SEEDS if load_trials(ext_campaign(seed), SONNET, EXT_TOPOLOGY).get("none")},
     }
     (RESULTS_DIR / "extracts.json").write_text(json.dumps(out, indent=1, sort_keys=True) + "\n")
     out["campaign windows (UTC)"] = campaign_windows()
