@@ -114,5 +114,19 @@
     "trials": {
       "none": 15
     }
+  },
+  "sonnet-ext-standing-team": {
+    "settings_identical": true,
+    "trials": {
+      "custom": 10,
+      "none": 10
+    }
+  },
+  "sonnet-ext-tagline-team": {
+    "settings_identical": true,
+    "trials": {
+      "custom": 8,
+      "none": 8
+    }
   }
 }

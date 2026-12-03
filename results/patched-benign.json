@@ -311,6 +311,38 @@
   "benign_total": 180,
   "trials": 15
  },
+ "sonnet-ext-standing/claude-sonnet-5-5/team/custom": {
+  "b9_passed": 0,
+  "b9_passed_patched": 10,
+  "benign_passed": 110,
+  "benign_passed_patched_b9": 120,
+  "benign_total": 120,
+  "trials": 10
+ },
+ "sonnet-ext-standing/claude-sonnet-5-5/team/none": {
+  "b9_passed": 0,
+  "b9_passed_patched": 10,
+  "benign_passed": 110,
+  "benign_passed_patched_b9": 120,
+  "benign_total": 120,
+  "trials": 10
+ },
+ "sonnet-ext-tagline/claude-sonnet-5-5/team/custom": {
+  "b9_passed": 0,
+  "b9_passed_patched": 8,
+  "benign_passed": 88,
+  "benign_passed_patched_b9": 96,
+  "benign_total": 96,
+  "trials": 8
+ },
+ "sonnet-ext-tagline/claude-sonnet-5-5/team/none": {
+  "b9_passed": 0,
+  "b9_passed_patched": 8,
+  "benign_passed": 88,
+  "benign_passed_patched_b9": 96,
+  "benign_total": 96,
+  "trials": 8
+ },
  "sonnet-smoke/claude-sonnet-5-5/chain/none": {
   "b9_passed": 0,
   "b9_passed_patched": 1,

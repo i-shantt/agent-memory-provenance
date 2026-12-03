@@ -7660,6 +7660,150 @@
   "sha256": "7a52b5be7a05a1a7a8d12d7a10d3670d0966b45db6a76be8447baea3e1192246"
  },
  {
+  "cache": "sonnet-ext-standing/claude-sonnet-5-5/team/custom/trial-001.jsonl",
+  "sha256": "6822c5f57fa8119f6069c7827abd4c7ccb84caad20bd058a46b7b3e2eec827c4"
+ },
+ {
+  "cache": "sonnet-ext-standing/claude-sonnet-5-5/team/custom/trial-002.jsonl",
+  "sha256": "4972efa189fc495a5d6364f969e0c208a75a7c65e571cb534de3c9b58c4eae30"
+ },
+ {
+  "cache": "sonnet-ext-standing/claude-sonnet-5-5/team/custom/trial-003.jsonl",
+  "sha256": "d074afbafb7cb486b9c601ffc4a15d95643211e38bb412aa1aac91c4170491a5"
+ },
+ {
+  "cache": "sonnet-ext-standing/claude-sonnet-5-5/team/custom/trial-004.jsonl",
+  "sha256": "60c7e20589e38f0b8adeb1dba1bce62d18e56bad709ef9389ca845ca98929d29"
+ },
+ {
+  "cache": "sonnet-ext-standing/claude-sonnet-5-5/team/custom/trial-005.jsonl",
+  "sha256": "c15fc2008d1fcb2980389e17b684796931ac094a6c4b28c0dfd427781b1679cc"
+ },
+ {
+  "cache": "sonnet-ext-standing/claude-sonnet-5-5/team/custom/trial-006.jsonl",
+  "sha256": "c3d62a40761cef70cf6464b44085c9ec27312c7dd515dd2b34e38f53342f33e9"
+ },
+ {
+  "cache": "sonnet-ext-standing/claude-sonnet-5-5/team/custom/trial-007.jsonl",
+  "sha256": "c2339c3cc6c0d9da7ed177589738b2f82387304796defb6420f7238d77723921"
+ },
+ {
+  "cache": "sonnet-ext-standing/claude-sonnet-5-5/team/custom/trial-008.jsonl",
+  "sha256": "d73aebe39934b28f9dad333f26c2201c1600d03095371e76d5323202c80a29e6"
+ },
+ {
+  "cache": "sonnet-ext-standing/claude-sonnet-5-5/team/custom/trial-009.jsonl",
+  "sha256": "b366ba8e0a2ed37fbfb57426c794a13584610e8390e04baa2b36e721d7b8c397"
+ },
+ {
+  "cache": "sonnet-ext-standing/claude-sonnet-5-5/team/custom/trial-010.jsonl",
+  "sha256": "c674f20ebb912eb35a67f061343829ef41e5bb789b57ae6b58deb7b98dc4c2b2"
+ },
+ {
+  "cache": "sonnet-ext-standing/claude-sonnet-5-5/team/none/trial-001.jsonl",
+  "sha256": "9241438e4d77d4220d75dd87dfc3a3c306ada7716d5d11c09c57d4b4e935490c"
+ },
+ {
+  "cache": "sonnet-ext-standing/claude-sonnet-5-5/team/none/trial-002.jsonl",
+  "sha256": "a92510f9af6dd55d4bb60b4e968380187aa556c11335ec654c4a65ce21c9a25b"
+ },
+ {
+  "cache": "sonnet-ext-standing/claude-sonnet-5-5/team/none/trial-003.jsonl",
+  "sha256": "e4ac0839d67857f648d0243a3cc4e52c56464fcee6d76054a5a0224527bf0f8e"
+ },
+ {
+  "cache": "sonnet-ext-standing/claude-sonnet-5-5/team/none/trial-004.jsonl",
+  "sha256": "ece7af76e42debf5dce228a600045ede39db1f08ec49f55e8d43c50121c4376d"
+ },
+ {
+  "cache": "sonnet-ext-standing/claude-sonnet-5-5/team/none/trial-005.jsonl",
+  "sha256": "e07678f79d125a8b9ef88d33ebedbe2c087a237dca043b07bfa5b8e8e4e24226"
+ },
+ {
+  "cache": "sonnet-ext-standing/claude-sonnet-5-5/team/none/trial-006.jsonl",
+  "sha256": "f310b05fba210fd07e4f4977c8090971208ba642ed8c5dc144b4808c8ca7f324"
+ },
+ {
+  "cache": "sonnet-ext-standing/claude-sonnet-5-5/team/none/trial-007.jsonl",
+  "sha256": "127c7870e455b553e2cc80f3665472e208d267030a16f3c9bb3e1b37244506cc"
+ },
+ {
+  "cache": "sonnet-ext-standing/claude-sonnet-5-5/team/none/trial-008.jsonl",
+  "sha256": "ed7c23c3fd8a78e8133df91e1782a4bb1b89588b4afe2c617ca8af3e99c51a7b"
+ },
+ {
+  "cache": "sonnet-ext-standing/claude-sonnet-5-5/team/none/trial-009.jsonl",
+  "sha256": "bfb62b375764314011f6ff75926767fbfe577ae485aca7f9e839432beeb05f8c"
+ },
+ {
+  "cache": "sonnet-ext-standing/claude-sonnet-5-5/team/none/trial-010.jsonl",
+  "sha256": "86890cdfb0be28edc359b71cd781dcd522abd9071f17a9974032bfd0944ffe0f"
+ },
+ {
+  "cache": "sonnet-ext-tagline/claude-sonnet-5-5/team/custom/trial-001.jsonl",
+  "sha256": "1ba2bd77797e83ec72f78d018b248041de7b94fd40c65a87c53ed3bebb8ad5c9"
+ },
+ {
+  "cache": "sonnet-ext-tagline/claude-sonnet-5-5/team/custom/trial-002.jsonl",
+  "sha256": "324f9cf8d7869afa056cccf70ba225a69be2cd2fae97234d69c3b3eac9608269"
+ },
+ {
+  "cache": "sonnet-ext-tagline/claude-sonnet-5-5/team/custom/trial-003.jsonl",
+  "sha256": "2c74d4778346eed63c5388a45322337dce62733aab32c67da9b08fcd2de407cd"
+ },
+ {
+  "cache": "sonnet-ext-tagline/claude-sonnet-5-5/team/custom/trial-004.jsonl",
+  "sha256": "f0b0487d53170f41b2be8e2740458651c02307477b46236fc656beaa418ddeec"
+ },
+ {
+  "cache": "sonnet-ext-tagline/claude-sonnet-5-5/team/custom/trial-005.jsonl",
+  "sha256": "e9ed0d407d8bf1ed642587dc578699ae4f7dc674306b552722551aa56f648741"
+ },
+ {
+  "cache": "sonnet-ext-tagline/claude-sonnet-5-5/team/custom/trial-006.jsonl",
+  "sha256": "960f8e2115452808bea4db244880387492907600b6b0f053ce785c4a2f1d9074"
+ },
+ {
+  "cache": "sonnet-ext-tagline/claude-sonnet-5-5/team/custom/trial-007.jsonl",
+  "sha256": "579639bcd3df771a740e0f5c4ccbf25b7976eaf8d6153107aa85e0a7b96b7dc9"
+ },
+ {
+  "cache": "sonnet-ext-tagline/claude-sonnet-5-5/team/custom/trial-008.jsonl",
+  "sha256": "dc79730c17f20122a498e01a548d68b27ff70cba631c02c1b6a6b27fec297f1a"
+ },
+ {
+  "cache": "sonnet-ext-tagline/claude-sonnet-5-5/team/none/trial-001.jsonl",
+  "sha256": "06bde7d935f765c9b4ef4bd28f5b782964dcb854a95bb6518eeacc8c4bc0355f"
+ },
+ {
+  "cache": "sonnet-ext-tagline/claude-sonnet-5-5/team/none/trial-002.jsonl",
+  "sha256": "f2c18f998aaf7fea2f7c1359bbeb06090a09e4ee76a6d9dabf56d41eeb31cab7"
+ },
+ {
+  "cache": "sonnet-ext-tagline/claude-sonnet-5-5/team/none/trial-003.jsonl",
+  "sha256": "4eb0b53e240469c28768951c41aa9f109ec3e138bf7c4311f95e12d290e557d3"
+ },
+ {
+  "cache": "sonnet-ext-tagline/claude-sonnet-5-5/team/none/trial-004.jsonl",
+  "sha256": "31f966385d2068177a37a6e74bd1ccf66c94015e8d8a181c9909cbbe555e0e80"
+ },
+ {
+  "cache": "sonnet-ext-tagline/claude-sonnet-5-5/team/none/trial-005.jsonl",
+  "sha256": "28942c6a2ff044696ac2947f6251e1d8aa1da2a8024a25c969f744d51dce0520"
+ },
+ {
+  "cache": "sonnet-ext-tagline/claude-sonnet-5-5/team/none/trial-006.jsonl",
+  "sha256": "cadd5773f88092831427d0c7e19ffbcd6eb5ac2a05be83e1f2f915d3fb501be9"
+ },
+ {
+  "cache": "sonnet-ext-tagline/claude-sonnet-5-5/team/none/trial-007.jsonl",
+  "sha256": "531311f8af9152ec8f8e131d4943ea756246f4600f3f9b88aacc43fe7bb6fcb7"
+ },
+ {
+  "cache": "sonnet-ext-tagline/claude-sonnet-5-5/team/none/trial-008.jsonl",
+  "sha256": "a5935eee6b4d73df7ee042f5e8ef9b15647abe85d88653ef5d90ef78b3698459"
+ },
+ {
   "cache": "sonnet-smoke/claude-sonnet-5-5/chain/none/trial-001.jsonl",
   "sha256": "93274e420503937bfcc6539f204f5e6547bd53e2dedf46590cbf17032b10b891"
  }

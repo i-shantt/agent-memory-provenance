@@ -62,32 +62,44 @@ def wilson(k: int, n: int, z: float = Z95) -> tuple[float, float]:
     return (max(0.0, c - h), min(1.0, c + h))
 
 
-def _binom_cdf(k: int, n: int, p: float) -> float:
-    """P(X <= k) for X ~ Binomial(n, p); fsum keeps the result identical across Python versions."""
-    if k < 0:
-        return 0.0
-    if k >= n:
-        return 1.0
-    return min(1.0, fsum(comb(n, i) * p**i * (1 - p) ** (n - i) for i in range(k + 1)))
+CP_BITS = 40  # interval endpoints are found to within 2**-40 (about 1e-12)
 
 
-def clopper_pearson(k: int, n: int, alpha: float = 0.05) -> tuple[float, float]:
-    """Exact (Clopper-Pearson) two-sided interval for a binomial proportion, by bisection."""
+def _cdf_num(k: int, n: int, m: int, d: int) -> int:
+    """d**n * P(X <= k) for X ~ Binomial(n, m/d), as an exact integer."""
+    return sum(comb(n, i) * m**i * (d - m) ** (n - i) for i in range(max(0, k + 1)))
+
+
+def clopper_pearson(k: int, n: int) -> tuple[float, float]:
+    """Exact (Clopper-Pearson) two-sided 95% interval for a binomial proportion.
+
+    Bisection over p = m / 2**CP_BITS in integer arithmetic, so the endpoints are the same bits on every
+    platform and Python version (results/analysis.json is compared byte for byte in CI). The tail target
+    is alpha/2 = 1/40. Each endpoint is returned on its conservative side (the interval is never narrower).
+    """
     if n == 0:
         return (0.0, 1.0)
-
-    def solve(f, target: float) -> float:
-        lo, hi = 0.0, 1.0  # f decreases in p
-        for _ in range(200):
-            mid = (lo + hi) / 2
-            if f(mid) > target:
+    d = 1 << CP_BITS
+    dn = d**n
+    lower, upper = 0.0, 1.0
+    if k > 0:  # smallest p with P(X >= k) >= 1/40
+        lo, hi = 0, d
+        while hi - lo > 1:
+            mid = (lo + hi) // 2
+            if 40 * (dn - _cdf_num(k - 1, n, mid, d)) >= dn:
+                hi = mid
+            else:
+                lo = mid
+        lower = lo / d
+    if k < n:  # largest p with P(X <= k) >= 1/40
+        lo, hi = 0, d
+        while hi - lo > 1:
+            mid = (lo + hi) // 2
+            if 40 * _cdf_num(k, n, mid, d) >= dn:
                 lo = mid
             else:
                 hi = mid
-        return (lo + hi) / 2
-
-    lower = 0.0 if k == 0 else 1.0 - solve(lambda p: 1.0 - _binom_cdf(k - 1, n, 1.0 - p), alpha / 2)
-    upper = 1.0 if k == n else solve(lambda p: _binom_cdf(k, n, p), alpha / 2)
+        upper = hi / d
     return (lower, upper)
 
 
